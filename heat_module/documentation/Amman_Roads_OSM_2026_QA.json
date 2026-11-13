@@ -1,0 +1,81 @@
+{
+  "data_sources": {
+    "roads": "OpenStreetMap contributors via Overpass Turbo, exported 2026-11-13T16:42:36Z",
+    "roads_file": "amman_roads_osm.geojson",
+    "study_area": "Urban_GAM_SMOD_2020.geojson",
+    "heat_grid": "Amman_Heat_Population_2025_Merged_Verified.csv",
+    "licensing": "OSM Open Database License (ODbL); WorldPop and heat data have their own licenses; attribute OpenStreetMap contributors."
+  },
+  "spatial_processing": {
+    "source_crs": "EPSG:4326 (GeoJSON lon,lat)",
+    "length_calculation_crs": "EPSG:32636",
+    "study_area": "Urban_GAM_SMOD_2020",
+    "grid_cell_size_m": 100,
+    "grid_cell_rule": "Existing 41,524 cells created from Urban GAM >= 50% area coverage",
+    "per_cell_line_length": "Length of each OSM line geometry intersecting the study polygon AND a retained 100m grid square",
+    "polygons_policy": "Exclude OSM area=yes pedestrian/footway polygons from centreline-length calculations; keep original file unchanged",
+    "line_overlap_caution": "Distinct OSM ways may overlap; reported lengths are lengths of tagged segments, not dissolved road-centreline length",
+    "road_attributes_missing": "name, surface, sidewalk, lit and lanes often absent; missing must not be interpreted as false",
+    "scope_caution": "Bounding box Overpass query excluded other classes, e.g. *_link, steps, cycleway, track; not a certified complete road network"
+  },
+  "counts": {
+    "input_osm_features": 58641,
+    "input_line_features": 58626,
+    "input_area_features_not_used_in_length_calculation": 15,
+    "input_unique_osm_feature_ids": 58641,
+    "line_features_with_any_study_area_intersection": 39291,
+    "line_features_with_positive_study_area_clipped_length": 39291,
+    "line_features_with_a_retained_heat_grid_cell_intersection": 39224,
+    "lines_without_grid_cell_intersection_after_study_clip": 67,
+    "retained_heat_grid_cells": 41524,
+    "heat_grid_cells_with_at_least_one_road_way": 36250,
+    "heat_grid_cells_without_road_ways": 5274,
+    "road_cell_positive_length_pairs": 122568,
+    "input_line_features_with_name": 15720,
+    "clipped_line_features_with_name": 15058
+  },
+  "lengths": {
+    "km_of_osm_lines_clipped_to_study_area": 6813.464,
+    "km_of_osm_road_line_pieces_in_retained_heat_cells": 6793.05,
+    "km_in_retained_heat_cells_pedestrian_foot_path": 108.828,
+    "km_in_retained_heat_cells_motorized_or_service": 6684.222,
+    "percentage_clipped_line_length_inside_retained_grid": 99.7,
+    "caution": "Length sums can include duplicated OSM ways and boundary-aligned segments; not a count of unique street kilometres."
+  },
+  "highway_counts_source_line_features": {
+    "footway": 1769,
+    "living_street": 31,
+    "motorway": 118,
+    "path": 224,
+    "pedestrian": 63,
+    "primary": 751,
+    "residential": 38366,
+    "secondary": 1241,
+    "service": 8686,
+    "tertiary": 4684,
+    "trunk": 769,
+    "unclassified": 1924
+  },
+  "highway_counts_clipped_line_features": {
+    "footway": 1678,
+    "living_street": 30,
+    "motorway": 65,
+    "path": 107,
+    "pedestrian": 63,
+    "primary": 617,
+    "residential": 23836,
+    "secondary": 1111,
+    "service": 6677,
+    "tertiary": 3828,
+    "trunk": 626,
+    "unclassified": 653
+  },
+  "outputs": {
+    "clipped_geojson": "Amman_Roads_OSM_2026_UrbanGAM_Clipped.geojson",
+    "road_way_heat_summary_csv": "Amman_Roads_OSM_2026_Heat_Link_Summary.csv",
+    "heat_grid_road_length_csv": "Amman_Heat_Grid_OSM_Road_Length_2026.csv",
+    "qa_json": "Amman_Roads_OSM_2026_QA.json",
+    "readme": "Amman_Roads_OSM_2026_README.txt"
+  },
+  "unverified": "Cross-check road coverage and any street-level priority analysis against municipal data / OSM updates. Heat is satellite land-surface temperature, not human heat exposure or road air temperature."
+}

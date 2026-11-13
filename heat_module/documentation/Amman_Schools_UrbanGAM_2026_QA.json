@@ -1,0 +1,31 @@
+{
+  "source_file": "amman_schools_osm.geojson",
+  "source": "OpenStreetMap via Overpass Turbo",
+  "source_timestamp_utc": "2026-11-13T14:40:36Z",
+  "study_area": "Urban_GAM_SMOD_2020.geojson",
+  "study_area_source": "GHSL SMOD V2.0 P2023A, 2020",
+  "selection_rule": "Point/OSM way bbox-center is within (or on edge of) Urban GAM polygon; then matched to existing 100m grid cell_id",
+  "input_osm_record_count": 273,
+  "within_study_area_count": 237,
+  "outside_study_area_count": 36,
+  "within_area_and_matched_to_grid": 237,
+  "within_area_missing_name": 50,
+  "within_area_geometry_bbox_center": 132,
+  "within_area_unique_cell_ids": 210,
+  "within_area_exact_same_coordinate_pairs": 2,
+  "within_area_close_pairs_25m": 19,
+  "within_area_same_normalized_name_close_pairs_25m": 12,
+  "within_area_records_flagged_as_possible_duplicate": 24,
+  "within_area_missing_worldpop_cells": 0,
+  "heat_grid_cell_count": 41524,
+  "notices": [
+    "Raw export is a bounding-box search, not the Urban GAM boundary itself.",
+    "OSM is volunteered data; missing records and possible duplicates require verification.",
+    "Way geometries exported with Overpass out center use the center of the way bounding box (not a surveyed school entrance).",
+    "Do not interpret OSM record counts as verified distinct schools.",
+    "LST is land surface temperature, not air temperature or heat stress.",
+    "Population is estimated WorldPop 2025; school export is November 2026 and the LST aggregate is 2021-2025.",
+    "Original raw OSM file remains unchanged.",
+    "OpenStreetMap data is available under ODbL; attribute © OpenStreetMap contributors."
+  ]
+}

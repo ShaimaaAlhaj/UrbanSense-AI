@@ -1,0 +1,33 @@
+﻿osm_id,name,name_ar,name_en,osm_amenity,osm_healthcare,facility_osm_class,name_missing,potential_duplicate_same_name_100m,manual_review_reason,longitude,latitude
+relation/7434568,,,,hospital,hospital,hospital_tagged,True,False,,35.8303595,31.9786639
+way/325285407,مركز ماركا الصحي,,,hospital,,hospital_tagged,False,True,,35.974101,31.9737065
+way/325883144,Shmeisani Hospital,,Shmeisani Hospital,hospital,,hospital_tagged,False,True,,35.8938615,31.9699955
+way/509604617,,,,clinic,clinic,clinic_tagged,True,False,,35.9078514,31.9509479
+way/686142342,,,,hospital,,hospital_tagged,True,False,,35.8545839,31.9779309
+way/688185350,,,Semreen Medical Center,clinic,,clinic_tagged,True,False,,35.8585086,31.9856589
+way/990159879,,,,clinic,clinic,clinic_tagged,True,False,,35.8785594,32.0228008
+way/990159880,,,,clinic,clinic,clinic_tagged,True,False,,35.8785618,32.0226982
+node/1076073263,مستشفى شميساني,مستشفى شميساني,Shmeisani Hospital,hospital,,hospital_tagged,False,True,,35.8939604,31.9700612
+way/1217646926,مركز صحي الطيبة,,,hospital,hospital,hospital_tagged,False,False,hospital_tag_with_nonhospital_name_hint,35.9211377,31.8796524
+way/1217647109,مركز صحي وكالة الغوث,,,hospital,hospital,hospital_tagged,False,False,hospital_tag_with_nonhospital_name_hint,35.9237239,31.8814432
+way/1219095253,مركز صحي الجويدة الحكومي,,,hospital,hospital,hospital_tagged,False,False,hospital_tag_with_nonhospital_name_hint,35.9236674,31.8917959
+way/1458496184,,,,hospital,hospital,hospital_tagged,True,False,,36.0102039,31.964183
+way/1499718835,,,,hospital,hospital,hospital_tagged,True,False,,35.9527101,31.935085
+node/1923533386,,,,hospital,hospital,hospital_tagged,True,False,,35.8729361,31.9979263
+node/1923637511,,,,hospital,,hospital_tagged,True,False,,35.9191398,32.0594043
+node/1927951368,Abu Nuseir Health Center,,,hospital,,hospital_tagged,False,False,hospital_tag_with_nonhospital_name_hint,35.8820239,32.0527051
+node/3319607438,مركز ماركا الصحي,,,hospital,,hospital_tagged,False,True,,35.9742391,31.973562
+node/4209730508,Pharmacy One,,,hospital,,hospital_tagged,False,False,hospital_tag_with_nonhospital_name_hint,35.915,31.9114012
+node/4546727390,,,Al Mowasah Hospital,hospital,,hospital_tagged,True,False,,35.9781347,31.9797235
+node/6055154820,العيادة,,,hospital,hospital,hospital_tagged,False,False,hospital_tag_with_nonhospital_name_hint,36.0172224,31.9935702
+node/6426665969,,,Amman West Clinics & Labs,clinic,,clinic_tagged,True,False,clinic_tag_with_ambiguous_name_hint,35.8473802,31.9813326
+node/6486661571,,,Marka Specialty Hospital,hospital,,hospital_tagged,True,False,,35.9903285,31.9843903
+node/6572051785,صيدليه البيروني,,,hospital,hospital,hospital_tagged,False,False,hospital_tag_with_nonhospital_name_hint,35.9054692,31.9517213
+node/8195931217,مستودع ابو شيخة,,,clinic,,clinic_tagged,False,False,clinic_tag_with_ambiguous_name_hint,35.8850627,32.0078562
+node/8749153819,,,Kadi,clinic,,clinic_tagged,True,False,,35.8741654,32.0005762
+node/8758716819,,,,clinic,clinic,clinic_tagged,True,False,,35.9163931,31.9502375
+node/8758717017,City Lab,,City Lab,clinic,clinic,clinic_tagged,False,False,clinic_tag_with_ambiguous_name_hint,35.916116,31.9503747
+node/8786127317,,,Bio Star,clinic,,clinic_tagged,True,False,,35.8794812,31.9600628
+node/8786127517,,,Mega Labs,clinic,,clinic_tagged,True,False,clinic_tag_with_ambiguous_name_hint,35.8772454,31.9578199
+node/9297593802,DENTALINE ORTHODONTICS,,,hospital,dentist,hospital_tagged,False,False,hospital_amenity_vs_other_healthcare_tag;hospital_tag_with_nonhospital_name_hint,35.9006799,31.9535469
+node/10914576890,,,,,clinic,clinic_tagged,True,False,,35.887119,32.0011226

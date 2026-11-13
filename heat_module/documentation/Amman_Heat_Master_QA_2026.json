@@ -1,0 +1,47 @@
+{
+  "project": "UrbanTwin AI / Heat Module",
+  "dataset": "Amman_Heat_Master_Dataset_2026.csv",
+  "creation_date": "2026-11-13",
+  "status": "PASS for exploratory spatial analysis, with caveats; Heat Priority score NOT computed",
+  "rows": 41524,
+  "columns": 47,
+  "crs": "EPSG:32636",
+  "grid_cell_size_m": 100,
+  "original_cell_id_preserved": true,
+  "all_grid_tables_have_matching_unique_cell_ids": true,
+  "repeated_baseline_fields_cross_checked": true,
+  "worldpop_population_cell_statuses": {
+    "ESTIMATED_POSITIVE": 40937,
+    "NO_DATA": 585,
+    "VALID_ZERO": 2
+  },
+  "schools_osm_records_inside_study_area": 237,
+  "health_osm_records_inside_study_area": 107,
+  "roads_osm_tagged_segments_length_on_heat_grid_km": 6793.0504,
+  "cells_with_any_road_length": 36250,
+  "cells_with_school_records": 210,
+  "cells_with_health_records": 100,
+  "duplicates_in_uploaded_archive": [
+    "nlp data/Amman_Road_Network_Processed_2026/Amman_Heat_Grid_OSM_Road_Length_2026.csv duplicates road_network/processed/ file, SHA256 verified",
+    "nlp data/Amman_Road_Network_Processed_2026/Amman_Roads_OSM_2026_Heat_Link_Summary.csv duplicates road_network/processed/ file, SHA256 verified"
+  ],
+  "limitations": [
+    "585 WorldPop cells are NO_DATA, not zero; preserve blanks and worldpop_data_status_2025",
+    "Population R2025A v1 estimates are an alpha model, not official census",
+    "LST is land surface temperature summarized for 2021-2025 summers, not ambient air temperature or heat stress",
+    "School/health OSM counts are tagged records, not verified unique facilities; may contain duplicate locations and misclassification",
+    "Road segments extracted from a limited set of OSM highway types; sidewalks, untagged paths, roads can be missing",
+    "population_count_2025_GAM_approx retains prior filename for compatibility, but gam_frac was derived from Urban_GAM_SMOD_2020 (urban study boundary), so population_count_2025_study_area_approx is a clearer alias",
+    "Dataset contains mixed observation/reference years (heat 2021-2025, population 2025, OSM 2026). Interpret as exploratory cross-sectional layers, not simultaneous observations",
+    "No priority score computed or weights selected; define methodology and uncertainty before public-facing ranking"
+  ],
+  "source_paths": {
+    "heat_extended": "nlp project/nlp data/heat data/Phase4_Extended_Dataset.csv",
+    "baseline": "nlp project/nlp data/heat data/Baseline_100m_Dataset_2021_2025.csv",
+    "predictions": "nlp project/nlp data/heat data/Final_Baseline_LST_Predictions.csv",
+    "pop_merged": "nlp project/nlp data/population/processed/Amman_Heat_Population_2025_Merged_Verified.csv",
+    "schools_grid": "nlp project/nlp data/facilities/processed/Amman_Heat_Grid_OSM_School_Records_Count_2026.csv",
+    "health_grid": "nlp project/nlp data/facilities/processed/Amman_Heat_Grid_OSM_Health_Facility_Records_Count_2026.csv",
+    "roads_grid": "nlp project/nlp data/road_network/processed/Amman_Heat_Grid_OSM_Road_Length_2026.csv"
+  }
+}

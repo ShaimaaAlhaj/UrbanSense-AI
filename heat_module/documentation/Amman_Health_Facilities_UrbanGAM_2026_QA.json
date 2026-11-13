@@ -1,0 +1,52 @@
+{
+  "source_file": "amman_health_facilities_osm.geojson",
+  "source": "OpenStreetMap via Overpass Turbo",
+  "source_export_metadata": {
+    "type": "FeatureCollection",
+    "generator": "overpass-turbo",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp": "2026-11-13T15:19:06Z"
+  },
+  "source_download_date": "2026-11-13 (conversation date, not OSM individual record edit date)",
+  "study_area_file": "Urban_GAM_SMOD_2020.geojson",
+  "study_area_selection_rule": "OSM point (or bbox-center for ways/relations) must be within or on boundary of Urban GAM SMOD 2020 polygon, then match deterministic 100m grid cell",
+  "input_osm_record_count": 120,
+  "inside_urban_gam": 107,
+  "outside_urban_gam": 13,
+  "inside_matched_to_existing_heat_grid": 107,
+  "inside_unique_100m_cell_ids": 100,
+  "inside_osm_classification_record_counts": {
+    "hospital_tagged": 70,
+    "clinic_tagged": 36,
+    "health_centre_tagged": 1
+  },
+  "inside_missing_primary_name": 18,
+  "inside_way_or_relation_bbox_center": 47,
+  "inside_exact_coordinate_duplicate_records": 0,
+  "review_pairs_within_25m_or_same_normalized_name_within_100m": 5,
+  "candidate_duplicate_same_name_100m_pairs": 2,
+  "records_flagged_duplicate_same_name_100m": 4,
+  "records_flagged_manual_review": 32,
+  "records_name_tag_mismatch_review": 12,
+  "inside_records_with_missing_worldpop_data": 0,
+  "inside_records_with_zero_worldpop_population": 0,
+  "heat_grid_cell_count": 41524,
+  "year_context": {
+    "LST": "June-August 2021-2025 summary",
+    "WorldPop": "2025 estimate",
+    "OSM": "2026 export"
+  },
+  "notices": [
+    "The export is OSM volunteer mapping; 120 records do not imply 120 verified medical facilities.",
+    "OSM tag classification is preserved (hospital_tagged/clinic_tagged/health_centre_tagged); classifications are NOT official and may be incorrect.",
+    "One site can have multiple node, way and relation records; near/same-name records are flagged but not automatically removed.",
+    "OSM ways and relations exported via out center yield bbox centers, not verified facility entrances.",
+    "The query includes amenity=hospital|clinic or healthcare=hospital|clinic|centre and does not guarantee a complete set of health facilities.",
+    "Some mapped sites tagged hospital include health centres, dental clinics or pharmacies: manual review required.",
+    "Distances and matches to a heat cell describe mapped representative point, not the entire facility footprint.",
+    "LST is land surface temperature, not indoor temperature, air temperature or direct health hazard.",
+    "WorldPop population figures are modelled estimates, not patients/visitors or census counts; missing values are not zero.",
+    "The original uploaded OSM GeoJSON and previously verified heat/population files were not modified.",
+    "Attribution: © OpenStreetMap contributors (ODbL). Check applicable attribution and sharing obligations before publication."
+  ]
+}
