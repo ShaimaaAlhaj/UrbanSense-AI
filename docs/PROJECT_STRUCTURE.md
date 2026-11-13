@@ -8,11 +8,11 @@ The structure is kept simple on purpose: five main folders, with subfolders adde
 
 ```
 UrbanSense-AI/
-├── heat_module/   Urban Heat Intelligence module
-├── nlp_module/    Citizen Complaints Intelligence module
-├── frontend/      Web dashboard (user interface)
-├── backend/       API and server-side logic
-├── docs/          Project documentation
+├── heat_module/         Urban Heat Intelligence module
+├── complaints_module/   Citizen Complaints Intelligence module
+├── frontend/            Web dashboard (user interface)
+├── backend/             API and server-side logic
+├── docs/                Project documentation
 ├── .gitignore
 └── README.md
 ```
@@ -21,7 +21,7 @@ UrbanSense-AI/
 
 Urban Heat Intelligence: GIS-based urban heat analysis, XGBoost land surface temperature (LST) prediction, population exposure, schools, healthcare facilities, road networks, and heat intervention prioritization. Holds this module's data, scripts, notebooks, models and outputs.
 
-## nlp_module/
+## complaints_module/
 
 Citizen Complaints Intelligence: Arabic NLP analysis of citizen complaints, including classification, geographic insights and urban issue detection. Holds this module's data, scripts, notebooks, models and outputs.
 
