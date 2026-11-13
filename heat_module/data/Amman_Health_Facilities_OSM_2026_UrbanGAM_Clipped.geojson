@@ -1,0 +1,3159 @@
+{
+ "type": "FeatureCollection",
+ "generator": "overpass-turbo",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-11-13T15:19:06Z",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "relation/7434568",
+   "properties": {
+    "@id": "relation/7434568",
+    "addr:city": "عمان",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "type": "multipolygon",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 111053,
+    "grid_row": 111,
+    "grid_col": 53,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8303595,
+     31.9786639
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/179095761",
+   "properties": {
+    "@id": "way/179095761",
+    "addr:housenumber": "82",
+    "addr:street": "شارع الكلية العلمية الإسلامية",
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى عمان",
+    "name:en": "Amman Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 136131,
+    "grid_row": 136,
+    "grid_col": 131,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9118579,
+     31.9536821
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/179944827",
+   "properties": {
+    "@id": "way/179944827",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "عيادة الطلبة",
+    "name:ar": "عيادة الطلبة",
+    "name:en": "Student’s Clinic",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 71090,
+    "grid_row": 71,
+    "grid_col": 90,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8705693,
+     32.0137738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200921049",
+   "properties": {
+    "@id": "way/200921049",
+    "amenity": "hospital",
+    "contact:email": "public.relations@jordan-hospital.com",
+    "contact:fax": "+96265607575",
+    "contact:phone": "+96265608080",
+    "contact:website": "http://www.jordan-hospital.com/",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى الأردن",
+    "name:ar": "مستشفى الأردن",
+    "name:en": "Jordan Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 129119,
+    "grid_row": 129,
+    "grid_col": 119,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8997313,
+     31.9605509
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200945989",
+   "properties": {
+    "@id": "way/200945989",
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Aqilah Hospital",
+    "name:ar": "مستشفى عاقلة",
+    "name:en": "Aqilah Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 138129,
+    "grid_row": 138,
+    "grid_col": 129,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9098041,
+     31.9518837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/232959301",
+   "properties": {
+    "@id": "way/232959301",
+    "addr:housenumber": "4",
+    "amenity": "hospital",
+    "building": "hospital",
+    "emergency": "yes",
+    "name": "Luzmilla Hospital",
+    "name:en": "Luzmilla Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 135148,
+    "grid_row": 135,
+    "grid_col": 148,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9305444,
+     31.9548645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/234088422",
+   "properties": {
+    "@id": "way/234088422",
+    "addr:housenumber": "10",
+    "addr:street": "Sa'd Bin Abi Waqqas Street",
+    "amenity": "clinic",
+    "building": "office",
+    "healthcare": "clinic",
+    "name": "King Hussein Cancer Foundation",
+    "name:ar": "مؤسسة الحسين للسرطان",
+    "name:en": "King Hussein Cancer Foundation",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 127099,
+    "grid_row": 127,
+    "grid_col": 99,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8782811,
+     31.9632508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/274372357",
+   "properties": {
+    "@id": "way/274372357",
+    "addr:housenumber": "295",
+    "addr:street": "شارع الملكة رانيا العبد الله",
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "image": "https://drive.google.com/file/d/1FHUZZDa4mNMPv0KolF808OxgHW0K70Dy/view?usp=drivesdk",
+    "image:0": "https://photos.app.goo.gl/wxmpV3va2bCdZFPu9",
+    "mapillary": "307747557634619",
+    "name": "Alesraa Hospital",
+    "name:ar": "مستشفى الاسراء",
+    "name:en": "Alesraa Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 67086,
+    "grid_row": 67,
+    "grid_col": 86,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8659108,
+     32.0170033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/276753162",
+   "properties": {
+    "@id": "way/276753162",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "المركز العربي الطبي",
+    "name:ar": "المركز العربي الطبي",
+    "name:en": "Arab Medical Center",
+    "wikidata": "Q4783208",
+    "wikipedia": "en:Arab Medical Center",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 131099,
+    "grid_row": 131,
+    "grid_col": 99,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8783355,
+     31.9596387
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/310759541",
+   "properties": {
+    "@id": "way/310759541",
+    "addr:city": "Amman",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Red Crescent Hospital",
+    "name:ar": "مستشفى الهلال الاحمر الاردني",
+    "operator": "Jordan Red Crescent",
+    "phone": "+962 6 4779131",
+    "source": "IFRC",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 156151,
+    "grid_row": 156,
+    "grid_col": 151,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9329868,
+     31.9352139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/310759913",
+   "properties": {
+    "@id": "way/310759913",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى البشير",
+    "name:ar": "مستشفى البشير",
+    "name:en": "Al Bashir Hospital",
+    "operator:type": "government",
+    "phone": "+962 064775111",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 152158,
+    "grid_row": 152,
+    "grid_col": 158,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9406224,
+     31.9394194
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/310784026",
+   "properties": {
+    "@id": "way/310784026",
+    "addr:city": "Amman",
+    "addr:street": "King Al-Hussein Street",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al Mu'ashshir Hospital",
+    "name:en": "Al Mu'ashshir Hospital",
+    "note": "Jabal Al Luwaybda",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 122130,
+    "grid_row": 122,
+    "grid_col": 130,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9114159,
+     31.96635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/310787518",
+   "properties": {
+    "@id": "way/310787518",
+    "addr:city": "عمان",
+    "addr:street": "شارع الدكتور قاسم ملحس",
+    "amenity": "hospital",
+    "disused": "yes",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "مستشفى ملحس",
+    "name:ar": "مستشفى ملحس",
+    "name:en": "Malhas Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 141141,
+    "grid_row": 141,
+    "grid_col": 141,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9222518,
+     31.949454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/310801172",
+   "properties": {
+    "@id": "way/310801172",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al Khalidi Hospital",
+    "name:ar": "مستشفى الخالدي",
+    "name:en": "Al Khalidi Hospital",
+    "phone": "+962 6 4644281",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 139123,
+    "grid_row": 139,
+    "grid_col": 123,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9030699,
+     31.9518761
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/311254321",
+   "properties": {
+    "@id": "way/311254321",
+    "addr:city": "Amman",
+    "addr:street": "Sulayman al Halabi",
+    "amenity": "clinic",
+    "building": "yes",
+    "name": "Iraq Red Crescent clinic",
+    "name:en": "Iraq Red Crescent clinic",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 117173,
+    "grid_row": 117,
+    "grid_col": 173,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9571369,
+     31.9699741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325285398",
+   "properties": {
+    "@id": "way/325285398",
+    "amenity": "hospital",
+    "name": "مستشفى ماركا العسكري",
+    "name:ar": "مستشفى ماركا العسكري",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 104203,
+    "grid_row": 104,
+    "grid_col": 203,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9896059,
+     31.9808235
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325285407",
+   "properties": {
+    "@id": "way/325285407",
+    "amenity": "hospital",
+    "name": "مركز ماركا الصحي",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 113189,
+    "grid_row": 113,
+    "grid_col": 189,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": true,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.974101,
+     31.9737065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325883144",
+   "properties": {
+    "@id": "way/325883144",
+    "addr:housenumber": "20",
+    "addr:street": "Ubadah Al-Samet Street",
+    "addr:street:en": "Ubadah Al-Samet Street",
+    "amenity": "hospital",
+    "building": "hospital",
+    "name": "Shmeisani Hospital",
+    "name:en": "Shmeisani Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 119113,
+    "grid_row": 119,
+    "grid_col": 113,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": true,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8938615,
+     31.9699955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/380007075",
+   "properties": {
+    "@id": "way/380007075",
+    "amenity": "hospital",
+    "area": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "King Hussein Medical City",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 112052,
+    "grid_row": 112,
+    "grid_col": 52,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8291772,
+     31.9775158
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/509604617",
+   "properties": {
+    "@id": "way/509604617",
+    "addr:housenumber": "8",
+    "addr:street": "شارع ابن خلدون",
+    "amenity": "clinic",
+    "building": "office",
+    "healthcare": "clinic",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140127,
+    "grid_row": 140,
+    "grid_col": 127,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9078514,
+     31.9509479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/546637585",
+   "properties": {
+    "@id": "way/546637585",
+    "addr:housenumber": "57",
+    "addr:street": "شارع المتنبي",
+    "amenity": "hospital",
+    "building": "hospital",
+    "name": "Jabal Amman Hospital",
+    "name:en": "Jabal Amman Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 136120,
+    "grid_row": 136,
+    "grid_col": 120,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9003706,
+     31.9541867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/546639083",
+   "properties": {
+    "@id": "way/546639083",
+    "addr:housenumber": "243",
+    "addr:street": "شارع الملك الحسين",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Islamic Hospital",
+    "name:ar": "مستشفى الإسلامي",
+    "name:en": "Islamic Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 121127,
+    "grid_row": 121,
+    "grid_col": 127,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9087409,
+     31.9673415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/589900332",
+   "properties": {
+    "@id": "way/589900332",
+    "addr:street": "Queen Alia",
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Palestine Hospital",
+    "name:ar": "مستشفى فلسطين",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 114126,
+    "grid_row": 114,
+    "grid_col": 126,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9069858,
+     31.9742599
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/604006169",
+   "properties": {
+    "@id": "way/604006169",
+    "addr:housenumber": "48",
+    "addr:street": "Jaber Bin Hayyan Street",
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "مجمع العرقوسي الطبي",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 110122,
+    "grid_row": 110,
+    "grid_col": 122,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9029865,
+     31.9774383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/612832217",
+   "properties": {
+    "@id": "way/612832217",
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Specialty Hospital",
+    "name:ar": "مستشفى التخصصي",
+    "name:en": "Specialty Hospital",
+    "website": "https://www.specialty-hospital.com/",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 109119,
+    "grid_row": 109,
+    "grid_col": 119,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9004159,
+     31.9787447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/617794023",
+   "properties": {
+    "@id": "way/617794023",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Almadeenah Clinic",
+    "name:ar": "عيادة المدينة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 105124,
+    "grid_row": 105,
+    "grid_col": 124,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9050331,
+     31.9822269
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/653341258",
+   "properties": {
+    "@id": "way/653341258",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Tla`a al ali hospital",
+    "name:en": "Tla`a al ali hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 88084,
+    "grid_row": 88,
+    "grid_col": 84,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.863684,
+     31.9983358
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/655209095",
+   "properties": {
+    "@id": "way/655209095",
+    "addr:housenumber": "11",
+    "addr:street": "Djibouti Street",
+    "amenity": "clinic",
+    "building": "office",
+    "name": "Pure Dental Clinics",
+    "name:en": "Pure Dental Clinics",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 128095,
+    "grid_row": 128,
+    "grid_col": 95,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8739784,
+     31.9618419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/675199522",
+   "properties": {
+    "@id": "way/675199522",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "emergency",
+    "name": "Avrillaud",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 155086,
+    "grid_row": 155,
+    "grid_col": 86,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8641517,
+     31.9377598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/686142342",
+   "properties": {
+    "@id": "way/686142342",
+    "addr:street": "Saleh Yousef Abdullah Street",
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "fixme": "name",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 111076,
+    "grid_row": 111,
+    "grid_col": 76,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8545839,
+     31.9779309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/688185350",
+   "properties": {
+    "@id": "way/688185350",
+    "addr:housenumber": "50",
+    "addr:street": "Princess Rahmah Bint Al-Hassan Street",
+    "amenity": "clinic",
+    "building": "hospital",
+    "name:en": "Semreen Medical Center",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 102079,
+    "grid_row": 102,
+    "grid_col": 79,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8585086,
+     31.9856589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/744873441",
+   "properties": {
+    "@id": "way/744873441",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Jordan University Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 78094,
+    "grid_row": 78,
+    "grid_col": 94,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8745423,
+     32.0069831
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/990159879",
+   "properties": {
+    "@id": "way/990159879",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 61097,
+    "grid_row": 61,
+    "grid_col": 97,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8785594,
+     32.0228008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/990159880",
+   "properties": {
+    "@id": "way/990159880",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 61097,
+    "grid_row": 61,
+    "grid_col": 97,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8785618,
+     32.0226982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/996590849",
+   "properties": {
+    "@id": "way/996590849",
+    "addr:street": "شارع عاكف الفايز",
+    "amenity": "hospital",
+    "check_date": "2025-08-10",
+    "healthcare": "hospital",
+    "name": "King Hussein Cancer Center",
+    "name:en": "King Hussein Cancer Center",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 81096,
+    "grid_row": 81,
+    "grid_col": 96,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8765458,
+     32.0044692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1076050960",
+   "properties": {
+    "@id": "node/1076050960",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Al Istishari Hospital",
+    "name:ar": "المستشفى الاستشاري",
+    "name:en": "Al Istishari Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 124106,
+    "grid_row": 124,
+    "grid_col": 106,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8861697,
+     31.965633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1076073263",
+   "properties": {
+    "@id": "node/1076073263",
+    "amenity": "hospital",
+    "name": "مستشفى شميساني",
+    "name:ar": "مستشفى شميساني",
+    "name:en": "Shmeisani Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 119113,
+    "grid_row": 119,
+    "grid_col": 113,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": true,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8939604,
+     31.9700612
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1217646926",
+   "properties": {
+    "@id": "way/1217646926",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز صحي الطيبة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 218142,
+    "grid_row": 218,
+    "grid_col": 142,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9211377,
+     31.8796524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1217647109",
+   "properties": {
+    "@id": "way/1217647109",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "مركز صحي وكالة الغوث",
+    "operator": "UNRWA",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 216144,
+    "grid_row": 216,
+    "grid_col": 144,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9237239,
+     31.8814432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1218398058",
+   "properties": {
+    "@id": "way/1218398058",
+    "amenity": "hospital",
+    "check_date": "2026-08-31",
+    "healthcare": "hospital",
+    "name": "مركز البراء الطبي",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 221150,
+    "grid_row": 221,
+    "grid_col": 150,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9298502,
+     31.8767146
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1219095253",
+   "properties": {
+    "@id": "way/1219095253",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز صحي الجويدة الحكومي",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 205144,
+    "grid_row": 205,
+    "grid_col": 144,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9236674,
+     31.8917959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1219796989",
+   "properties": {
+    "@id": "way/1219796989",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز الإسراء الطبي",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 228146,
+    "grid_row": 228,
+    "grid_col": 146,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9258046,
+     31.870577
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1225890996",
+   "properties": {
+    "@id": "way/1225890996",
+    "addr:city": "عمان",
+    "addr:housenumber": "12345",
+    "addr:postcode": "11181",
+    "addr:street": "شارع شكري شعشاعة",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "الشفاء",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 139145,
+    "grid_row": 139,
+    "grid_col": 145,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9264417,
+     31.9510771
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1231206719",
+   "properties": {
+    "@id": "way/1231206719",
+    "amenity": "clinic",
+    "building": "commercial",
+    "healthcare": "clinic",
+    "name": "مركز صحي القويسمة الشامل",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 156170,
+    "grid_row": 156,
+    "grid_col": 170,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9526678,
+     31.9350962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1328043329",
+   "properties": {
+    "@id": "way/1328043329",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى الأمير حمزة",
+    "name:ar": "مستشفى الأمير حمزة",
+    "name:en": "Prince Hamza Hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 103155,
+    "grid_row": 103,
+    "grid_col": 155,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9386827,
+     31.9832879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1341608633",
+   "properties": {
+    "@id": "way/1341608633",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى الملكة علياء العسكري",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 84136,
+    "grid_row": 84,
+    "grid_col": 136,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9192568,
+     32.0003971
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1376525882",
+   "properties": {
+    "@id": "way/1376525882",
+    "addr:city": "عمان",
+    "addr:postcode": "11941",
+    "addr:street": "شارع سليمان الحديدي",
+    "amenity": "clinic",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/drJadAlsmadiUrologyClinic",
+    "description": "Discover comprehensive urological care at Jad Alsmadi Urology Clinic, Consultant Urologist, conveniently located near the Arab Medical Center in Amman. Specializing in kidney stones, urinary tract problems, and male reproductive health.",
+    "healthcare": "clinic",
+    "healthcare:speciality": "urology;fertility;transplant;infectious_diseases",
+    "mobile": "+962778089234",
+    "name": "عيادة الدكتور جاد الصمادي استشاري جراحة الكلى والمسالك البولية",
+    "opening_hours": "10:00-16:00",
+    "operator": "Dr Jad Alsmadi, Consultant Urologist",
+    "operator:type": "private",
+    "website": "https://drjadurologyclinic.com/",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 130097,
+    "grid_row": 130,
+    "grid_col": 97,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8763138,
+     31.9602845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1458496184",
+   "properties": {
+    "@id": "way/1458496184",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 122223,
+    "grid_row": 122,
+    "grid_col": 223,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0102039,
+     31.964183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499718835",
+   "properties": {
+    "@id": "way/1499718835",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 156170,
+    "grid_row": 156,
+    "grid_col": 170,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_way_or_relation_bbox_center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9527101,
+     31.935085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1858598060",
+   "properties": {
+    "@id": "node/1858598060",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Jordan University Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 81094,
+    "grid_row": 81,
+    "grid_col": 94,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8749665,
+     32.0046303
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1923533386",
+   "properties": {
+    "@id": "node/1923533386",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 88093,
+    "grid_row": 88,
+    "grid_col": 93,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8729361,
+     31.9979263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1923534186",
+   "properties": {
+    "@id": "node/1923534186",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى العيون التخصصي أمي",
+    "phone": "+962 (6) 5205555",
+    "website": "https://www.ibn-alhaytham-hospital.com/Default.htm",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 89092,
+    "grid_row": 89,
+    "grid_col": 92,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8723782,
+     31.9975442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1923637511",
+   "properties": {
+    "@id": "node/1923637511",
+    "amenity": "hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 19135,
+    "grid_row": 19,
+    "grid_col": 135,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9191398,
+     32.0594043
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1927951368",
+   "properties": {
+    "@id": "node/1927951368",
+    "amenity": "hospital",
+    "name": "Abu Nuseir Health Center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 27100,
+    "grid_row": 27,
+    "grid_col": 100,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8820239,
+     32.0527051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2177028754",
+   "properties": {
+    "@id": "node/2177028754",
+    "amenity": "hospital",
+    "name": "مستشفى الجندويل للتوليد",
+    "name:en": "Al-Jandaweel Hospital",
+    "name:ru": "больница баядер",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 134068,
+    "grid_row": 134,
+    "grid_col": 68,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8453973,
+     31.9577664
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2880091103",
+   "properties": {
+    "@id": "node/2880091103",
+    "addr:floor": "2",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr. Ghassan Basheer Alami",
+    "name:en": "Dr. Ghassan Basheer Alami",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140127,
+    "grid_row": 140,
+    "grid_col": 127,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9082073,
+     31.9507382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3168484823",
+   "properties": {
+    "@id": "node/3168484823",
+    "addr:city": "Amman",
+    "addr:street": "Salti al Ebrahimi St",
+    "amenity": "clinic",
+    "name": "Jordan Red Crescent Psychosocial centre",
+    "name:en": "Jordan Red Crescent Psychosocial centre",
+    "phone": "+96264908588",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 117174,
+    "grid_row": 117,
+    "grid_col": 174,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9576557,
+     31.9698995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3319607397",
+   "properties": {
+    "@id": "node/3319607397",
+    "amenity": "hospital",
+    "name": "مستشفى ماركا العسكري",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 103204,
+    "grid_row": 103,
+    "grid_col": 204,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9900366,
+     31.9817585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3319607438",
+   "properties": {
+    "@id": "node/3319607438",
+    "amenity": "hospital",
+    "name": "مركز ماركا الصحي",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 113189,
+    "grid_row": 113,
+    "grid_col": 189,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": true,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9742391,
+     31.973562
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3325021460",
+   "properties": {
+    "@id": "node/3325021460",
+    "healthcare": "centre",
+    "healthcare:speciality": "cardiology",
+    "name": "The National Center for Diabetes, Endocrinology and Genetics",
+    "office": "yes",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 77092,
+    "grid_row": 77,
+    "grid_col": 92,
+    "facility_osm_class": "health_centre_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8725731,
+     32.0079077
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4145203689",
+   "properties": {
+    "@id": "node/4145203689",
+    "addr:street": "شارع الكلية العلمية الإسلامية",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عيادة الدكتور معين فضة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 137130,
+    "grid_row": 137,
+    "grid_col": 130,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9110142,
+     31.9535854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4200543590",
+   "properties": {
+    "@id": "node/4200543590",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al Amal Hospital",
+    "name:ar": "مستشفى الامل",
+    "name:en": "Al Amal Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 115129,
+    "grid_row": 115,
+    "grid_col": 129,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9109564,
+     31.9734169
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4209730508",
+   "properties": {
+    "@id": "node/4209730508",
+    "addr:street": "Al Sakhrah Al Musharrafah Street",
+    "amenity": "hospital",
+    "name": "Pharmacy One",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 183135,
+    "grid_row": 183,
+    "grid_col": 135,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.915,
+     31.9114012
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4304602996",
+   "properties": {
+    "@id": "node/4304602996",
+    "addr:street": "شارع وصفي التل",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Gardens",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 102098,
+    "grid_row": 102,
+    "grid_col": 98,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8784005,
+     31.9857692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4334117789",
+   "properties": {
+    "@id": "node/4334117789",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr. Hamadah Saleh Clinic",
+    "name:ar": "عيادة د. حمادة صالح",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 109121,
+    "grid_row": 109,
+    "grid_col": 121,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9017801,
+     31.9788377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4449445617",
+   "properties": {
+    "@id": "node/4449445617",
+    "addr:street": "شارع كفارنة",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى الحمايده",
+    "name:en": "Alhamayda Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 194153,
+    "grid_row": 194,
+    "grid_col": 153,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9339717,
+     31.9014814
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4540595489",
+   "properties": {
+    "@id": "node/4540595489",
+    "addr:street": "ابو العتاهية",
+    "amenity": "clinic",
+    "email": "zak_protrade@yahoo.com",
+    "internet_access": "wlan",
+    "name": "زكريا ابو خلف",
+    "name:ar": "زكريا ابو خلف",
+    "name:en": "zakria abu khalaf",
+    "opening_hours": "Mo-Su 08:00-16:00",
+    "operator": "zakria abu khalaf",
+    "phone": "0777480024",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 96117,
+    "grid_row": 96,
+    "grid_col": 117,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8986209,
+     31.9901125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4546727390",
+   "properties": {
+    "@id": "node/4546727390",
+    "amenity": "hospital",
+    "name:en": "Al Mowasah Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 106193,
+    "grid_row": 106,
+    "grid_col": 193,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9781347,
+     31.9797235
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4631910691",
+   "properties": {
+    "@id": "node/4631910691",
+    "addr:city": "عمان",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى الحياة",
+    "name:ar": "مستشفى الحياة",
+    "name:en": "Al Hayat Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 144115,
+    "grid_row": 144,
+    "grid_col": 115,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8954029,
+     31.9473862
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4631910891",
+   "properties": {
+    "@id": "node/4631910891",
+    "amenity": "hospital",
+    "name": "مستشفى الحياة العام هبة الله",
+    "name:ar": "مستشفى الحياة العام هبة الله",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 172124,
+    "grid_row": 172,
+    "grid_col": 124,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9031193,
+     31.9214533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4649251789",
+   "properties": {
+    "@id": "node/4649251789",
+    "addr:street": "Khaled Bin Al Waleed Street",
+    "amenity": "hospital",
+    "name": "مستشفى هبة للولادة",
+    "name:en": "Heba hospital",
+    "opening_hours": "24/7",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 120135,
+    "grid_row": 120,
+    "grid_col": 135,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9170648,
+     31.9679603
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4754143221",
+   "properties": {
+    "@id": "node/4754143221",
+    "amenity": "clinic",
+    "name": "عيادة الدكتور معتصم اللطايفة -طبيب عيون",
+    "name:ar": "عيادة الدكتور معتصم اللطايفة -طبيب عيون",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 80152,
+    "grid_row": 80,
+    "grid_col": 152,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9354989,
+     32.0036282
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4864275521",
+   "properties": {
+    "@id": "node/4864275521",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "الحسين لسر طان",
+    "name:ar": "الحسين لسر طان",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 80093,
+    "grid_row": 80,
+    "grid_col": 93,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8738245,
+     32.0052337
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4871732121",
+   "properties": {
+    "@id": "node/4871732121",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "الخالدي بلازا",
+    "name:ar": "الخالدي بلازا",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140124,
+    "grid_row": 140,
+    "grid_col": 124,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9041721,
+     31.9508452
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5109951221",
+   "properties": {
+    "@id": "node/5109951221",
+    "amenity": "hospital",
+    "name": "مستشفى الرويال",
+    "name:en": "Royal Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 97135,
+    "grid_row": 97,
+    "grid_col": 135,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9173168,
+     31.9887839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5109951223",
+   "properties": {
+    "@id": "node/5109951223",
+    "amenity": "hospital",
+    "name": "مستشفى الاستقلال",
+    "name:en": "Istiklal Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 108134,
+    "grid_row": 108,
+    "grid_col": 134,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9162533,
+     31.9796377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6055154820",
+   "properties": {
+    "@id": "node/6055154820",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "العيادة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 89229,
+    "grid_row": 89,
+    "grid_col": 229,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0172224,
+     31.9935702
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6412459378",
+   "properties": {
+    "@id": "node/6412459378",
+    "addr:street": "Al Sakhrah Al Musharrafah Street",
+    "amenity": "hospital",
+    "name": "مستشفى الحنان",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 185148,
+    "grid_row": 185,
+    "grid_col": 148,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9289765,
+     31.9091465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6416506837",
+   "properties": {
+    "@id": "node/6416506837",
+    "addr:street": "Khair Al Din Al Ma'ani Street",
+    "amenity": "clinic",
+    "name": "Barakeh Medical Clinics",
+    "name:en": "Barakeh Medical Clinics",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 70055,
+    "grid_row": 70,
+    "grid_col": 55,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8335748,
+     32.0155489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6426665969",
+   "properties": {
+    "@id": "node/6426665969",
+    "addr:street": "Amer Bin Maalek Street",
+    "amenity": "clinic",
+    "fixme": "name",
+    "name:en": "Amman West Clinics & Labs",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 107069,
+    "grid_row": 107,
+    "grid_col": 69,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "clinic_tag_with_ambiguous_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8473802,
+     31.9813326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6456311429",
+   "properties": {
+    "@id": "node/6456311429",
+    "addr:housenumber": "18",
+    "addr:street": "Faysal Farhan Al Jarba Street",
+    "amenity": "clinic",
+    "name": "We Care Clinic",
+    "name:en": "We Care Clinic",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 106096,
+    "grid_row": 106,
+    "grid_col": 96,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8759063,
+     31.9821388
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6470225416",
+   "properties": {
+    "@id": "node/6470225416",
+    "addr:street": "شارع الكندي",
+    "amenity": "hospital",
+    "comment": "no helipad, open area nearby",
+    "healthcare": "hospital",
+    "name": "Istishari Hospital",
+    "name:en": "Istishari Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 123107,
+    "grid_row": 123,
+    "grid_col": 107,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8867349,
+     31.9660779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6486661571",
+   "properties": {
+    "@id": "node/6486661571",
+    "amenity": "hospital",
+    "name:en": "Marka Specialty Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 100204,
+    "grid_row": 100,
+    "grid_col": 204,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9903285,
+     31.9843903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6572051785",
+   "properties": {
+    "@id": "node/6572051785",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "صيدليه البيروني",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 139125,
+    "grid_row": 139,
+    "grid_col": 125,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9054692,
+     31.9517213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6771282186",
+   "properties": {
+    "@id": "node/6771282186",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى القدس",
+    "phone": "(06) 438 7181",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 167147,
+    "grid_row": 167,
+    "grid_col": 147,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.927829,
+     31.925898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7128129139",
+   "properties": {
+    "@id": "node/7128129139",
+    "addr:city": "عمان",
+    "addr:housenumber": "25",
+    "addr:street": "شارع ابن زهر",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "المستشفى الإيطالي",
+    "name:ar": "المستشفى الإيطالي",
+    "name:de": "Italienisches Krankenhaus",
+    "name:en": "Italian Hospital",
+    "name:es": "Hospital Italiano",
+    "name:it": "Ospedale Italiano",
+    "phone": "064777101",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 146150,
+    "grid_row": 146,
+    "grid_col": 150,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9320837,
+     31.9447307
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7138759889",
+   "properties": {
+    "@id": "node/7138759889",
+    "amenity": "clinic",
+    "name": "مركز فحص الوافدين",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 105109,
+    "grid_row": 105,
+    "grid_col": 109,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8900129,
+     31.9825827
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7244904085",
+   "properties": {
+    "@id": "node/7244904085",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مركز الشريف للعيون",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140125,
+    "grid_row": 140,
+    "grid_col": 125,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.905862,
+     31.9507524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8195931217",
+   "properties": {
+    "@id": "node/8195931217",
+    "amenity": "clinic",
+    "name": "مستودع ابو شيخة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 77104,
+    "grid_row": 77,
+    "grid_col": 104,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "clinic_tag_with_ambiguous_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8850627,
+     32.0078562
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8749153819",
+   "properties": {
+    "@id": "node/8749153819",
+    "amenity": "clinic",
+    "name:en": "Kadi",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 85094,
+    "grid_row": 85,
+    "grid_col": 94,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8741654,
+     32.0005762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8758716819",
+   "properties": {
+    "@id": "node/8758716819",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140135,
+    "grid_row": 140,
+    "grid_col": 135,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9163931,
+     31.9502375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8758717017",
+   "properties": {
+    "@id": "node/8758717017",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "City Lab",
+    "name:en": "City Lab",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140135,
+    "grid_row": 140,
+    "grid_col": 135,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "clinic_tag_with_ambiguous_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.916116,
+     31.9503747
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8786127317",
+   "properties": {
+    "@id": "node/8786127317",
+    "amenity": "clinic",
+    "name:en": "Bio Star",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 130100,
+    "grid_row": 130,
+    "grid_col": 100,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8794812,
+     31.9600628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8786127517",
+   "properties": {
+    "@id": "node/8786127517",
+    "addr:housenumber": "409",
+    "addr:street": "شارع كمال جنبلاط",
+    "amenity": "clinic",
+    "email": "info@megalabs.org",
+    "name:en": "Mega Labs",
+    "phone": "0798455553",
+    "website": "http://www.megalabs.org",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 133098,
+    "grid_row": 133,
+    "grid_col": 98,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "clinic_tag_with_ambiguous_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8772454,
+     31.9578199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9125036123",
+   "properties": {
+    "@id": "node/9125036123",
+    "addr:city": "عمان",
+    "addr:housenumber": "170",
+    "addr:street": "شارع مكة المكرمة",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "ophthalmology",
+    "name": "مركز ديكارت الاستشاري للعيون",
+    "opening_hours": "24/7",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 112078,
+    "grid_row": 112,
+    "grid_col": 78,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8567211,
+     31.9766189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9178390185",
+   "properties": {
+    "@id": "node/9178390185",
+    "addr:city": "Amman",
+    "addr:country": "JO",
+    "addr:street": "شارع الحرية",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "dentist;gynaecology;nutrition;physiotherapy",
+    "name": "Al-Hoffaz Clinics",
+    "name:ar": "عيادات الحفاظ",
+    "opening_hours": "Sa-Th 10:00-20:00",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 201125,
+    "grid_row": 201,
+    "grid_col": 125,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9035282,
+     31.8959635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9297593802",
+   "properties": {
+    "@id": "node/9297593802",
+    "addr:city": "amman",
+    "addr:housenumber": "3",
+    "addr:street": "شارع مثقال الفايز",
+    "amenity": "hospital",
+    "ele": "0",
+    "healthcare": "dentist",
+    "healthcare:speciality": "orthodontics;dentist",
+    "image": "https://www.facebook.com/Dr.TareqShalan/photos/a.1683571721870933/2820753124819448",
+    "name": "DENTALINE ORTHODONTICS",
+    "phone": "0789220013",
+    "shop": "packaging",
+    "wheelchair": "yes",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 137120,
+    "grid_row": 137,
+    "grid_col": 120,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "hospital_amenity_vs_other_healthcare_tag;hospital_tag_with_nonhospital_name_hint",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9006799,
+     31.9535469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9297631403",
+   "properties": {
+    "@id": "node/9297631403",
+    "addr:city": "amman",
+    "addr:housenumber": "3",
+    "addr:street": "شارع مثقال الفايز",
+    "amenity": "hospital",
+    "ele": "0",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dentist;orthodontics",
+    "name": "مركز الدكتور طارق شعلان لطب وتقويم الأسنان",
+    "phone": "00962799706931",
+    "shop": "packaging",
+    "wheelchair": "yes",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 137120,
+    "grid_row": 137,
+    "grid_col": 120,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9006831,
+     31.9534279
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9835333506",
+   "properties": {
+    "@id": "node/9835333506",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al-Kindi Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 120131,
+    "grid_row": 120,
+    "grid_col": 131,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9120413,
+     31.9688992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9835333516",
+   "properties": {
+    "@id": "node/9835333516",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عيادة الدكتور ماهر",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 122136,
+    "grid_row": 122,
+    "grid_col": 136,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9178634,
+     31.9668939
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10872863117",
+   "properties": {
+    "@id": "node/10872863117",
+    "addr:city": "عمان",
+    "addr:housenumber": "8",
+    "addr:street": "شارع حنين بن إسحاق",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Al-JazeeraHospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 109118,
+    "grid_row": 109,
+    "grid_col": 118,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8989405,
+     31.9790717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10914576890",
+   "properties": {
+    "@id": "node/10914576890",
+    "healthcare": "clinic",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 84106,
+    "grid_row": 84,
+    "grid_col": 106,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": true,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": true,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.887119,
+     32.0011226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12045708330",
+   "properties": {
+    "@id": "node/12045708330",
+    "addr:city": "amman",
+    "addr:housenumber": "51",
+    "addr:postcode": "1183",
+    "addr:street": "شارع عاكف الفايز",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dentist;plastic_surgery;general;dermatology;orthopaedics;chiropractic;acupuncture;blood_check;transplant",
+    "name": "مركز أميمة الطبي",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 78103,
+    "grid_row": 78,
+    "grid_col": 103,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8842861,
+     32.0065705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13296455145",
+   "properties": {
+    "@id": "node/13296455145",
+    "amenity": "hospital",
+    "check_date": "2025-11-11",
+    "healthcare": "hospital",
+    "name": "Dar Al Salam Hospital",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 138075,
+    "grid_row": 138,
+    "grid_col": 75,
+    "facility_osm_class": "hospital_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8529081,
+     31.9533909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13702179801",
+   "properties": {
+    "@id": "node/13702179801",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مركز النصر الصحي الشامل",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 137184,
+    "grid_row": 137,
+    "grid_col": 184,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9680573,
+     31.9519269
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13708212966",
+   "properties": {
+    "@id": "node/13708212966",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مركز صحي وكالة الغوث النصر",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 129184,
+    "grid_row": 129,
+    "grid_col": 184,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9682128,
+     31.9589423
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13903417501",
+   "properties": {
+    "@id": "node/13903417501",
+    "amenity": "clinic",
+    "contact:facebook": "GreenClinicsJO/about",
+    "healthcare": "clinic",
+    "name": "غرين كلينيك",
+    "name:en": "Green Clinic",
+    "opening_hours": "24/7",
+    "phone": "0796800087",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 190072,
+    "grid_row": 190,
+    "grid_col": 72,
+    "facility_osm_class": "clinic_tagged",
+    "name_missing": false,
+    "potential_duplicate_same_name_100m": false,
+    "manual_review_needed": false,
+    "manual_review_reason": "",
+    "coordinate_representation": "osm_node_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8477578,
+     31.9071739
+    ]
+   }
+  }
+ ]
+}

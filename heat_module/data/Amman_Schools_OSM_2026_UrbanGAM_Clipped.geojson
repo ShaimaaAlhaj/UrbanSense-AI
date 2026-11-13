@@ -1,0 +1,5889 @@
+{
+ "type": "FeatureCollection",
+ "generator": "overpass-turbo",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-11-13T14:40:36Z",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "way/32529393",
+   "properties": {
+    "@id": "way/32529393",
+    "amenity": "school",
+    "name": "مدرسة جميل شاكر الثانوية للبنين",
+    "name:ar": "مدرسة جميل شاكر الثانوية للبنين",
+    "name:en": "Jamil Shakir School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 138088,
+    "grid_row": 138,
+    "grid_col": 88,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8660737,
+     31.9537063
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200222520",
+   "properties": {
+    "@id": "way/200222520",
+    "amenity": "school",
+    "name": "مدرسة ذكور نزال الاعدادية الاولى والثانية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 161134,
+    "grid_row": 161,
+    "grid_col": 134,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9142169,
+     31.9315506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200222539",
+   "properties": {
+    "@id": "way/200222539",
+    "amenity": "school",
+    "building": "yes",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 118150,
+    "grid_row": 118,
+    "grid_col": 150,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9331466,
+     31.9699398
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200222547",
+   "properties": {
+    "@id": "way/200222547",
+    "amenity": "school",
+    "building": "yes",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 118150,
+    "grid_row": 118,
+    "grid_col": 150,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9324131,
+     31.9701298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200222771",
+   "properties": {
+    "@id": "way/200222771",
+    "amenity": "school",
+    "building": "yes",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 129156,
+    "grid_row": 129,
+    "grid_col": 156,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9384345,
+     31.9600889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200269935",
+   "properties": {
+    "@id": "way/200269935",
+    "amenity": "school",
+    "building": "yes",
+    "education": "school",
+    "name": "مدرسة الاتحاد للبنات",
+    "name:en": "Al Ittihad School for girls",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 89133,
+    "grid_row": 89,
+    "grid_col": 133,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9154359,
+     31.9961999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200269940",
+   "properties": {
+    "@id": "way/200269940",
+    "amenity": "school",
+    "building": "yes",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 96131,
+    "grid_row": 96,
+    "grid_col": 131,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9129395,
+     31.9899968
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200739880",
+   "properties": {
+    "@id": "way/200739880",
+    "amenity": "school",
+    "building": "yes",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 150151,
+    "grid_row": 150,
+    "grid_col": 151,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9326444,
+     31.9413299
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/200739882",
+   "properties": {
+    "@id": "way/200739882",
+    "amenity": "school",
+    "building": "yes",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 149151,
+    "grid_row": 149,
+    "grid_col": 151,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9325906,
+     31.9417691
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/232957137",
+   "properties": {
+    "@id": "way/232957137",
+    "addr:housenumber": "26",
+    "addr:street": "شارع أحمد شوقي",
+    "amenity": "school",
+    "name": "Terra Sancta School",
+    "name:en": "Terra Sancta School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 132138,
+    "grid_row": 132,
+    "grid_col": 138,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9196061,
+     31.9571373
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/235555192",
+   "properties": {
+    "@id": "way/235555192",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 134140,
+    "grid_row": 134,
+    "grid_col": 140,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9218564,
+     31.9560936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/238773837",
+   "properties": {
+    "@id": "way/238773837",
+    "amenity": "school",
+    "building": "yes",
+    "name": "al asalah",
+    "name:en": "al asalah",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 86082,
+    "grid_row": 86,
+    "grid_col": 82,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8619992,
+     32.0006134
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/238773840",
+   "properties": {
+    "@id": "way/238773840",
+    "amenity": "school",
+    "building": "yes",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 100115,
+    "grid_row": 100,
+    "grid_col": 115,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8959311,
+     31.9865688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/264396302",
+   "properties": {
+    "@id": "way/264396302",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 92035,
+    "grid_row": 92,
+    "grid_col": 35,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8116114,
+     31.9962485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/264396303",
+   "properties": {
+    "@id": "way/264396303",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 93035,
+    "grid_row": 93,
+    "grid_col": 35,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8123267,
+     31.9954616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/284141482",
+   "properties": {
+    "@id": "way/284141482",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 106033,
+    "grid_row": 106,
+    "grid_col": 33,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8098307,
+     31.983383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/284148258",
+   "properties": {
+    "@id": "way/284148258",
+    "addr:city": "عمان",
+    "amenity": "school",
+    "name": "الأكاديمية الدولية - عمان",
+    "name:ar": "الأكاديمية الدولية - عمان",
+    "name:en": "The International Academy - Amman",
+    "website": "https://www.iaa.edu.jo/",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 108048,
+    "grid_row": 108,
+    "grid_col": 48,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8253383,
+     31.9811999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/286006006",
+   "properties": {
+    "@id": "way/286006006",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 135096,
+    "grid_row": 135,
+    "grid_col": 96,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8749358,
+     31.9558699
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861607",
+   "properties": {
+    "@id": "way/324861607",
+    "amenity": "school",
+    "name": "مدرسة حليمة السعدية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 103233,
+    "grid_row": 103,
+    "grid_col": 233,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0206869,
+     31.9809811
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861608",
+   "properties": {
+    "@id": "way/324861608",
+    "amenity": "school",
+    "name": "مدرسة الفوز النموذجية الخاصة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 104237,
+    "grid_row": 104,
+    "grid_col": 237,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0249195,
+     31.9805511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861614",
+   "properties": {
+    "@id": "way/324861614",
+    "amenity": "school",
+    "name": "روضة مواكب النور",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 102236,
+    "grid_row": 102,
+    "grid_col": 236,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0245515,
+     31.9819684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861617",
+   "properties": {
+    "@id": "way/324861617",
+    "amenity": "school",
+    "name": "مدرسة انيسة بنت كعب الثانوية الشاملة للبنات",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 97236,
+    "grid_row": 97,
+    "grid_col": 236,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0245528,
+     31.9868324
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861620",
+   "properties": {
+    "@id": "way/324861620",
+    "amenity": "school",
+    "name": "مدرسة محمد الأنسي",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 94235,
+    "grid_row": 94,
+    "grid_col": 235,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0235064,
+     31.989298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861621",
+   "properties": {
+    "@id": "way/324861621",
+    "amenity": "school",
+    "name": "مدرسة براعم التطوير النموذجية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 94235,
+    "grid_row": 94,
+    "grid_col": 235,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0230589,
+     31.9894816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861622",
+   "properties": {
+    "@id": "way/324861622",
+    "amenity": "school",
+    "name": "روضة شعلة الاسلام الخاصة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 92237,
+    "grid_row": 92,
+    "grid_col": 237,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0258951,
+     31.9906841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324861630",
+   "properties": {
+    "@id": "way/324861630",
+    "amenity": "school",
+    "name": "مدرسة براعم التطوير الخاصة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 96233,
+    "grid_row": 96,
+    "grid_col": 233,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0207997,
+     31.9871768
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325083198",
+   "properties": {
+    "@id": "way/325083198",
+    "amenity": "school",
+    "name": "مدرسة اسكان ماركا اساسية مختلطة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 101231,
+    "grid_row": 101,
+    "grid_col": 231,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0190936,
+     31.9832245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325083201",
+   "properties": {
+    "@id": "way/325083201",
+    "amenity": "school",
+    "name": "مدرسة اليوبيل الذهبي الثانوية للبنات",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 92232,
+    "grid_row": 92,
+    "grid_col": 232,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0205481,
+     31.9915443
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325083202",
+   "properties": {
+    "@id": "way/325083202",
+    "amenity": "school",
+    "name": "مدرسة اليوبيل الذهبي الثانوية للبنين",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 91232,
+    "grid_row": 91,
+    "grid_col": 232,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0201815,
+     31.9919864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325083204",
+   "properties": {
+    "@id": "way/325083204",
+    "amenity": "school",
+    "name": "مدرسة اليوبيل الذهبي الاساسية المختلطة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 91233,
+    "grid_row": 91,
+    "grid_col": 233,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0211125,
+     31.9919387
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325881469",
+   "properties": {
+    "@id": "way/325881469",
+    "amenity": "school",
+    "name": "School and Kindergarten immigrants and supporters",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 68063,
+    "grid_row": 68,
+    "grid_col": 63,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8424077,
+     32.0166125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/369630889",
+   "properties": {
+    "@id": "way/369630889",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 79090,
+    "grid_row": 79,
+    "grid_col": 90,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8700557,
+     32.0064917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/546647973",
+   "properties": {
+    "@id": "way/546647973",
+    "addr:housenumber": "58",
+    "addr:street": "Al-Razi Street",
+    "amenity": "school",
+    "building": "yes",
+    "name": "College De La Salle",
+    "name:en": "College De La Salle",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 123134,
+    "grid_row": 123,
+    "grid_col": 134,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9150877,
+     31.9657902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/633909918",
+   "properties": {
+    "@id": "way/633909918",
+    "amenity": "school",
+    "education": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 141144,
+    "grid_row": 141,
+    "grid_col": 144,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9256506,
+     31.9489413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/633909929",
+   "properties": {
+    "@id": "way/633909929",
+    "amenity": "school",
+    "building": "yes",
+    "education": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 142144,
+    "grid_row": 142,
+    "grid_col": 144,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9254596,
+     31.9485551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/639594340",
+   "properties": {
+    "@id": "node/639594340",
+    "amenity": "school",
+    "name": "National Orthodox School",
+    "name:en": "National Orthodox School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 126113,
+    "grid_row": 126,
+    "grid_col": 113,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8930629,
+     31.963333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/649514270",
+   "properties": {
+    "@id": "way/649514270",
+    "addr:street": "Nawaf Al Rawashdah Street",
+    "amenity": "school",
+    "building": "school",
+    "fixme": "name",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 64067,
+    "grid_row": 64,
+    "grid_col": 67,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8462368,
+     32.0207897
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/649538419",
+   "properties": {
+    "@id": "way/649538419",
+    "addr:housenumber": "6",
+    "addr:street": "Moh'd Abu Al-Fillat Street",
+    "amenity": "school",
+    "building": "yes",
+    "name:en": "Victoria College Schools",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 94079,
+    "grid_row": 94,
+    "grid_col": 79,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.858757,
+     31.9933983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/650042274",
+   "properties": {
+    "@id": "way/650042274",
+    "addr:housenumber": "128",
+    "addr:street": "Abu Moh'd Al Sajjad Street",
+    "amenity": "school",
+    "building": "school",
+    "name": "Asamiah International School",
+    "name:en": "Asamiah International School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 74065,
+    "grid_row": 74,
+    "grid_col": 65,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8435305,
+     32.0116553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/653959396",
+   "properties": {
+    "@id": "way/653959396",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 135140,
+    "grid_row": 135,
+    "grid_col": 140,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9218611,
+     31.9544489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/654175703",
+   "properties": {
+    "@id": "way/654175703",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 108133,
+    "grid_row": 108,
+    "grid_col": 133,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9149856,
+     31.979227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/659305593",
+   "properties": {
+    "@id": "way/659305593",
+    "addr:city": "Amman",
+    "addr:housenumber": "29",
+    "addr:street": "شارع الكلية العلمية الإسلامية",
+    "amenity": "school",
+    "building": "college",
+    "building:levels": "3",
+    "name": "Islamic Educational College JA",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140137,
+    "grid_row": 140,
+    "grid_col": 137,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9179977,
+     31.9505388
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/673573281",
+   "properties": {
+    "@id": "way/673573281",
+    "amenity": "school",
+    "contact:facebook": "AlmadarSchoolsMarketing",
+    "contact:instagram": "al_madar_schools",
+    "internet_access": "wlan",
+    "name": "مدارس المدار الدولية",
+    "name:en": "Al Madar International School",
+    "website": "https://www.almadarschools.com/",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 164072,
+    "grid_row": 164,
+    "grid_col": 72,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8493386,
+     31.9299459
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/685732262",
+   "properties": {
+    "@id": "way/685732262",
+    "addr:street": "Princess Badia Bent Al-Hasan Street",
+    "amenity": "school",
+    "building": "yes",
+    "fixme": "name",
+    "name": "مدرسة الجزيرة",
+    "name:ar": "مدرسة الجزيرة",
+    "name:en": "Al Jazeera School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 103070,
+    "grid_row": 103,
+    "grid_col": 70,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8482032,
+     31.9849576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/687185755",
+   "properties": {
+    "@id": "way/687185755",
+    "addr:street": "Sulayman M'addi Al-Assaf Street",
+    "amenity": "school",
+    "building": "yes",
+    "fixme": "name",
+    "name:en": "Sidra Academy",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 98079,
+    "grid_row": 98,
+    "grid_col": 79,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.858657,
+     31.9895779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/687375599",
+   "properties": {
+    "@id": "way/687375599",
+    "addr:housenumber": "14",
+    "addr:street": "Mousa Al-Nahar Street",
+    "amenity": "school",
+    "building": "school",
+    "name": "الإشراق",
+    "name:en": "Al Eshraq",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 197071,
+    "grid_row": 197,
+    "grid_col": 71,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8474914,
+     31.9009612
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/688192188",
+   "properties": {
+    "@id": "way/688192188",
+    "amenity": "school",
+    "building": "house",
+    "name": "Arab Model Schools",
+    "name:en": "Arab Model Schools",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 89079,
+    "grid_row": 89,
+    "grid_col": 79,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8583349,
+     31.9979852
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/688206297",
+   "properties": {
+    "@id": "way/688206297",
+    "addr:housenumber": "15",
+    "addr:street": "Moh'd Ali Al Sukkar Street",
+    "amenity": "school",
+    "name": "Al Rodwan School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 87062,
+    "grid_row": 87,
+    "grid_col": 62,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8402734,
+     31.999761
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/689224018",
+   "properties": {
+    "@id": "way/689224018",
+    "addr:housenumber": "76",
+    "addr:street": "شارع أم حرام",
+    "amenity": "school",
+    "building": "yes",
+    "name": "Ajyal Alfarooq",
+    "name:en": "Ajyal Alfarooq",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 76166,
+    "grid_row": 76,
+    "grid_col": 166,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9502884,
+     32.0070563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/689982746",
+   "properties": {
+    "@id": "way/689982746",
+    "addr:housenumber": "22",
+    "addr:street": "شارع شهاب الهبري",
+    "amenity": "school",
+    "building": "school",
+    "fixme": "name",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 80158,
+    "grid_row": 80,
+    "grid_col": 158,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9425629,
+     32.004019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/690511832",
+   "properties": {
+    "@id": "way/690511832",
+    "addr:street": "شارع الاشرف الرسولي",
+    "amenity": "school",
+    "building": "school",
+    "fixme": "name",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 79154,
+    "grid_row": 79,
+    "grid_col": 154,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9375639,
+     32.0051635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/690761098",
+   "properties": {
+    "@id": "way/690761098",
+    "addr:street": "شارع الجفتلك",
+    "amenity": "school",
+    "building": "school",
+    "fixme": "name",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 93177,
+    "grid_row": 93,
+    "grid_col": 177,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9618877,
+     31.9919861
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/691469038",
+   "properties": {
+    "@id": "way/691469038",
+    "addr:housenumber": "65",
+    "addr:street": "شارع الحج",
+    "amenity": "school",
+    "building": "school",
+    "name": "Everest School",
+    "name:en": "Everest School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 93170,
+    "grid_row": 93,
+    "grid_col": 170,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9544583,
+     31.9919654
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/693069932",
+   "properties": {
+    "@id": "way/693069932",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 68085,
+    "grid_row": 68,
+    "grid_col": 85,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.865052,
+     32.0167255
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/798398286",
+   "properties": {
+    "@id": "way/798398286",
+    "amenity": "school",
+    "name": "مدرسه الزبيديه قسم العلمي",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 112170,
+    "grid_row": 112,
+    "grid_col": 170,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9534974,
+     31.9747066
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/798398287",
+   "properties": {
+    "@id": "way/798398287",
+    "amenity": "school",
+    "name": "الزبيديه قسم التجميل",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 112169,
+    "grid_row": 112,
+    "grid_col": 169,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9529894,
+     31.9743799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/798398288",
+   "properties": {
+    "@id": "way/798398288",
+    "amenity": "school",
+    "name": "مدرسه باب الواد",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 113166,
+    "grid_row": 113,
+    "grid_col": 166,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9500419,
+     31.9737795
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/804291410",
+   "properties": {
+    "@id": "way/804291410",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 170148,
+    "grid_row": 170,
+    "grid_col": 148,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9287296,
+     31.9233455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/804741431",
+   "properties": {
+    "@id": "way/804741431",
+    "amenity": "school",
+    "name": "مدرسة رقية بنت الرسول الثانوية للبنات",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 179154,
+    "grid_row": 179,
+    "grid_col": 154,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9350248,
+     31.9149694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/804749887",
+   "properties": {
+    "@id": "way/804749887",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 169135,
+    "grid_row": 169,
+    "grid_col": 135,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.915496,
+     31.9239808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/805809352",
+   "properties": {
+    "@id": "way/805809352",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 176147,
+    "grid_row": 176,
+    "grid_col": 147,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9280852,
+     31.9176126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/806161757",
+   "properties": {
+    "@id": "way/806161757",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 168142,
+    "grid_row": 168,
+    "grid_col": 142,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9230729,
+     31.9247625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/892875533",
+   "properties": {
+    "@id": "way/892875533",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 106134,
+    "grid_row": 106,
+    "grid_col": 134,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9160489,
+     31.9814599
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/907700626",
+   "properties": {
+    "@id": "way/907700626",
+    "amenity": "school",
+    "name:ar": "مدرسة رشيد طليع",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 102112,
+    "grid_row": 102,
+    "grid_col": 112,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8931534,
+     31.9849611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/909658600",
+   "properties": {
+    "@id": "way/909658600",
+    "amenity": "school",
+    "gender": "male",
+    "grades": "1-9",
+    "name": "مدرسة الأمين",
+    "operator:type": "government",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 94121,
+    "grid_row": 94,
+    "grid_col": 121,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9031151,
+     31.9920643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/909658601",
+   "properties": {
+    "@id": "way/909658601",
+    "amenity": "school",
+    "gender": "male",
+    "grades": "10-12",
+    "name": "مدرسة ابن عباس الثانوية للبنين",
+    "operator:type": "government",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 94122,
+    "grid_row": 94,
+    "grid_col": 122,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9032583,
+     31.9925515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/909658602",
+   "properties": {
+    "@id": "way/909658602",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 100116,
+    "grid_row": 100,
+    "grid_col": 116,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8973891,
+     31.9868219
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/948368875",
+   "properties": {
+    "@id": "way/948368875",
+    "amenity": "school",
+    "name": "مدرسة نديم الملاح الأساسية للبنين",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 137056,
+    "grid_row": 137,
+    "grid_col": 56,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8331422,
+     31.9549057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/962987846",
+   "properties": {
+    "@id": "way/962987846",
+    "addr:city": "عمان",
+    "amenity": "school",
+    "language:ar": "yes",
+    "language:en": "yes",
+    "language:tr": "yes",
+    "name": "مركز اللغات الحديث",
+    "name:ar": "مركز اللغات الحديث",
+    "name:en": "Modern Language Centre",
+    "start_date": "1970",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 131135,
+    "grid_row": 131,
+    "grid_col": 135,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9164995,
+     31.9586874
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/988825957",
+   "properties": {
+    "@id": "way/988825957",
+    "amenity": "school",
+    "denomination": "evangelical",
+    "description": "Satellite imagery does not reflect new construction",
+    "education": "school",
+    "grades": "10-12",
+    "name": "Ahliyyah Mutran Building 1",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 141143,
+    "grid_row": 141,
+    "grid_col": 143,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9246569,
+     31.9489478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/989740438",
+   "properties": {
+    "@id": "way/989740438",
+    "addr:street": "شارع عبد الرحمن الحسامي",
+    "amenity": "school",
+    "denomination": "sunni",
+    "grades": "9-12",
+    "name": "مدرسة أم حبيبة الثانوية للبنات",
+    "name:ar": "مدرسة أم حبيبة الثانوية للبنات",
+    "name:en": "Um Habiba Secondary School for Girls",
+    "operator": "Ministry of Education",
+    "operator:type": "government",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 141060,
+    "grid_row": 141,
+    "grid_col": 60,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8365631,
+     31.9515783
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/989740439",
+   "properties": {
+    "@id": "way/989740439",
+    "addr:housenumber": "7",
+    "addr:street": "شارع عبد الرحمن الحسامي",
+    "amenity": "school",
+    "denomination": "sunni",
+    "grades": "1-8",
+    "name": "مدرسة أم حبيبة الأساسية للبنات",
+    "name:ar": "مدرسة أم حبيبة الأساسية للبنات",
+    "name:en": "Um Habiba Primary School for Girls",
+    "operator": "Ministry of Education",
+    "operator:type": "government",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 141060,
+    "grid_row": 141,
+    "grid_col": 60,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.836909,
+     31.9510049
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1011243492",
+   "properties": {
+    "@id": "way/1011243492",
+    "amenity": "school",
+    "building:levels": "6",
+    "grades": "7-12",
+    "internet_access": "no",
+    "name": "مدارس التربية الريادية - بنين",
+    "phone": "+962797144109",
+    "website": "https://pes.edu.jo",
+    "wheelchair": "no",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 111067,
+    "grid_row": 111,
+    "grid_col": 67,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8455328,
+     31.9778604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1056832669",
+   "properties": {
+    "@id": "way/1056832669",
+    "addr:city": "Amman",
+    "addr:street": "شارع عبدالله بن رواحة",
+    "amenity": "school",
+    "denomination": "baptist",
+    "name": "Amman Baptist School",
+    "religion": "christian",
+    "website": "https://www.baptist.edu.jo/",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 114096,
+    "grid_row": 114,
+    "grid_col": 96,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8762164,
+     31.9745744
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1057414537",
+   "properties": {
+    "@id": "way/1057414537",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 144067,
+    "grid_row": 144,
+    "grid_col": 67,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8440753,
+     31.9482865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1076073266",
+   "properties": {
+    "@id": "node/1076073266",
+    "amenity": "school",
+    "name": "مدرسة الأميرة رحمة",
+    "name:ar": "مدرسة الأميرة رحمة",
+    "name:en": "Princess Rahma School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 124114,
+    "grid_row": 124,
+    "grid_col": 114,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8948515,
+     31.964946
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1076180995",
+   "properties": {
+    "@id": "node/1076180995",
+    "amenity": "school",
+    "name": "المدارس العلمية",
+    "name:ar": "المدارس العلمية",
+    "name:en": "Scientific Schools",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 126104,
+    "grid_row": 126,
+    "grid_col": 104,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8838753,
+     31.96379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1174605782",
+   "properties": {
+    "@id": "way/1174605782",
+    "amenity": "school",
+    "name": "Dahiyat Alrasheed Girls Highschool",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 87111,
+    "grid_row": 87,
+    "grid_col": 111,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8923476,
+     31.9985318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1174605784",
+   "properties": {
+    "@id": "way/1174605784",
+    "amenity": "school",
+    "name": "Mohallab Bin Abi Sofra School for boys",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 87111,
+    "grid_row": 87,
+    "grid_col": 111,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8923785,
+     31.9989474
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1215554053",
+   "properties": {
+    "@id": "way/1215554053",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 116016,
+    "grid_row": 116,
+    "grid_col": 16,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.7909988,
+     31.9748958
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1231984520",
+   "properties": {
+    "@id": "way/1231984520",
+    "amenity": "school",
+    "name": "المدارس الماسية المتطورة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 201126,
+    "grid_row": 201,
+    "grid_col": 126,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9050542,
+     31.895249
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1283851149",
+   "properties": {
+    "@id": "way/1283851149",
+    "addr:street": "شارع الأنوار",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 109169,
+    "grid_row": 109,
+    "grid_col": 169,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.952526,
+     31.977109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1307928414",
+   "properties": {
+    "@id": "way/1307928414",
+    "amenity": "school",
+    "name": "American Community School of Amman",
+    "religion": "no",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 132071,
+    "grid_row": 132,
+    "grid_col": 71,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8493047,
+     31.9594957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1327441301",
+   "properties": {
+    "@id": "way/1327441301",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 81179,
+    "grid_row": 81,
+    "grid_col": 179,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9647916,
+     32.0028631
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1341570468",
+   "properties": {
+    "@id": "way/1341570468",
+    "amenity": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 86155,
+    "grid_row": 86,
+    "grid_col": 155,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9388192,
+     31.9984887
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1456260334",
+   "properties": {
+    "@id": "way/1456260334",
+    "amenity": "school",
+    "education": "school",
+    "name": "Balance Academy School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 90133,
+    "grid_row": 90,
+    "grid_col": 133,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9156775,
+     31.9952384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1488059962",
+   "properties": {
+    "@id": "way/1488059962",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة القويسمة الثانوية للبنات",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 177172,
+    "grid_row": 177,
+    "grid_col": 172,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9539176,
+     31.9165325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672636",
+   "properties": {
+    "@id": "way/1496672636",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة الجويدة الثانوية للبنين",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 209156,
+    "grid_row": 209,
+    "grid_col": 156,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9365047,
+     31.8872707
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672638",
+   "properties": {
+    "@id": "way/1496672638",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة الجويدة الثانوية للبنات",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 211156,
+    "grid_row": 211,
+    "grid_col": 156,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9361089,
+     31.8861576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672640",
+   "properties": {
+    "@id": "way/1496672640",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة أكاديمية الرابحون",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 210158,
+    "grid_row": 210,
+    "grid_col": 158,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9385587,
+     31.8870251
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672644",
+   "properties": {
+    "@id": "way/1496672644",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة الجويدة الأساسية المختلطة الأولى والثانية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 212160,
+    "grid_row": 212,
+    "grid_col": 160,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.940938,
+     31.8851376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672647",
+   "properties": {
+    "@id": "way/1496672647",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة القصبة العلمية الحديثة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 211167,
+    "grid_row": 211,
+    "grid_col": 167,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.947885,
+     31.8856099
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672649",
+   "properties": {
+    "@id": "way/1496672649",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة الريان النموذجية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 215159,
+    "grid_row": 215,
+    "grid_col": 159,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.939232,
+     31.8825322
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672651",
+   "properties": {
+    "@id": "way/1496672651",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدارس وروضة اوسكار الدولية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 226157,
+    "grid_row": 226,
+    "grid_col": 157,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9371392,
+     31.8724706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672654",
+   "properties": {
+    "@id": "way/1496672654",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة وروضة ربوع مؤتة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 229144,
+    "grid_row": 229,
+    "grid_col": 144,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9230334,
+     31.8702166
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1496672658",
+   "properties": {
+    "@id": "way/1496672658",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة ضاحية الأمير علي الأساسية المختلطة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 235129,
+    "grid_row": 235,
+    "grid_col": 129,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9067018,
+     31.865386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779152",
+   "properties": {
+    "@id": "way/1497779152",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدارس نور الاردن الدوليه",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 180195,
+    "grid_row": 180,
+    "grid_col": 195,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9779723,
+     31.9124846
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779156",
+   "properties": {
+    "@id": "way/1497779156",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة آمنة بنت وهب الثانوية للبنات",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 186193,
+    "grid_row": 186,
+    "grid_col": 193,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9758268,
+     31.9075296
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779163",
+   "properties": {
+    "@id": "way/1497779163",
+    "amenity": "school",
+    "education": "school",
+    "mobile": "0797663133",
+    "name": "مدرسة وروضة اسوار القدس",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 192187,
+    "grid_row": 192,
+    "grid_col": 187,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9700667,
+     31.9026518
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779164",
+   "properties": {
+    "@id": "way/1497779164",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة أبوعلندا الثانوية للبنين",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 193183,
+    "grid_row": 193,
+    "grid_col": 183,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9657234,
+     31.9017873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779170",
+   "properties": {
+    "@id": "way/1497779170",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة براعم أبو علندا النموذجية",
+    "phone": "064161780",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 187179,
+    "grid_row": 187,
+    "grid_col": 179,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9611072,
+     31.9073683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779173",
+   "properties": {
+    "@id": "way/1497779173",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة و روضة المعادي النموذجية",
+    "phone": "064166576",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 178173,
+    "grid_row": 178,
+    "grid_col": 173,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9555964,
+     31.9151509
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779189",
+   "properties": {
+    "@id": "way/1497779189",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "grades": "1-7",
+    "name": "مدرسة يافا الاساسية للبنات",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 177171,
+    "grid_row": 177,
+    "grid_col": 171,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9529215,
+     31.916581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779195",
+   "properties": {
+    "@id": "way/1497779195",
+    "amenity": "school",
+    "education": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 179163,
+    "grid_row": 179,
+    "grid_col": 163,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9446141,
+     31.9146114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779199",
+   "properties": {
+    "@id": "way/1497779199",
+    "amenity": "school",
+    "education": "school",
+    "mobile": "0796634938",
+    "name": "مدارس مكة المكرمة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 183162,
+    "grid_row": 183,
+    "grid_col": 162,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9434704,
+     31.910828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779203",
+   "properties": {
+    "@id": "way/1497779203",
+    "amenity": "school",
+    "education": "school",
+    "name": "أكاديمية خطى الأردن",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 187161,
+    "grid_row": 187,
+    "grid_col": 161,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9427517,
+     31.9078085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779215",
+   "properties": {
+    "@id": "way/1497779215",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدارس الحصان العربي الدولية",
+    "phone": "064736999",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 186164,
+    "grid_row": 186,
+    "grid_col": 164,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9453615,
+     31.9078112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779216",
+   "properties": {
+    "@id": "way/1497779216",
+    "amenity": "school",
+    "education": "school",
+    "name": "روضة ومدارس الجيل الصالح",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 187160,
+    "grid_row": 187,
+    "grid_col": 160,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9415812,
+     31.9077018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779218",
+   "properties": {
+    "@id": "way/1497779218",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة الوطن العربي",
+    "phone": "064165533",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 185166,
+    "grid_row": 185,
+    "grid_col": 166,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9474001,
+     31.9094276
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779219",
+   "properties": {
+    "@id": "way/1497779219",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة تسنيم",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 185168,
+    "grid_row": 185,
+    "grid_col": 168,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9502425,
+     31.9087941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779232",
+   "properties": {
+    "@id": "way/1497779232",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدارس قرطبة الدولية",
+    "name:en": "Qurtoba International Schools",
+    "phone": "064160018",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 188166,
+    "grid_row": 188,
+    "grid_col": 166,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9472988,
+     31.9066474
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1497779238",
+   "properties": {
+    "@id": "way/1497779238",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدارس الوطن العربي",
+    "name:en": "Al Watan Al Arabi Schools",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 189170,
+    "grid_row": 189,
+    "grid_col": 170,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9513171,
+     31.9056953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1498181073",
+   "properties": {
+    "@id": "way/1498181073",
+    "amenity": "school",
+    "education": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 216075,
+    "grid_row": 216,
+    "grid_col": 75,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8502552,
+     31.8833137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499715012",
+   "properties": {
+    "@id": "way/1499715012",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة أم هاني الثانوية للبنات",
+    "phone": "064788322",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 170179,
+    "grid_row": 170,
+    "grid_col": 179,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9620223,
+     31.9223182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499715013",
+   "properties": {
+    "@id": "way/1499715013",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "grades": "0",
+    "name": "روضة شمس الغد النموذجية",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 167176,
+    "grid_row": 167,
+    "grid_col": 176,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9589548,
+     31.925208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499715014",
+   "properties": {
+    "@id": "way/1499715014",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة ام نوارة الثانوية للبنات",
+    "phone": "0796479245",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 163179,
+    "grid_row": 163,
+    "grid_col": 179,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9622974,
+     31.9282845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499715015",
+   "properties": {
+    "@id": "way/1499715015",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "روضة أزهار الإسلام",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 163177,
+    "grid_row": 163,
+    "grid_col": 177,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9600616,
+     31.9282947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499718833",
+   "properties": {
+    "@id": "way/1499718833",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة المأمون الأساسية الأولى",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 158170,
+    "grid_row": 158,
+    "grid_col": 170,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9528822,
+     31.9333126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499718834",
+   "properties": {
+    "@id": "way/1499718834",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة بلال بن رباح",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 157170,
+    "grid_row": 157,
+    "grid_col": 170,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9528041,
+     31.9340711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1499718836",
+   "properties": {
+    "@id": "way/1499718836",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "روضة ومدارس الشرق",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 158180,
+    "grid_row": 158,
+    "grid_col": 180,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9632657,
+     31.9329003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1502983116",
+   "properties": {
+    "@id": "way/1502983116",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة المنار الاساسية",
+    "phone": "064744023",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 182153,
+    "grid_row": 182,
+    "grid_col": 153,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9343092,
+     31.9122021
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1502983122",
+   "properties": {
+    "@id": "way/1502983122",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة الاميرة تغريد الثانوية للبنات",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 162167,
+    "grid_row": 162,
+    "grid_col": 167,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.949269,
+     31.9296697
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1502983123",
+   "properties": {
+    "@id": "way/1502983123",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسه صفية بن عبد المطلب",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 163167,
+    "grid_row": 163,
+    "grid_col": 167,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9492386,
+     31.9291626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1502983128",
+   "properties": {
+    "@id": "way/1502983128",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة ام القرى",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 161172,
+    "grid_row": 161,
+    "grid_col": 172,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9546475,
+     31.9309498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505406010",
+   "properties": {
+    "@id": "way/1505406010",
+    "amenity": "school",
+    "education": "school",
+    "name": "ميسلون",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 159128,
+    "grid_row": 159,
+    "grid_col": 128,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9081087,
+     31.9335139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1547940486",
+   "properties": {
+    "@id": "way/1547940486",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة الملكة نور الثانوية للبنات",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 163153,
+    "grid_row": 163,
+    "grid_col": 153,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9346221,
+     31.9289996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1547940487",
+   "properties": {
+    "@id": "way/1547940487",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة نسيبة المازنية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 163153,
+    "grid_row": 163,
+    "grid_col": 153,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9341169,
+     31.9293379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1547940488",
+   "properties": {
+    "@id": "way/1547940488",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة الشيماء الأساسية المختلطة",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 163153,
+    "grid_row": 163,
+    "grid_col": 153,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9346506,
+     31.9295338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1547940489",
+   "properties": {
+    "@id": "way/1547940489",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدارس الماجد الدولية",
+    "phone": "(06) 473 0009",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 169151,
+    "grid_row": 169,
+    "grid_col": 151,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9317595,
+     31.9239137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1547956650",
+   "properties": {
+    "@id": "way/1547956650",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة طلائع الأردن",
+    "phone": "064777040",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 149155,
+    "grid_row": 149,
+    "grid_col": 155,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9370658,
+     31.941822
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1547956651",
+   "properties": {
+    "@id": "way/1547956651",
+    "amenity": "school",
+    "denomination": "catholic",
+    "education": "school",
+    "name": "مدرسة البطريركيّة اللّاتينيّة الأشرفيّة",
+    "name:en": "Latin Patriarchate National School Ashrafieh",
+    "phone": "064776015",
+    "religion": "christian",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 150154,
+    "grid_row": 150,
+    "grid_col": 154,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9363492,
+     31.9406315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1548369375",
+   "properties": {
+    "@id": "way/1548369375",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدارس حطين الحديثة",
+    "name:en": "Hittein Modern School",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 187156,
+    "grid_row": 187,
+    "grid_col": 156,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9367474,
+     31.9077029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1548464834",
+   "properties": {
+    "@id": "way/1548464834",
+    "amenity": "school",
+    "denomination": "sunni",
+    "education": "school",
+    "name": "مدرسة أم عمار الثانوية للبنات",
+    "religion": "muslim",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 113185,
+    "grid_row": 113,
+    "grid_col": 185,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9702556,
+     31.9738974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1548467126",
+   "properties": {
+    "@id": "way/1548467126",
+    "amenity": "school",
+    "education": "school",
+    "name": "مدرسة النصر الصناعية",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 140191,
+    "grid_row": 140,
+    "grid_col": 191,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.975858,
+     31.948591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1548467127",
+   "properties": {
+    "@id": "way/1548467127",
+    "amenity": "school",
+    "education": "school",
+    "@geometry": "center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 136187,
+    "grid_row": 136,
+    "grid_col": 187,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "bbox_center_of_OSM_way"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9714845,
+     31.9528994
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1654278212",
+   "properties": {
+    "@id": "node/1654278212",
+    "amenity": "school",
+    "name": "Modern American School",
+    "name:en": "Modern American School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 139081,
+    "grid_row": 139,
+    "grid_col": 81,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8592087,
+     31.9522127
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1843675121",
+   "properties": {
+    "@id": "node/1843675121",
+    "amenity": "school",
+    "name": "UNRWA School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 148165,
+    "grid_row": 148,
+    "grid_col": 165,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9472296,
+     31.9427705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1923635522",
+   "properties": {
+    "@id": "node/1923635522",
+    "amenity": "school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 20134,
+    "grid_row": 20,
+    "grid_col": 134,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9188019,
+     32.0583405
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2123850899",
+   "properties": {
+    "@id": "node/2123850899",
+    "amenity": "school",
+    "designation": "University",
+    "name": "W.I.S.E University",
+    "name:en": "W.I.S.E University",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 71151,
+    "grid_row": 71,
+    "grid_col": 151,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9351039,
+     32.0117871
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2166942919",
+   "properties": {
+    "@id": "node/2166942919",
+    "amenity": "school",
+    "name": "School Bayader Wadi Seer",
+    "name:en": "School Bayader Wadi Seer",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 143053,
+    "grid_row": 143,
+    "grid_col": 53,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8291977,
+     31.9500705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2166996411",
+   "properties": {
+    "@id": "node/2166996411",
+    "amenity": "school",
+    "name": "UN - wadiSir College",
+    "name:en": "UN - wadiSir College",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 145053,
+    "grid_row": 145,
+    "grid_col": 53,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8297229,
+     31.9475306
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2698211163",
+   "properties": {
+    "@id": "node/2698211163",
+    "amenity": "school",
+    "name": "Al-Omareyah Schools (Girls, IB, kindergarten, primary and administration)",
+    "name:ar": "المدارس العمرية (مدرسة البنات، العالمية، الحضانة، الأساسية والإدارة العامة)",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 97106,
+    "grid_row": 97,
+    "grid_col": 106,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8869039,
+     31.9895818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2698211164",
+   "properties": {
+    "@id": "node/2698211164",
+    "amenity": "school",
+    "name": "Al-Omareyah Schools (Boys)",
+    "name:ar": "المدارس العمرية (بنين)",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 105109,
+    "grid_row": 105,
+    "grid_col": 109,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8892669,
+     31.9824975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2698240012",
+   "properties": {
+    "@id": "node/2698240012",
+    "amenity": "school",
+    "name": "Cambridge Schools",
+    "name:ar": "مدارس كامبريدج",
+    "name:en": "Cambridge Schools",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 107099,
+    "grid_row": 107,
+    "grid_col": 99,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.87891,
+     31.9813095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2718575160",
+   "properties": {
+    "@id": "node/2718575160",
+    "addr:street": "شارع الملك عبدالله الثاني ابن الحسين",
+    "amenity": "school",
+    "name": "مدرسة وروضة المهاجرين و الأنصار",
+    "phone": "065336729/ 07 8675 8818",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 68063,
+    "grid_row": 68,
+    "grid_col": 63,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.842353,
+     32.0167661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3268907111",
+   "properties": {
+    "@id": "node/3268907111",
+    "addr:city": "عمان",
+    "amenity": "school",
+    "name": "المدرسة الكندية",
+    "name:ar": "المدرسة الكندية",
+    "name:en": "Canadian School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 151088,
+    "grid_row": 151,
+    "grid_col": 88,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8663177,
+     31.9413407
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345883",
+   "properties": {
+    "@id": "node/3315345883",
+    "amenity": "school",
+    "name": "مدرسة حليمة السعدية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 103233,
+    "grid_row": 103,
+    "grid_col": 233,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0206676,
+     31.9809302
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345888",
+   "properties": {
+    "@id": "node/3315345888",
+    "amenity": "school",
+    "name": "مدرسة الفوز النموذجية الخاصة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 104237,
+    "grid_row": 104,
+    "grid_col": 237,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0248504,
+     31.9806066
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345897",
+   "properties": {
+    "@id": "node/3315345897",
+    "amenity": "school",
+    "name": "روضة مواكب النور",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 102237,
+    "grid_row": 102,
+    "grid_col": 237,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0246166,
+     31.981944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345910",
+   "properties": {
+    "@id": "node/3315345910",
+    "amenity": "school",
+    "name": "مدرسة انيسة بنت كعب الثانوية الشاملة للبنات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 97236,
+    "grid_row": 97,
+    "grid_col": 236,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0245376,
+     31.9867173
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345928",
+   "properties": {
+    "@id": "node/3315345928",
+    "amenity": "school",
+    "name": "مدرسة محمد الأنسي",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 94235,
+    "grid_row": 94,
+    "grid_col": 235,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0235246,
+     31.9893366
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345933",
+   "properties": {
+    "@id": "node/3315345933",
+    "amenity": "school",
+    "name": "مدرسة براعم التطوير النموذجية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 94235,
+    "grid_row": 94,
+    "grid_col": 235,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0230443,
+     31.9894415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345939",
+   "properties": {
+    "@id": "node/3315345939",
+    "amenity": "school",
+    "name": "روضة شعلة الاسلام الخاصة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 92237,
+    "grid_row": 92,
+    "grid_col": 237,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.025895,
+     31.9906965
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3315345960",
+   "properties": {
+    "@id": "node/3315345960",
+    "amenity": "school",
+    "name": "مدرسة براعم التطوير الخاصة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 96233,
+    "grid_row": 96,
+    "grid_col": 233,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.020793,
+     31.9871581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3317538755",
+   "properties": {
+    "@id": "node/3317538755",
+    "amenity": "school",
+    "name": "مدرسة اسكان ماركا اساسية مختلطة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 101231,
+    "grid_row": 101,
+    "grid_col": 231,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0190902,
+     31.9832273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3317545264",
+   "properties": {
+    "@id": "node/3317545264",
+    "amenity": "school",
+    "name": "مدرسة اليوبيل الذهبي الثانوية للبنات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 92232,
+    "grid_row": 92,
+    "grid_col": 232,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0205813,
+     31.9915256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3317545269",
+   "properties": {
+    "@id": "node/3317545269",
+    "amenity": "school",
+    "name": "مدرسة اليوبيل الذهبي الثانوية للبنات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 91232,
+    "grid_row": 91,
+    "grid_col": 232,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0201792,
+     31.9919603
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3317545274",
+   "properties": {
+    "@id": "node/3317545274",
+    "amenity": "school",
+    "name": "مدرسة اليوبيل الذهبي الاساسية المختلطة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 91233,
+    "grid_row": 91,
+    "grid_col": 233,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0211093,
+     31.991949
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3655798865",
+   "properties": {
+    "@id": "node/3655798865",
+    "addr:city": "Amman",
+    "addr:housenumber": "22",
+    "addr:street": "Queen Rania Street",
+    "amenity": "school",
+    "name": "Qasid Institute",
+    "note": "Qasid Institute is a school for the Arabic language.",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 98114,
+    "grid_row": 98,
+    "grid_col": 114,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8955082,
+     31.9884395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3745083067",
+   "properties": {
+    "@id": "node/3745083067",
+    "amenity": "school",
+    "name": "Mayar International School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 93101,
+    "grid_row": 93,
+    "grid_col": 101,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8818374,
+     31.9939579
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4185520798",
+   "properties": {
+    "@id": "node/4185520798",
+    "amenity": "school",
+    "name": "Brighter Horizons Academy",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 108080,
+    "grid_row": 108,
+    "grid_col": 80,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8589679,
+     31.9805848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4281262660",
+   "properties": {
+    "@id": "node/4281262660",
+    "addr:city": "الرصيفة",
+    "amenity": "school",
+    "name": "مدرسة الرشيد الثانوية للبنين",
+    "name:en": "Al-Rasheed High School for boys",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 61218,
+    "grid_row": 61,
+    "grid_col": 218,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.0059543,
+     32.0197049
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4294609590",
+   "properties": {
+    "@id": "node/4294609590",
+    "amenity": "school",
+    "name": "kurs",
+    "name:en": "kurs",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 62080,
+    "grid_row": 62,
+    "grid_col": 80,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.860237,
+     32.0221191
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4301448540",
+   "properties": {
+    "@id": "node/4301448540",
+    "addr:city": "عمان",
+    "addr:housenumber": "8",
+    "addr:street": "Sawad Bin Amro Street",
+    "amenity": "school",
+    "email": "arqam1@gmail.com",
+    "name": "مدارس دارالأرقم الإسلامية وعمان الدولية",
+    "name:en": "Dar Alarqm Islamic Schools",
+    "opening_hours": "Sa-Th 07:30-14:30",
+    "phone": "+96265153333",
+    "website": "http://www.alarqamschools.com/",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 87113,
+    "grid_row": 87,
+    "grid_col": 113,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8948164,
+     31.998454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4424239793",
+   "properties": {
+    "@id": "node/4424239793",
+    "addr:housenumber": "42",
+    "addr:street": "Um Amara",
+    "amenity": "school",
+    "name": "Twinkle little star center",
+    "name:ar": "Twinkle little star center",
+    "name:en": "Twinkle little star center",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 87107,
+    "grid_row": 87,
+    "grid_col": 107,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8879386,
+     31.9991582
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4451587089",
+   "properties": {
+    "@id": "node/4451587089",
+    "amenity": "school",
+    "name": "مدرسة الفيحاء",
+    "name:en": "Al-Faiha School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 12117,
+    "grid_row": 12,
+    "grid_col": 117,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9009726,
+     32.0662308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4584726190",
+   "properties": {
+    "@id": "node/4584726190",
+    "amenity": "school",
+    "name": "Whitman Academy",
+    "name:ar": "Whitman Academy",
+    "name:en": "Whitman Academy",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 116016,
+    "grid_row": 116,
+    "grid_col": 16,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.7913888,
+     31.9749504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4833586754",
+   "properties": {
+    "@id": "node/4833586754",
+    "amenity": "school",
+    "name": "مدرسة النخبة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 98066,
+    "grid_row": 98,
+    "grid_col": 66,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8444084,
+     31.9894842
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5203155722",
+   "properties": {
+    "@id": "node/5203155722",
+    "amenity": "school",
+    "name": "مدرسة عين جالوت الشاملة للبنات",
+    "name:en": "Ain jalot school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 114119,
+    "grid_row": 114,
+    "grid_col": 119,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9002709,
+     31.9742494
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5217374522",
+   "properties": {
+    "@id": "node/5217374522",
+    "amenity": "school",
+    "name": "ليزن",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 87131,
+    "grid_row": 87,
+    "grid_col": 131,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9130912,
+     31.9985373
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5246634223",
+   "properties": {
+    "@id": "node/5246634223",
+    "amenity": "school",
+    "name": "مدارس اجياد الدولية",
+    "name:ar": "مدارس اجياد الدولية",
+    "name:en": "Ajyad international school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 106173,
+    "grid_row": 106,
+    "grid_col": 173,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9570963,
+     31.9800784
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5273413621",
+   "properties": {
+    "@id": "node/5273413621",
+    "amenity": "school",
+    "name": "مدرسة سفانة بنت حاتم الإعدادية للبنات",
+    "name:en": "Safanah bint Hatim public school for girls",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 114175,
+    "grid_row": 114,
+    "grid_col": 175,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9595761,
+     31.9731638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5284659021",
+   "properties": {
+    "@id": "node/5284659021",
+    "amenity": "school",
+    "name": "مدرسة عين كارم الاساسية",
+    "name:en": "Ain karem elementari school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 110177,
+    "grid_row": 110,
+    "grid_col": 177,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.961769,
+     31.9760691
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5414863321",
+   "properties": {
+    "@id": "node/5414863321",
+    "amenity": "school",
+    "name": "مدرسة الاسراء الاساسية المختلطة",
+    "name:en": "Al-Isra' elementary public school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 104129,
+    "grid_row": 104,
+    "grid_col": 129,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9107181,
+     31.9826205
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5487949722",
+   "properties": {
+    "@id": "node/5487949722",
+    "addr:housenumber": "26",
+    "addr:street": "شارع الزعتري",
+    "amenity": "school",
+    "name": "Society for the Care of Gifted Autistic Children",
+    "name:en": "Society for the Care of Gifted Autistic Children",
+    "opening_hours": "Su-Th 09:00-17:00",
+    "operator": "Society for the Care of Gifted Autistic Children",
+    "phone": "+962795011068",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 64100,
+    "grid_row": 64,
+    "grid_col": 100,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8808617,
+     32.0198426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5549971522",
+   "properties": {
+    "@id": "node/5549971522",
+    "amenity": "school",
+    "name": "مدرسة البنيات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 199106,
+    "grid_row": 199,
+    "grid_col": 106,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8834656,
+     31.8983694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5650256351",
+   "properties": {
+    "@id": "node/5650256351",
+    "amenity": "school",
+    "name": "المدرسة الريادية",
+    "name:en": "Al Ryadia School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 69102,
+    "grid_row": 69,
+    "grid_col": 102,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8828562,
+     32.0152918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5675051622",
+   "properties": {
+    "@id": "node/5675051622",
+    "amenity": "school",
+    "name": "حروف",
+    "name:en": "Horof",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 33142,
+    "grid_row": 33,
+    "grid_col": 142,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9262571,
+     32.0466994
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5824803954",
+   "properties": {
+    "@id": "node/5824803954",
+    "amenity": "school",
+    "name": "مدرسة النزهة المهنية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 117151,
+    "grid_row": 117,
+    "grid_col": 151,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9341688,
+     31.9704349
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6443922862",
+   "properties": {
+    "@id": "node/6443922862",
+    "addr:street": "Ibn Allan Al-Shafe'i Street",
+    "amenity": "school",
+    "fixme": "name",
+    "name:en": "Telaa Al Ali Essential School For Boys",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 95084,
+    "grid_row": 95,
+    "grid_col": 84,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8638181,
+     31.9919681
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6456545308",
+   "properties": {
+    "@id": "node/6456545308",
+    "amenity": "school",
+    "fixme": "addr:street",
+    "name": "Oxford Schools",
+    "name:ar": "مدارس اكسفورد",
+    "name:en": "Oxford Schools",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 92133,
+    "grid_row": 92,
+    "grid_col": 133,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9152481,
+     31.9935866
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6473354176",
+   "properties": {
+    "@id": "node/6473354176",
+    "addr:street": "شارع ضيف الله الهبارنة",
+    "amenity": "school",
+    "fixme": "name",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 82160,
+    "grid_row": 82,
+    "grid_col": 160,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9444332,
+     32.0020963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6478975765",
+   "properties": {
+    "@id": "node/6478975765",
+    "addr:street": "شارع سلامة مهاوش الحبارنة",
+    "amenity": "school",
+    "fixme": "name",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 93186,
+    "grid_row": 93,
+    "grid_col": 186,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9713693,
+     31.9910684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6486325386",
+   "properties": {
+    "@id": "node/6486325386",
+    "addr:housenumber": "162",
+    "addr:street": "شارع هند بنت عتبة",
+    "amenity": "school",
+    "name": "Al-Miqat Islamic Academy",
+    "name:ar": "روضة ومدارس اكاديمية الميقات الاسلامية",
+    "name:en": "Al-Miqat Islamic Academy",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 99188,
+    "grid_row": 99,
+    "grid_col": 188,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9733206,
+     31.9863559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6498080347",
+   "properties": {
+    "@id": "node/6498080347",
+    "addr:housenumber": "116",
+    "addr:street": "شارع عاكف الفايز",
+    "addr:unit": "ا",
+    "amenity": "school",
+    "name": "Almanhal Int. School",
+    "name:ar": "مدرسة المنهل العربية",
+    "name:en": "Almanhal Int. School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 70103,
+    "grid_row": 70,
+    "grid_col": 103,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8841398,
+     32.0139188
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6643855756",
+   "properties": {
+    "@id": "node/6643855756",
+    "amenity": "school",
+    "name": "Alhoffaz International  اكاديمية الحفاظ",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 199125,
+    "grid_row": 199,
+    "grid_col": 125,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9035483,
+     31.8972462
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6643944954",
+   "properties": {
+    "@id": "node/6643944954",
+    "amenity": "school",
+    "name": "Al Mehwar International Schools مدارس المحور",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 203101,
+    "grid_row": 203,
+    "grid_col": 101,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8787467,
+     31.8944752
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6771250034",
+   "properties": {
+    "@id": "node/6771250034",
+    "amenity": "school",
+    "name": "مدرسة القمر الاسلامية",
+    "phone": "(06) 438 8669",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 167143,
+    "grid_row": 167,
+    "grid_col": 143,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9241753,
+     31.9262028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7009906685",
+   "properties": {
+    "@id": "node/7009906685",
+    "amenity": "school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 18108,
+    "grid_row": 18,
+    "grid_col": 108,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8913326,
+     32.0612285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7109645700",
+   "properties": {
+    "@id": "node/7109645700",
+    "addr:housenumber": "15",
+    "addr:street": "شارع علي رضا الركابي",
+    "amenity": "school",
+    "name": "The Ahliyyah School for Girls",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 142148,
+    "grid_row": 142,
+    "grid_col": 148,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9296798,
+     31.9484208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7204137886",
+   "properties": {
+    "@id": "node/7204137886",
+    "amenity": "school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 155156,
+    "grid_row": 155,
+    "grid_col": 156,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9379714,
+     31.9360025
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7467052130",
+   "properties": {
+    "@id": "node/7467052130",
+    "amenity": "school",
+    "operator:type": "private",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 111177,
+    "grid_row": 111,
+    "grid_col": 177,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9614671,
+     31.9756504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7467052131",
+   "properties": {
+    "@id": "node/7467052131",
+    "amenity": "school",
+    "name": "مدرسه المعتصم للبنين",
+    "operator:type": "public",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 110179,
+    "grid_row": 110,
+    "grid_col": 179,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9636705,
+     31.9765549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7467052134",
+   "properties": {
+    "@id": "node/7467052134",
+    "amenity": "school",
+    "name": "مدرسه زينب بنت الرسول",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 111177,
+    "grid_row": 111,
+    "grid_col": 177,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9613364,
+     31.9753001
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7467069441",
+   "properties": {
+    "@id": "node/7467069441",
+    "amenity": "school",
+    "name": "مدرسه الزبيديه الثانويه الشامله للبنات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 112170,
+    "grid_row": 112,
+    "grid_col": 170,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9535837,
+     31.9745925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7467302327",
+   "properties": {
+    "@id": "node/7467302327",
+    "amenity": "school",
+    "name": "مدرسة الزبيدية الثانوية للبنات",
+    "name:en": "Al Zubaidieh highschool for girls",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 112170,
+    "grid_row": 112,
+    "grid_col": 170,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9535837,
+     31.9745925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7467307950",
+   "properties": {
+    "@id": "node/7467307950",
+    "amenity": "school",
+    "operator:type": "public",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 114175,
+    "grid_row": 114,
+    "grid_col": 175,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9596008,
+     31.9731176
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7474710271",
+   "properties": {
+    "@id": "node/7474710271",
+    "amenity": "school",
+    "name": "مدرسة طيور الجنة الأساسية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 171145,
+    "grid_row": 171,
+    "grid_col": 145,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9255,
+     31.9224108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7549968080",
+   "properties": {
+    "@id": "node/7549968080",
+    "amenity": "school",
+    "name": "مدرسة الامير راشد بن حسن للبنين",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 169154,
+    "grid_row": 169,
+    "grid_col": 154,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9349684,
+     31.9235899
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7549977781",
+   "properties": {
+    "@id": "node/7549977781",
+    "amenity": "school",
+    "name": "مدارس الاصالة المعاصرة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 200120,
+    "grid_row": 200,
+    "grid_col": 120,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8982891,
+     31.8968575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7549987980",
+   "properties": {
+    "@id": "node/7549987980",
+    "amenity": "school",
+    "name": "المدارس الايوبية الحديثة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 181139,
+    "grid_row": 181,
+    "grid_col": 139,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9193572,
+     31.9134776
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7549994850",
+   "properties": {
+    "@id": "node/7549994850",
+    "amenity": "school",
+    "name": "مدرسة الحنسبة الثانوية للبنات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 193125,
+    "grid_row": 193,
+    "grid_col": 125,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9039745,
+     31.9030901
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7555065660",
+   "properties": {
+    "@id": "node/7555065660",
+    "amenity": "school",
+    "name": "الروضة الهانئة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 150134,
+    "grid_row": 150,
+    "grid_col": 134,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9147224,
+     31.941513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557406874",
+   "properties": {
+    "@id": "node/7557406874",
+    "amenity": "school",
+    "name": "مدرسة ابو هريرة الثانية الثانية للبنين",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 168126,
+    "grid_row": 168,
+    "grid_col": 126,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9060068,
+     31.9250008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557417224",
+   "properties": {
+    "@id": "node/7557417224",
+    "amenity": "school",
+    "name": "مدرسة الاميرة سلمى بنت الحسين الثانوية للبنات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 158136,
+    "grid_row": 158,
+    "grid_col": 136,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9163211,
+     31.9339161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557417693",
+   "properties": {
+    "@id": "node/7557417693",
+    "addr:city": "عمان",
+    "addr:housenumber": "نزال",
+    "addr:street": "شارع لينا النابلسي",
+    "amenity": "school",
+    "grades": "1 to 11",
+    "name": "مدرسة حي نزال الثانوية المهنية للبنات",
+    "religion": "muslim",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 159135,
+    "grid_row": 159,
+    "grid_col": 135,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.915384,
+     31.9330477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557418279",
+   "properties": {
+    "@id": "node/7557418279",
+    "amenity": "school",
+    "name": "مدرسة نسيبة بنت كعب الاساسية للبنات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 159135,
+    "grid_row": 159,
+    "grid_col": 135,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9157781,
+     31.9335619
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557423915",
+   "properties": {
+    "@id": "node/7557423915",
+    "amenity": "school",
+    "name": "مدرسة الاكاديمية الاندلسية العربية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 165128,
+    "grid_row": 165,
+    "grid_col": 128,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9082572,
+     31.9283187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557424924",
+   "properties": {
+    "@id": "node/7557424924",
+    "amenity": "school",
+    "name": "مدرسة ابو هريرة الثانوية للبنين",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 168126,
+    "grid_row": 168,
+    "grid_col": 126,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9053816,
+     31.9250744
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557425803",
+   "properties": {
+    "@id": "node/7557425803",
+    "amenity": "school",
+    "name": "الاكاديمية العربية الاندلسية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 160135,
+    "grid_row": 160,
+    "grid_col": 135,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.91546,
+     31.9321616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557427236",
+   "properties": {
+    "@id": "node/7557427236",
+    "amenity": "school",
+    "name": "روضة عشتار",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 183147,
+    "grid_row": 183,
+    "grid_col": 147,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.927189,
+     31.911494
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7557431121",
+   "properties": {
+    "@id": "node/7557431121",
+    "amenity": "school",
+    "name": "روضة الياسمين",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 177135,
+    "grid_row": 177,
+    "grid_col": 135,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9151253,
+     31.9174378
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7884333385",
+   "properties": {
+    "@id": "node/7884333385",
+    "amenity": "school",
+    "name": "مدرسة برهان كمال",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 167121,
+    "grid_row": 167,
+    "grid_col": 121,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.900641,
+     31.9260678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7930470675",
+   "properties": {
+    "@id": "node/7930470675",
+    "amenity": "school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 109069,
+    "grid_row": 109,
+    "grid_col": 69,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8474355,
+     31.980252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7930470678",
+   "properties": {
+    "@id": "node/7930470678",
+    "amenity": "school",
+    "name": "Dor Almanthour School",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 105081,
+    "grid_row": 105,
+    "grid_col": 81,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8603046,
+     31.9831597
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8778430398",
+   "properties": {
+    "@id": "node/8778430398",
+    "amenity": "school",
+    "name": "مدرسة نديم الملاح",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 137056,
+    "grid_row": 137,
+    "grid_col": 56,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8331275,
+     31.9549329
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9135175287",
+   "properties": {
+    "@id": "node/9135175287",
+    "amenity": "school",
+    "name": "مدرسة وادي السير المهنية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 139044,
+    "grid_row": 139,
+    "grid_col": 44,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.820505,
+     31.953741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9135175288",
+   "properties": {
+    "@id": "node/9135175288",
+    "amenity": "school",
+    "name": "مدرسة وادي السير الأساسية للبنين",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 138045,
+    "grid_row": 138,
+    "grid_col": 45,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8215446,
+     31.9541558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9135175289",
+   "properties": {
+    "@id": "node/9135175289",
+    "amenity": "school",
+    "name": "مدرسة أم القرى",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 137045,
+    "grid_row": 137,
+    "grid_col": 45,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8208869,
+     31.9550161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9396145617",
+   "properties": {
+    "@id": "node/9396145617",
+    "amenity": "school",
+    "name": "area2",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 87137,
+    "grid_row": 87,
+    "grid_col": 137,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9193085,
+     31.998541
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9734735927",
+   "properties": {
+    "@id": "node/9734735927",
+    "amenity": "school",
+    "check_date": "2022-05-12",
+    "name": "مدارس نور المعارف",
+    "name:ar": "مدارس نور المعارف",
+    "operator:type": "private",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 139062,
+    "grid_row": 139,
+    "grid_col": 62,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8391205,
+     31.9530968
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10925355575",
+   "properties": {
+    "@id": "node/10925355575",
+    "addr:housenumber": "16",
+    "addr:street": "شارع أحمد سليمان النجداوي",
+    "amenity": "school",
+    "contact:facebook": "https://www.facebook.com/100069112704982/",
+    "name": "مركز خليل الرحمن القرأني للاناث",
+    "name:ar": "مركز خليل الرحمن القرأني للاناث",
+    "name:en": "Khalil Al Rahman Quranic Center For Females",
+    "phone": "+962 7 9009 7971",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 112092,
+    "grid_row": 112,
+    "grid_col": 92,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8717034,
+     31.9764904
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11204391410",
+   "properties": {
+    "@id": "node/11204391410",
+    "amenity": "school",
+    "name": "مدرسه ابن تيميه",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 109175,
+    "grid_row": 109,
+    "grid_col": 175,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9593179,
+     31.977103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12827881296",
+   "properties": {
+    "@id": "node/12827881296",
+    "amenity": "school",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 69154,
+    "grid_row": 69,
+    "grid_col": 154,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9387149,
+     32.0134362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13518984301",
+   "properties": {
+    "@id": "node/13518984301",
+    "addr:street": "شارع نالتشك",
+    "amenity": "school",
+    "name": "Alkhamael Schools",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 179072,
+    "grid_row": 179,
+    "grid_col": 72,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.848336,
+     31.9168306
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13715262401",
+   "properties": {
+    "@id": "node/13715262401",
+    "addr:street": "شارع التباشير ممر 3",
+    "amenity": "school",
+    "name": "Asfour",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 129084,
+    "grid_row": 129,
+    "grid_col": 84,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8621145,
+     31.9619515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13946425401",
+   "properties": {
+    "@id": "node/13946425401",
+    "addr:street": "شارع الملكة رانيا العبد الله",
+    "amenity": "school",
+    "check_date": "2026-06-17",
+    "education": "school",
+    "name": "Kingston International Schools",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 93109,
+    "grid_row": 93,
+    "grid_col": 109,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8898879,
+     31.993616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14134744402",
+   "properties": {
+    "@id": "node/14134744402",
+    "addr:street": "شارع عبد الهادي السليم",
+    "amenity": "school",
+    "name": "مدرسة اليادوده الثانوية الأوله للبنين",
+    "opening_hours": "24/7",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 256130,
+    "grid_row": 256,
+    "grid_col": 130,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9076648,
+     31.8458906
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14136354501",
+   "properties": {
+    "@id": "node/14136354501",
+    "addr:street": "شارع زيد بن خالد",
+    "amenity": "school",
+    "name": "مدرسة شمس المملكة",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 235143,
+    "grid_row": 235,
+    "grid_col": 143,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9224292,
+     31.8646038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14136354701",
+   "properties": {
+    "@id": "node/14136354701",
+    "amenity": "school",
+    "name": "روضة و مدرسة أكاديمية الربان",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 235144,
+    "grid_row": 235,
+    "grid_col": 144,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9230886,
+     31.8641477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14136354702",
+   "properties": {
+    "@id": "node/14136354702",
+    "addr:street": "شارع زيد بن خالد",
+    "amenity": "school",
+    "name": "روضة و مدرسة أكاديمية الربان",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 235144,
+    "grid_row": 235,
+    "grid_col": 144,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": true,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9230886,
+     31.8641477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14138197311",
+   "properties": {
+    "@id": "node/14138197311",
+    "amenity": "school",
+    "name": "مدارس قبة المقدس الدولية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 248141,
+    "grid_row": 248,
+    "grid_col": 141,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9189411,
+     31.8525684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14215242001",
+   "properties": {
+    "@id": "node/14215242001",
+    "amenity": "school",
+    "name": "عقيق العالمية",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 194076,
+    "grid_row": 194,
+    "grid_col": 76,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8521873,
+     31.9028299
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14215242101",
+   "properties": {
+    "@id": "node/14215242101",
+    "amenity": "school",
+    "name": "Challengers International",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 189078,
+    "grid_row": 189,
+    "grid_col": 78,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8548965,
+     31.9076109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14234754201",
+   "properties": {
+    "@id": "node/14234754201",
+    "amenity": "school",
+    "name": "مدارس خليل الرحمن",
+    "name:en": "Khalil Al Rahman Academy",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 123083,
+    "grid_row": 123,
+    "grid_col": 83,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.862198,
+     31.9671738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14234754401",
+   "properties": {
+    "@id": "node/14234754401",
+    "amenity": "school",
+    "name": "الرهبات",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 185077,
+    "grid_row": 185,
+    "grid_col": 77,
+    "school_name_missing": false,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.8531217,
+     31.9115775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14263204401",
+   "properties": {
+    "@id": "node/14263204401",
+    "addr:street": "شارع الرينبو",
+    "amenity": "school",
+    "name:en": "LACC",
+    "website": "https://lacclanguage.com/",
+    "urban_gam_included": true,
+    "grid_cell_id_100m": 141147,
+    "grid_row": 141,
+    "grid_col": 147,
+    "school_name_missing": true,
+    "potential_duplicate_same_name_25m": false,
+    "coordinate_representation": "OSM_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9285308,
+     31.948982
+    ]
+   }
+  }
+ ]
+}
