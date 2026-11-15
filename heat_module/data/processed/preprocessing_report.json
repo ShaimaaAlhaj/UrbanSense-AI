@@ -1,0 +1,49 @@
+{
+    "status": "SUCCESS",
+    "dataset_name": "Amman_Heat_Preprocessed_2026",
+    "total_cells": 41524,
+    "original_file_intact": true,
+    "original_file_path": "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\Amman_Heat_Master_Dataset_2026.csv",
+    "processed_files": {
+        "full_parquet": "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\Amman_Heat_Preprocessed_2026.parquet",
+        "full_csv": "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\Amman_Heat_Preprocessed_2026.csv",
+        "dashboard_summary_csv": "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\Amman_Heat_Priority_Summary.csv"
+    },
+    "file_sizes_mb": {
+        "full_parquet": 11.33,
+        "full_csv": 26.09,
+        "dashboard_summary_csv": 7.42
+    },
+    "population_handling": {
+        "total_uninhabited_nodata_cells": 587,
+        "imputed_value": 0.0,
+        "settlement_breakdown": {
+            "Inhabited_Residential": 40937,
+            "Uninhabited_Open_Land": 585,
+            "Zero_Population_Mapped": 2
+        }
+    },
+    "surface_overlap_fixes": {
+        "cells_adjusted": 109
+    },
+    "heat_priority_tiers": {
+        "Moderate": 12283,
+        "Low": 10235,
+        "High": 8175,
+        "Very_Low": 6137,
+        "Critical": 4107,
+        "Uninhabited_Open_Land": 587
+    },
+    "priority_thresholds": {
+        "p90_critical": 63.76,
+        "p70_high": 59.99,
+        "p40_moderate": 55.87,
+        "p15_low": 51.92
+    },
+    "hpi_weights": {
+        "heat_hazard": 0.35,
+        "population_exposure": 0.3,
+        "facility_sensitivity": 0.2,
+        "tree_deficit": 0.15
+    }
+}

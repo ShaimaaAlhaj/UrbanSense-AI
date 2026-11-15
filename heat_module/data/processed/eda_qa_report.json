@@ -1,0 +1,199 @@
+{
+    "status": "PASS",
+    "total_tests": 8,
+    "passed_tests": 8,
+    "failed_tests": 0,
+    "tests": [
+        {
+            "test_name": "Grid Cell Count Invariant",
+            "description": "Ensure total rows strictly equal 41,524",
+            "passed": true,
+            "observed": 41524,
+            "expected": 41524
+        },
+        {
+            "test_name": "Zero Missing Values in Cleaned Fields",
+            "description": "Cleaned analytical columns must have exactly 0 NaNs",
+            "passed": true,
+            "observed_null_count": 0,
+            "expected": 0
+        },
+        {
+            "test_name": "Component Normalization Bounds",
+            "description": "Hazard, exposure, sensitivity, and tree deficit must lie strictly in [0.0, 1.0]",
+            "passed": true,
+            "min_observed": 0.0,
+            "max_observed": 1.0
+        },
+        {
+            "test_name": "Heat Priority Score (HPI) Bounds",
+            "description": "Master HPI score must lie strictly between 0 and 100",
+            "passed": true,
+            "min_score": 6.73,
+            "max_score": 83.7
+        },
+        {
+            "test_name": "Priority Tier Sum Invariant",
+            "description": "Sum of all priority tier cells must exactly equal 41,524",
+            "passed": true,
+            "observed_sum": 41524,
+            "expected": 41524
+        },
+        {
+            "test_name": "Environmental Physics: Lapse Rate (Elevation vs LST)",
+            "description": "Elevation must exhibit a strong negative correlation with LST (r < -0.30)",
+            "passed": true,
+            "observed_pearson_r": -0.5437,
+            "expected_threshold": "< -0.30"
+        },
+        {
+            "test_name": "Environmental Physics: Vegetative Cooling (Trees vs LST)",
+            "description": "Tree fraction must exhibit a negative correlation with LST (r < -0.10)",
+            "passed": true,
+            "observed_pearson_r": -0.137,
+            "expected_threshold": "< -0.10"
+        },
+        {
+            "test_name": "Physical Surface Fraction Conservation",
+            "description": "Normalized sum of built-up, tree, and bare surfaces must not exceed 1.0",
+            "passed": true,
+            "max_observed_sum": 1.0,
+            "expected": "<= 1.0"
+        }
+    ],
+    "summary_statistics": {
+        "lst_c": {
+            "min": 35.69,
+            "mean": 44.55,
+            "median": 44.26,
+            "max": 53.8,
+            "std": 2.87,
+            "p25": 42.34,
+            "p75": 46.55,
+            "iqr": 4.21
+        },
+        "population": {
+            "total_estimated_population": 4304104.0,
+            "mean_cell_population": 103.7,
+            "max_cell_population": 306.4,
+            "mean_density_per_km2": 10383.7,
+            "max_density_per_km2": 30642.6,
+            "inhabited_cells_count": 40937,
+            "uninhabited_cells_count": 587
+        },
+        "environmental": {
+            "mean_built_up_fraction": 0.2268,
+            "mean_tree_fraction": 0.0356,
+            "mean_bare_fraction": 0.0726,
+            "mean_elevation_m": 887.1,
+            "min_elevation_m": 606.9,
+            "max_elevation_m": 1096.6,
+            "total_osm_schools": 237,
+            "total_osm_health_facilities": 107,
+            "total_road_length_km": 6793.1
+        }
+    },
+    "key_correlations": {
+        "lst_vs_elevation": -0.5437,
+        "lst_vs_tree_fraction": -0.137,
+        "lst_vs_built_up": -0.5744,
+        "hpi_vs_lst": 0.545,
+        "hpi_vs_pop_density": 0.2082
+    },
+    "priority_tier_profile": {
+        "Critical": {
+            "cells_count": 4107,
+            "mean_lst": 48.58,
+            "min_lst": 41.18,
+            "max_lst": 53.8,
+            "total_population": 401077.11,
+            "mean_density": 9800.59,
+            "mean_tree_pct": 0.35,
+            "mean_built_pct": 15.55,
+            "schools_count": 111,
+            "health_count": 47,
+            "mean_hpi": 65.79
+        },
+        "High": {
+            "cells_count": 8175,
+            "mean_lst": 46.55,
+            "min_lst": 40.89,
+            "max_lst": 53.28,
+            "total_population": 874338.1,
+            "mean_density": 10717.69,
+            "mean_tree_pct": 0.52,
+            "mean_built_pct": 20.66,
+            "schools_count": 87,
+            "health_count": 33,
+            "mean_hpi": 61.71
+        },
+        "Moderate": {
+            "cells_count": 12283,
+            "mean_lst": 44.44,
+            "min_lst": 39.78,
+            "max_lst": 53.21,
+            "total_population": 1481419.15,
+            "mean_density": 12077.64,
+            "mean_tree_pct": 0.88,
+            "mean_built_pct": 26.15,
+            "schools_count": 35,
+            "health_count": 23,
+            "mean_hpi": 57.88
+        },
+        "Low": {
+            "cells_count": 10235,
+            "mean_lst": 42.7,
+            "min_lst": 39.45,
+            "max_lst": 53.14,
+            "total_population": 1149126.44,
+            "mean_density": 11235.07,
+            "mean_tree_pct": 1.99,
+            "mean_built_pct": 27.63,
+            "schools_count": 2,
+            "health_count": 3,
+            "mean_hpi": 54.04
+        },
+        "Very_Low": {
+            "cells_count": 6137,
+            "mean_lst": 42.26,
+            "min_lst": 35.69,
+            "max_lst": 52.83,
+            "total_population": 398143.16,
+            "mean_density": 6512.02,
+            "mean_tree_pct": 17.66,
+            "mean_built_pct": 17.09,
+            "schools_count": 0,
+            "health_count": 1,
+            "mean_hpi": 47.34
+        },
+        "Uninhabited_Open_Land": {
+            "cells_count": 587,
+            "mean_lst": 47.24,
+            "min_lst": 39.23,
+            "max_lst": 52.92,
+            "total_population": 0.0,
+            "mean_density": 0.0,
+            "mean_tree_pct": 4.35,
+            "mean_built_pct": 0.06,
+            "schools_count": 2,
+            "health_count": 0,
+            "mean_hpi": 36.69
+        }
+    },
+    "critical_human_exposure": {
+        "critical_and_high_population": 1275415,
+        "pct_of_total_population": 29.6,
+        "schools_in_critical_and_high_zones": 198,
+        "pct_of_all_schools": 83.5,
+        "health_facilities_in_critical_and_high_zones": 80,
+        "pct_of_all_health": 74.8
+    },
+    "figures_generated": [
+        "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\figures\\lst_distribution.png",
+        "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\figures\\correlation_matrix.png",
+        "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\figures\\priority_tier_profile.png",
+        "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\figures\\amman_spatial_heat_maps.png",
+        "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\figures\\environmental_drivers_scatter.png",
+        "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\heat_module\\data\\processed\\figures\\population_vs_heat_risk.png"
+    ]
+}
