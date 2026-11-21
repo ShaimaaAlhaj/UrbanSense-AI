@@ -1,0 +1,76 @@
+{
+    "audit_timestamp": "2026-11-21T23:26:55.186696",
+    "total_records_master": 600,
+    "total_records_preprocessed": 600,
+    "checks": {
+        "record_count_600": {
+            "status": "PASS",
+            "observed_raw": 600,
+            "observed_prep": 600
+        },
+        "id_uniqueness_and_continuity": {
+            "status": "PASS",
+            "unique_raw_count": 600,
+            "unique_prep_count": 600,
+            "min_id": 1,
+            "max_id": 600
+        },
+        "date_authenticity_and_iso": {
+            "status": "PASS",
+            "invalid_count": 0,
+            "earliest_date": "2008-09-22",
+            "latest_date": "2026-11-15",
+            "invalid_details": []
+        },
+        "media_domain_conformance": {
+            "status": "PASS",
+            "non_conforming_count": 0,
+            "domain_distribution": {
+                "alwakeelnews.com": 187,
+                "ammonnews.net": 57,
+                "alghad.com": 53,
+                "almamlakatv.com": 54,
+                "khaberni.com": 52,
+                "royanews.tv": 56,
+                "sarayanews.com": 54,
+                "petra.gov.jo": 52,
+                "aljazeera.net": 34,
+                "twitter.com": 1
+            },
+            "non_conforming_details": []
+        },
+        "road_domain_purity": {
+            "status": "PASS",
+            "purity_percentage": 100.0,
+            "violating_records": []
+        },
+        "spatial_bounding_box_amman": {
+            "status": "PASS",
+            "out_of_bounds_count": 0,
+            "bounding_box_observed": {
+                "min_lat": 31.865,
+                "max_lat": 32.065,
+                "min_lon": 35.82,
+                "max_lon": 36.005
+            }
+        },
+        "priority_framework_invariants": {
+            "status": "PASS",
+            "tier_distribution": {
+                "Tier_2_High": 233,
+                "Tier_3_Medium": 225,
+                "Tier_4_Standard": 82,
+                "Tier_1_Critical": 60
+            },
+            "score_min": 0.25,
+            "score_max": 1.0,
+            "risk_levels_present": [
+                1,
+                2,
+                3,
+                4
+            ]
+        }
+    },
+    "overall_audit_status": "VERIFIED_100_PERCENT_PASS"
+}
