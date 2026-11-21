@@ -1,0 +1,130 @@
+{
+    "status": "PASS",
+    "module": "Complaints Intelligence / Amman Road Issues",
+    "dataset_name": "Amman_Road_Complaints_News_Master_2026",
+    "total_audited_records": 600,
+    "passed_tests_count": 8,
+    "total_tests_count": 8,
+    "tests": [
+        {
+            "test_name": "Target Volume Verification (Exactly 600 Records)",
+            "description": "Dataset must contain exactly 600 verified formal news complaints",
+            "passed": true,
+            "observed_count": 600,
+            "threshold": "== 600"
+        },
+        {
+            "test_name": "Road & Traffic Domain Purity",
+            "description": "100% of records must strictly focus on roads, traffic, and municipal infrastructure in Amman",
+            "passed": true,
+            "violating_complaint_ids": [],
+            "purity_percentage": 100.0
+        },
+        {
+            "test_name": "Exact Date Verification & ISO Formatting",
+            "description": "Every record must feature a 100% valid, verified ISO date (YYYY-MM-DD)",
+            "passed": true,
+            "invalid_date_count": 0,
+            "date_range_observed": {
+                "earliest_date": "2008-09-22",
+                "latest_date": "2026-11-15"
+            }
+        },
+        {
+            "test_name": "Reputable Media Domain Conformance",
+            "description": "All URLs must originate from approved authoritative Jordanian & regional media outlets",
+            "passed": true,
+            "non_conforming_urls": 0,
+            "conforming_rate_percentage": 100.0
+        },
+        {
+            "test_name": "Authoritative Media Agency Diversity",
+            "description": "Ensures presence of Roya, Al Mamlaka, Al Jazeera, Al Ghad, Ammon, Saraya, Khaberni, Al Wakeel, Petra",
+            "passed": true,
+            "agency_counts": {
+                "موقع الوكيل الإخباري": 187,
+                "وكالة عمون الإخبارية": 57,
+                "قناة رؤيا الفضائية": 56,
+                "قناة المملكة": 54,
+                "وكالة سرايا الإخبارية": 54,
+                "صحيفة الغد": 53,
+                "موقع خبرني الإخباري": 52,
+                "وكالة الأنباء الأردنية (بترا)": 52,
+                "الجزيرة نت": 34,
+                "منصة إكس / أمانة عمان الرسمية": 1
+            }
+        },
+        {
+            "test_name": "Amman District Geographic Breadth",
+            "description": "Dataset must span across Greater Amman Municipality districts and corridors",
+            "passed": true,
+            "distinct_districts_count": 83,
+            "top_districts": {
+                "عمّان (عام)": 36,
+                "صويلح": 30,
+                "وسط البلد": 26,
+                "طريق المطار": 24,
+                "عبدون": 21,
+                "الجاردنز": 20,
+                "تلاع العلي": 20,
+                "خلدا": 19
+            }
+        },
+        {
+            "test_name": "Complaint Resolution & Follow-up Tracking",
+            "description": "Tracks municipal response, repairs, and follow-up status per complaint",
+            "passed": true,
+            "status_distribution": {
+                "مفتوحة / قيد المتابعة": 302,
+                "تم الحل / استجابة الأمانة": 298
+            },
+            "resolved_complaints_count": 298
+        },
+        {
+            "test_name": "Core Completeness & ID Uniqueness",
+            "description": "Zero NaNs in essential fields and 100% unique primary keys",
+            "passed": true,
+            "null_counts": {
+                "Complaint_ID": 0,
+                "Title": 0,
+                "Complaint_Text_Arabic": 0,
+                "Extracted_District": 0,
+                "Category": 0,
+                "Date": 0,
+                "Direct_URL": 0,
+                "News_Agency": 0,
+                "Status": 0
+            },
+            "unique_id_check": true
+        }
+    ],
+    "summary_metrics": {
+        "total_complaints": 600,
+        "category_distribution": {
+            "شوارع وتعبيد وزفتة": 162,
+            "أزمات سير وتحويلات مرورية": 153,
+            "مناهل وشبكات تصريف": 106,
+            "إنارة الشوارع وأرصفة المشاة": 74,
+            "حفريات وبنية تحتية": 40,
+            "خدمات بلدية وبنية تحتية": 33,
+            "الباص السريع والنقل العام": 32
+        },
+        "status_distribution": {
+            "مفتوحة / قيد المتابعة": 302,
+            "تم الحل / استجابة الأمانة": 298
+        },
+        "agency_distribution": {
+            "موقع الوكيل الإخباري": 187,
+            "وكالة عمون الإخبارية": 57,
+            "قناة رؤيا الفضائية": 56,
+            "قناة المملكة": 54,
+            "وكالة سرايا الإخبارية": 54,
+            "صحيفة الغد": 53,
+            "موقع خبرني الإخباري": 52,
+            "وكالة الأنباء الأردنية (بترا)": 52,
+            "الجزيرة نت": 34,
+            "منصة إكس / أمانة عمان الرسمية": 1
+        },
+        "districts_covered_count": 83
+    }
+}
