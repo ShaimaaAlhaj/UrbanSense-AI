@@ -1,63 +1,27 @@
 {
     "status": "SUCCESS",
     "methodology": "Option 1: Municipal Safety-Driven Risk Matrix (FHWA & GAM Standards)",
-    "input_records": 600,
-    "preprocessed_records": 600,
-    "initial_columns_count": 12,
-    "final_columns_count": 37,
-    "columns_added_count": 25,
-    "added_features": [
-        "Specific_Location_Clean",
-        "has_municipal_response",
-        "Followup_Update_Text_Clean",
-        "Full_Text_Raw",
-        "Text_Cleaned_NLP",
-        "Word_Count",
-        "Char_Length",
-        "Latitude",
-        "Longitude",
-        "Urban_Sector",
-        "Priority_Tier",
-        "Priority_Score",
-        "Safety_Risk_Level",
-        "Priority_Rationale",
-        "Year",
-        "Month",
-        "Day",
-        "Day_Of_Week",
-        "Is_Weekend",
-        "Season",
-        "Resolution_Days",
-        "Resolution_Days_Clean",
-        "Category_ID",
-        "Status_Binary",
-        "ML_Split"
-    ],
-    "priority_framework": {
-        "Tier_1_Critical": "Immediate life-safety threat, underpass flooding, sinkhole/collapse (Score: 1.0)",
-        "Tier_2_High": "Heavy disruption, vehicle rim/tire damage, unpaved utility cuts, severe signal blackout (Score: 0.75)",
-        "Tier_3_Medium": "Functional road wear, moderate pothole patching, recurring traffic queue (Score: 0.50)",
-        "Tier_4_Standard": "Routine cyclic maintenance, sidewalk curbs, local residential lighting (Score: 0.25)"
-    },
+    "input_records": 168,
+    "preprocessed_records": 168,
     "priority_tier_distribution": {
-        "Tier_2_High": 233,
-        "Tier_3_Medium": 225,
-        "Tier_4_Standard": 82,
-        "Tier_1_Critical": 60
+        "Tier_2_High": 81,
+        "Tier_3_Medium": 33,
+        "Tier_4_Standard": 29,
+        "Tier_1_Critical": 25
     },
     "urban_sector_distribution": {
-        "Central_Amman": 292,
-        "West_Amman": 119,
-        "North_Amman": 112,
-        "South_Amman": 41,
-        "East_Amman": 36
+        "Central_Amman": 119,
+        "North_Amman": 19,
+        "West_Amman": 18,
+        "South_Amman": 10,
+        "East_Amman": 2
     },
     "ml_split_distribution": {
-        "Train": 420,
-        "Test": 90,
-        "Validation": 90
+        "Train": 117,
+        "Test": 26,
+        "Validation": 25
     },
-    "mean_priority_score": 0.6129,
+    "mean_priority_score": 0.6518,
     "output_files": {
         "csv": "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\complaints_module\\data\\processed\\Amman_Road_Complaints_Preprocessed_2026.csv",
         "parquet": "C:\\Users\\DOHA\\Desktop\\amman_urban_twin\\UrbanSense-AI\\complaints_module\\data\\processed\\Amman_Road_Complaints_Preprocessed_2026.parquet",
