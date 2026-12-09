@@ -1,0 +1,415 @@
+{
+  "schema": "urban_intent_taxonomy",
+  "version": "1.0.0-phase4",
+  "project": "Amman Urban Digital Twin — Jordanian/Palestinian Arabic smart assistant",
+  "generated": "2026-12-05",
+  "grounding": "Intents and tool mappings were derived by READ-ONLY inspection of the live backend (D:\\Amman_Urban_Assistant_Web\\backend: arabic_nlp.py INTENTS, query_router.handle(), answer_formatter.presentation()) and the heat retrieval contract. No backend code was modified.",
+  "task3_field_guide": {
+    "intent_id": "lowercase snake_case 'intent' field = the canonical modelling label used in all exports.",
+    "canonical_uppercase_id": "The UPPER_SNAKE alias for each intent lives in 02_pilot_annotation/Intent_Label_Map.json -> canonical_uppercase_alias (single source of truth; not duplicated here to avoid drift).",
+    "description": "'label_ar' gives the Arabic gloss; the intent name + note give the English/behavioural description.",
+    "required_entities": "'required_entities' = entities that MUST be present/resolved for the tool to run.",
+    "optional_entities": "Any entity type from Urban_Entity_Schema.json that the intent can also carry but does not require (e.g. a trailing time_reference or an explicit metric) is optional by default; only required_entities are enumerated to keep the contract tight.",
+    "clarification_handling": "If a required entity is missing the status CLARIFICATION_REQUIRED applies (intent 'request_clarification'); each supported intent lists CLARIFICATION_REQUIRED in 'statuses' where under-specification is possible. The dataset carries a boolean 'requires_clarification' per record.",
+    "capability_status": "supported | partial | planned (see capability_legend) — never present planned as implemented."
+  },
+  "capability_legend": {
+    "supported": "An executable path exists in the current backend today (a real intent + routed tool).",
+    "partial": "Related capability exists but is limited (e.g. only verified/GAM-level, static explanation, image retrieval but no analysis).",
+    "planned": "Target module for the Digital Twin but NOT implemented in the current backend. Must never be annotated or presented as implemented."
+  },
+  "dialect_policy": "Label an utterance jordanian or palestinian only on a genuine dialectal marker; otherwise shared_levantine or msa. Never force a JO/PS label on shared wording.",
+  "number_policy": "Every numeric answer (temperature, HPI, rank, counts) MUST be produced by the backend tool at inference time. Training/pilot examples store response TEMPLATES with placeholders, never memorized numbers.",
+  "domains": [
+    {
+      "domain": "urban_heat_lst",
+      "label_ar": "حرارة سطح الأرض (LST)",
+      "intents": [
+        {
+          "intent": "get_cell_temperature",
+          "label_ar": "حرارة خلية محددة",
+          "capability_status": "supported",
+          "backend_intent": "CELL_LST",
+          "expected_tool": "heat_retrieval.get_lst_by_cell",
+          "expected_tool_arguments": {"cell_id": "int"},
+          "required_entities": ["cell_id"],
+          "map_action": "focus_cell",
+          "statuses": ["OK", "NO_DATA", "INVALID_INPUT", "CLARIFICATION_REQUIRED"],
+          "examples": {
+            "jordanian": "قديش حرارة الخلية ٧١١٩٨؟",
+            "palestinian": "اديش سخونة الخلية 71198؟",
+            "msa": "ما درجة حرارة سطح الأرض للخلية 71198؟",
+            "code_switch": "شو الـ LST تبع cell 71198؟"
+          }
+        },
+        {
+          "intent": "rank_hottest_cells",
+          "label_ar": "ترتيب أعلى الخلايا حرارة",
+          "capability_status": "supported",
+          "backend_intent": "TOP_HOT_CELLS",
+          "expected_tool": "heat_retrieval.top_lst_cells",
+          "expected_tool_arguments": {"n": "int (default 10)"},
+          "required_entities": ["count"],
+          "map_action": "show_cells",
+          "statuses": ["OK"],
+          "examples": {
+            "jordanian": "ورجيني أسخن ١٠ خلايا بعمّان",
+            "palestinian": "عطيني أعلى عشر خلايا حرارة",
+            "msa": "ما هي أعلى 10 خلايا من حيث حرارة السطح؟",
+            "code_switch": "top 10 hottest cells لو سمحت"
+          }
+        },
+        {
+          "intent": "get_area_average_temperature",
+          "label_ar": "متوسط حرارة منطقة",
+          "capability_status": "partial",
+          "note": "Only Greater Amman Municipality (GAM) is a verified area; neighbourhood-level averages are refused until polygons exist.",
+          "backend_intent": "AREA_LST",
+          "expected_tool": "heat_retrieval.lst_by_area",
+          "expected_tool_arguments": {"area_name": "verified GAM name"},
+          "required_entities": ["area"],
+          "map_action": "show_layer",
+          "statuses": ["OK", "NOT_SUPPORTED"],
+          "examples": {
+            "jordanian": "قديش متوسط الحرارة بأمانة عمّان؟",
+            "palestinian": "شو معدل الحرارة بأمانة عمّان الكبرى؟",
+            "msa": "ما متوسط حرارة السطح لأمانة عمّان الكبرى؟",
+            "code_switch": "average LST لأمانة عمّان؟"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "heat_priority_index",
+      "label_ar": "مؤشر الأولوية الحرارية (HPI)",
+      "intents": [
+        {
+          "intent": "get_cell_hpi",
+          "label_ar": "HPI لخلية محددة",
+          "capability_status": "supported",
+          "backend_intent": "CELL_HPI",
+          "expected_tool": "heat_retrieval.get_hpi_by_cell",
+          "expected_tool_arguments": {"cell_id": "int"},
+          "required_entities": ["cell_id"],
+          "map_action": "focus_cell",
+          "statuses": ["OK", "NO_DATA", "INVALID_INPUT", "CLARIFICATION_REQUIRED"],
+          "examples": {
+            "jordanian": "شو الـ HPI تبع الخلية ٩٤٢٣٥؟",
+            "palestinian": "اديش مؤشر الأولوية للخلية 94235؟",
+            "msa": "ما قيمة مؤشر الأولوية الحرارية للخلية 94235؟",
+            "code_switch": "priority index للـ cell 94235؟"
+          }
+        },
+        {
+          "intent": "rank_hpi_cells",
+          "label_ar": "ترتيب أعلى الخلايا بالأولوية",
+          "capability_status": "supported",
+          "backend_intent": "TOP_HPI_CELLS",
+          "expected_tool": "heat_retrieval.hpi_ranking",
+          "expected_tool_arguments": {"n": "int (default 10)"},
+          "required_entities": ["count"],
+          "map_action": "show_cells",
+          "statuses": ["OK"],
+          "examples": {
+            "jordanian": "أعلى ٥ خلايا أولوية حرارية؟",
+            "palestinian": "عطيني أكثر خمس خلايا أولوية",
+            "msa": "ما أعلى 5 خلايا حسب مؤشر الأولوية الحرارية؟",
+            "code_switch": "رتبيلي top 5 حسب الـ HPI"
+          }
+        },
+        {
+          "intent": "explain_hpi",
+          "label_ar": "شرح مؤشر الأولوية",
+          "capability_status": "partial",
+          "note": "A fixed explanatory caveat exists in answer_formatter (HPI_CAVEAT_AR); there is no dedicated explanation tool or component breakdown.",
+          "backend_intent": null,
+          "expected_tool": null,
+          "expected_tool_arguments": {},
+          "required_entities": [],
+          "map_action": null,
+          "statuses": ["OK"],
+          "examples": {
+            "jordanian": "شو يعني مؤشر الأولوية الحرارية؟",
+            "palestinian": "شو بيعني الـ HPI وعلى شو بيعتمد؟",
+            "msa": "اشرح لي ماذا يمثّل مؤشر الأولوية الحرارية.",
+            "code_switch": "explain the HPI بالعربي"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "heat_mitigation_scenarios",
+      "label_ar": "سيناريوهات تخفيف الحرارة",
+      "module_status": "planned",
+      "intents": [
+        {
+          "intent": "run_vegetation_scenario",
+          "label_ar": "تشغيل سيناريو تخضير",
+          "capability_status": "planned",
+          "backend_intent": null,
+          "expected_tool": "mitigation.run_scenario (PLANNED — not implemented)",
+          "expected_tool_arguments": {"scenario_id": "str", "intervention_type": "str", "target_cells_or_area": "list|str", "intensity": "number"},
+          "required_entities": ["intervention_type", "scenario_id", "area_or_cell", "percentage_change"],
+          "map_action": "show_scenario_delta (planned)",
+          "statuses": ["PLANNED"],
+          "examples": {
+            "jordanian": "لو زرعنا أشجار بهاي المنطقة قديش بتنزل الحرارة؟",
+            "palestinian": "اذا زدنا المساحات الخضرا شو بصير بالحرارة؟",
+            "msa": "ما أثر زيادة الغطاء النباتي بنسبة 20% على الحرارة؟",
+            "code_switch": "run a greening scenario لو سمحتي"
+          }
+        },
+        {
+          "intent": "compare_scenarios",
+          "label_ar": "مقارنة سيناريوهات تدخّل",
+          "capability_status": "planned",
+          "backend_intent": null,
+          "expected_tool": "mitigation.compare_scenarios (PLANNED)",
+          "expected_tool_arguments": {"scenario_ids": "list[str]"},
+          "required_entities": ["scenario_id", "percentage_change"],
+          "map_action": null,
+          "statuses": ["PLANNED"],
+          "examples": {
+            "jordanian": "شو أحسن، أشجار ولا أسطح بيضا؟",
+            "palestinian": "قارنيلي بين التشجير والأسطح العاكسة",
+            "msa": "قارن بين سيناريو التشجير وسيناريو الأسطح العاكسة.",
+            "code_switch": "compare trees vs cool roofs"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "citizen_complaints",
+      "label_ar": "شكاوى المواطنين",
+      "module_status": "planned",
+      "intents": [
+        {
+          "intent": "get_complaints_by_location",
+          "label_ar": "شكاوى حسب الموقع",
+          "capability_status": "planned",
+          "backend_intent": null,
+          "expected_tool": "complaints.by_location (PLANNED)",
+          "expected_tool_arguments": {"area_or_cell": "str|int", "time_reference": "str (optional)"},
+          "required_entities": ["area", "neighborhood", "time_reference"],
+          "map_action": "show_cells (planned)",
+          "statuses": ["PLANNED"],
+          "examples": {
+            "jordanian": "شو الشكاوي اللي إجت من صويلح هالشهر؟",
+            "palestinian": "في شكاوى من منطقة كذا؟",
+            "msa": "ما الشكاوى المسجّلة في منطقة صويلح؟",
+            "code_switch": "اعطيني الـ complaints من خلدا"
+          }
+        },
+        {
+          "intent": "classify_complaint_category",
+          "label_ar": "تصنيف فئة الشكوى",
+          "capability_status": "planned",
+          "backend_intent": null,
+          "expected_tool": "complaints.classify (PLANNED)",
+          "expected_tool_arguments": {"text": "str"},
+          "required_entities": ["complaint_category"],
+          "map_action": null,
+          "statuses": ["PLANNED"],
+          "examples": {
+            "jordanian": "في مكب نفايات جنب بيتنا وريحته بتجنّن",
+            "palestinian": "الشارع عنا مش منوّر بالليل",
+            "msa": "أريد الإبلاغ عن انقطاع متكرر للمياه.",
+            "code_switch": "في garbage collection مشكلة بمنطقتنا"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "traffic_transportation",
+      "label_ar": "المرور والنقل",
+      "module_status": "planned",
+      "intents": [
+        {
+          "intent": "get_traffic_status",
+          "label_ar": "حالة المرور",
+          "capability_status": "planned",
+          "backend_intent": null,
+          "expected_tool": "traffic.status (PLANNED)",
+          "expected_tool_arguments": {"area_or_street": "str", "time_reference": "str (optional)"},
+          "required_entities": ["street", "area", "traffic_indicator", "time_reference"],
+          "map_action": "show_layer (planned)",
+          "statuses": ["PLANNED"],
+          "examples": {
+            "jordanian": "كيف الزحمة ع شارع المدينة المنورة هالوقت؟",
+            "palestinian": "في ازمة سير ع الطريق هاظ؟",
+            "msa": "ما حالة الازدحام المروري على الدوار السابع الآن؟",
+            "code_switch": "شو الـ traffic ع شارع الجامعة؟"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "gis_map_interaction",
+      "label_ar": "الخريطة والتفاعل المكاني",
+      "intents": [
+        {
+          "intent": "show_layer_on_map",
+          "label_ar": "عرض طبقة على الخريطة",
+          "capability_status": "supported",
+          "backend_intent": "MAP_REQUEST",
+          "expected_tool": "query_router (map_action=show_layer)",
+          "expected_tool_arguments": {"layer": "lst|hpi|images"},
+          "required_entities": ["map_layer"],
+          "map_action": "show_layer",
+          "statuses": ["OK"],
+          "examples": {
+            "jordanian": "ورجيني خريطة الـ HPI",
+            "palestinian": "افتحيلي خارطة الحرارة",
+            "msa": "اعرض طبقة حرارة السطح على الخريطة.",
+            "code_switch": "open the LST map"
+          }
+        },
+        {
+          "intent": "show_locations_on_map",
+          "label_ar": "عرض نتائج/مواقع على الخريطة",
+          "capability_status": "supported",
+          "note": "Produced as a follow-up map button on ranking/cell results (map_action show_cells/focus_cell).",
+          "backend_intent": "(map_action on CELL_*/TOP_* results)",
+          "expected_tool": "query_router (map_action=show_cells|focus_cell)",
+          "expected_tool_arguments": {"cell_ids": "list[int]", "layer": "lst|hpi"},
+          "required_entities": ["cell_id"],
+          "map_action": "show_cells",
+          "statuses": ["OK"],
+          "examples": {
+            "jordanian": "حطّيلي هالخلايا ع الخريطة",
+            "palestinian": "ورجيني إياهن ع الخارطة",
+            "msa": "اعرض هذه الخلايا على الخريطة.",
+            "code_switch": "show them on the map"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "image_captioning_visual",
+      "label_ar": "الصور والتحليل البصري",
+      "intents": [
+        {
+          "intent": "lookup_satellite_image",
+          "label_ar": "جلب صورة فضائية لخلية",
+          "capability_status": "supported",
+          "backend_intent": "SATELLITE_IMAGE_LOOKUP",
+          "expected_tool": "heat_retrieval.get_image_by_cell",
+          "expected_tool_arguments": {"cell_id": "int"},
+          "required_entities": ["cell_id", "image_reference"],
+          "map_action": null,
+          "statuses": ["OK", "NO_DATA", "CLARIFICATION_REQUIRED"],
+          "examples": {
+            "jordanian": "في صورة فضائية للخلية ٧١١٩٨؟",
+            "palestinian": "بتطلعيلي صورة ستلايت للخلية 71198؟",
+            "msa": "اعرض الصورة الفضائية للخلية 71198.",
+            "code_switch": "satellite image للـ cell 71198"
+          }
+        },
+        {
+          "intent": "analyze_uploaded_image",
+          "label_ar": "تحليل صورة مرفوعة / وصف بصري",
+          "capability_status": "planned",
+          "note": "Only retrieval of a stored Sentinel-2 patch by cell exists today; captioning / analysis of a user-uploaded image is not implemented.",
+          "backend_intent": null,
+          "expected_tool": "vision.caption (PLANNED)",
+          "expected_tool_arguments": {"image_reference": "uploaded image id/path"},
+          "required_entities": ["image_reference"],
+          "map_action": null,
+          "statuses": ["PLANNED"],
+          "examples": {
+            "jordanian": "شو بتشوفي بهالصورة اللي رفعتها؟",
+            "palestinian": "وصفيلي هاي الصورة شو فيها",
+            "msa": "حلّل هذه الصورة وصف ما تحتويه.",
+            "code_switch": "caption this image لو سمحتي"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "multi_turn_conversation",
+      "label_ar": "المحادثة متعددة الأدوار",
+      "module_status": "planned",
+      "intents": [
+        {
+          "intent": "follow_up_question",
+          "label_ar": "سؤال متابعة يعتمد على السياق",
+          "capability_status": "planned",
+          "note": "The current backend parses each query statelessly (anlp.parse(text)); there is no conversation memory. Context resolution is a planned capability.",
+          "backend_intent": null,
+          "expected_tool": null,
+          "expected_tool_arguments": {},
+          "required_entities": [],
+          "context_required": true,
+          "map_action": null,
+          "statuses": ["PLANNED"],
+          "examples": {
+            "jordanian": "وهاي الخلية؟ (بعد سؤال عن خلية ثانية)",
+            "palestinian": "طب والي قبلها؟",
+            "msa": "وماذا عن الخلية السابقة؟",
+            "code_switch": "and the next one؟"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "general_and_unsupported",
+      "label_ar": "عام وغير مدعوم",
+      "intents": [
+        {
+          "intent": "request_clarification",
+          "label_ar": "طلب توضيح",
+          "capability_status": "supported",
+          "backend_intent": "CLARIFICATION_REQUIRED",
+          "expected_tool": "query_router (CLARIFICATION_REQUIRED)",
+          "expected_tool_arguments": {},
+          "required_entities": [],
+          "requires_clarification": true,
+          "map_action": null,
+          "statuses": ["CLARIFICATION_REQUIRED"],
+          "examples": {
+            "jordanian": "بدي أعرف عن الحرارة",
+            "palestinian": "اعطيني معلومات عن الخلايا",
+            "msa": "أريد معلومات عن الحرارة.",
+            "code_switch": "info about heat please"
+          }
+        },
+        {
+          "intent": "handle_unavailable_data",
+          "label_ar": "التعامل مع بيانات غير متوفرة",
+          "capability_status": "supported",
+          "note": "Covers NO_DATA (cell outside grid / HPI population unavailable) and NOT_SUPPORTED (unverified neighbourhood). Refusals are data-grounded, never fabricated.",
+          "backend_intent": "UNSUPPORTED_NEIGHBORHOOD",
+          "expected_tool": "heat_retrieval.lst_by_area (returns NOT_SUPPORTED for unverified names)",
+          "expected_tool_arguments": {"area_name": "surface name as written"},
+          "required_entities": ["neighborhood"],
+          "map_action": null,
+          "statuses": ["NO_DATA", "NOT_SUPPORTED"],
+          "examples": {
+            "jordanian": "قديش حرارة حي عبدون؟",
+            "palestinian": "اديش سخونة منطقة خلدا؟",
+            "msa": "ما حرارة منطقة الصويفية؟",
+            "code_switch": "temperature of Abdoun؟"
+          }
+        },
+        {
+          "intent": "out_of_scope",
+          "label_ar": "خارج النطاق",
+          "capability_status": "supported",
+          "note": "Current weather, population, humidity, rainfall, etc. are explicitly out of this historical-LST system's scope.",
+          "backend_intent": "OUT_OF_SCOPE",
+          "expected_tool": "query_router (OUT_OF_SCOPE)",
+          "expected_tool_arguments": {},
+          "required_entities": [],
+          "map_action": null,
+          "statuses": ["OUT_OF_SCOPE"],
+          "examples": {
+            "jordanian": "قديش حرارة الجو هسا بعمّان؟",
+            "palestinian": "اديش عدد سكان المنطقة؟",
+            "msa": "ما نسبة الرطوبة اليوم؟",
+            "code_switch": "what's today's weather بعمّان؟"
+          }
+        }
+      ]
+    }
+  ]
+}
