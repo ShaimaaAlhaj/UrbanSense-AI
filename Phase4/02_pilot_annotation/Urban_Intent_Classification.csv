@@ -1,0 +1,301 @@
+﻿record_id,text,normalized_text,dialect_label,domain,intent_primary,intent_secondary,capability_status,paraphrase_group_id,conversation_id,source_type,annotation_status
+URB-0001,قديش حرارة الخلية 71198؟,قديش حرارة الخلية 71198؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0001,,synthetic_illustrative,unverified
+URB-0002,كم تطلع حرارة خلية 94235؟,كم تطلع حرارة خلية 94235؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0002,,synthetic_illustrative,unverified
+URB-0003,بدي حرارة السطح للخلية 10432,بدي حرارة السطح للخلية 10432,shared_levantine,urban_heat_lst,get_cell_temperature,,supported,PG-0003,,synthetic_illustrative,unverified
+URB-0004,الخلية 58210 قديش حرارتها؟,الخلية 58210 قديش حرارتها؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0004,,synthetic_illustrative,unverified
+URB-0005,اديش سخونة الخلية 33871؟,اديش سخونة الخلية 33871؟,palestinian,urban_heat_lst,get_cell_temperature,,supported,PG-0005,,synthetic_illustrative,unverified
+URB-0006,شو حرارة خلية 80567؟,شو حرارة خلية 80567؟,shared_levantine,urban_heat_lst,get_cell_temperature,,supported,PG-0006,,synthetic_illustrative,unverified
+URB-0007,ما درجة حرارة سطح الأرض للخلية 12045؟,ما درجة حرارة سطح الأرض للخلية 12045؟,msa,urban_heat_lst,get_cell_temperature,,supported,PG-0007,,synthetic_illustrative,unverified
+URB-0008,شو الـ LST تبع cell 66190؟,شو ال LST تبع cell 66190؟,code_switch,urban_heat_lst,get_cell_temperature,,supported,PG-0008,,synthetic_illustrative,unverified
+URB-0009,temperature للخلية 47523 لو سمحت,temperature للخلية 47523 لو سمحت,code_switch,urban_heat_lst,get_cell_temperature,,supported,PG-0009,,synthetic_illustrative,unverified
+URB-0010,2adesh 7araret el khaliyeh 29004?,2adesh 7araret el khaliyeh 29004?,arabizi,urban_heat_lst,get_cell_temperature,,supported,PG-0010,,synthetic_illustrative,unverified
+URB-0011,قديه حراره الخليه 51120؟,قديه حراره الخليه 51120؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0011,,synthetic_illustrative,unverified
+URB-0012,قديش حرارة الخلية 38890؟,قديش حرارة الخلية 38890؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0012,,synthetic_illustrative,unverified
+URB-0013,كم تطلع حرارة خلية 60345؟,كم تطلع حرارة خلية 60345؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0013,,synthetic_illustrative,unverified
+URB-0014,بدي حرارة السطح للخلية 77213,بدي حرارة السطح للخلية 77213,shared_levantine,urban_heat_lst,get_cell_temperature,,supported,PG-0014,,synthetic_illustrative,unverified
+URB-0015,ورجيني أسخن 10 خلايا بعمّان وحطّهن ع الخريطة,ورجيني أسخن 10 خلايا بعمّان وحطّهن ع الخريطة,jordanian,urban_heat_lst,rank_hottest_cells,show_locations_on_map,supported,PG-0015,,synthetic_illustrative,unverified
+URB-0016,أعلى 5 خلايا حرارة؟,أعلى 5 خلايا حرارة؟,shared_levantine,urban_heat_lst,rank_hottest_cells,,supported,PG-0016,,synthetic_illustrative,unverified
+URB-0017,عطيني أعلى 15 خلايا من حيث الحرارة,عطيني أعلى 15 خلايا من حيث الحرارة,palestinian,urban_heat_lst,rank_hottest_cells,,supported,PG-0017,,synthetic_illustrative,unverified
+URB-0018,ما هي أعلى 20 خلايا حرارة؟,ما هي أعلى 20 خلايا حرارة؟,msa,urban_heat_lst,rank_hottest_cells,,supported,PG-0018,,synthetic_illustrative,unverified
+URB-0019,top 3 hottest cells لو سمحتي وحطّهن ع الخريطة,top 3 hottest cells لو سمحتي وحطّهن ع الخريطة,code_switch,urban_heat_lst,rank_hottest_cells,show_locations_on_map,supported,PG-0019,,synthetic_illustrative,unverified
+URB-0020,رتبيلي أكثر 25 خلايا سخونة,رتبيلي أكثر 25 خلايا سخونة,jordanian,urban_heat_lst,rank_hottest_cells,,supported,PG-0020,,synthetic_illustrative,unverified
+URB-0021,ورجيني أسخن 10 خلايا بعمّان,ورجيني أسخن 10 خلايا بعمّان,jordanian,urban_heat_lst,rank_hottest_cells,,supported,PG-0015,,synthetic_illustrative,unverified
+URB-0022,أعلى 5 خلايا حرارة؟,أعلى 5 خلايا حرارة؟,shared_levantine,urban_heat_lst,rank_hottest_cells,,supported,PG-0016,,synthetic_illustrative,unverified
+URB-0023,عطيني أعلى 15 خلايا من حيث الحرارة وحطّهن ع الخريطة,عطيني أعلى 15 خلايا من حيث الحرارة وحطّهن ع الخريطة,palestinian,urban_heat_lst,rank_hottest_cells,show_locations_on_map,supported,PG-0017,,synthetic_illustrative,unverified
+URB-0024,ما هي أعلى 20 خلايا حرارة؟,ما هي أعلى 20 خلايا حرارة؟,msa,urban_heat_lst,rank_hottest_cells,,supported,PG-0018,,synthetic_illustrative,unverified
+URB-0025,top 3 hottest cells لو سمحتي,top 3 hottest cells لو سمحتي,code_switch,urban_heat_lst,rank_hottest_cells,,supported,PG-0019,,synthetic_illustrative,unverified
+URB-0026,رتبيلي أكثر 25 خلايا سخونة,رتبيلي أكثر 25 خلايا سخونة,jordanian,urban_heat_lst,rank_hottest_cells,,supported,PG-0020,,synthetic_illustrative,unverified
+URB-0027,قديش متوسط الحرارة بأمانة عمّان الكبرى؟,قديش متوسط الحرارة بأمانة عمّان الكبرى؟,jordanian,urban_heat_lst,get_area_average_temperature,,partial,PG-0021,,synthetic_illustrative,unverified
+URB-0028,شو معدل حرارة السطح لأمانة عمان؟,شو معدل حرارة السطح لأمانة عمان؟,shared_levantine,urban_heat_lst,get_area_average_temperature,,partial,PG-0021,,synthetic_illustrative,unverified
+URB-0029,ما متوسط حرارة سطح الأرض لعمّان الكبرى؟,ما متوسط حرارة سطح الأرض لعمّان الكبرى؟,msa,urban_heat_lst,get_area_average_temperature,,partial,PG-0021,,synthetic_illustrative,unverified
+URB-0030,average LST لأمانة عمان؟,average LST لأمانة عمان؟,code_switch,urban_heat_lst,get_area_average_temperature,,partial,PG-0021,,synthetic_illustrative,unverified
+URB-0031,قديش متوسط الحرارة بأمانة عمّان الكبرى؟,قديش متوسط الحرارة بأمانة عمّان الكبرى؟,jordanian,urban_heat_lst,get_area_average_temperature,,partial,PG-0021,,synthetic_illustrative,unverified
+URB-0032,شو معدل حرارة السطح لأمانة عمان؟,شو معدل حرارة السطح لأمانة عمان؟,shared_levantine,urban_heat_lst,get_area_average_temperature,,partial,PG-0021,,synthetic_illustrative,unverified
+URB-0033,وين أسخن منطقة بعمّان؟,وين أسخن منطقة بعمّان؟,jordanian,urban_heat_lst,rank_hottest_cells,,supported,PG-0022,,synthetic_illustrative,unverified
+URB-0034,الخلية 33871 حارة ولا لأ؟,الخلية 33871 حارة ولا لأ؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0005,,synthetic_illustrative,unverified
+URB-0035,كم كانت حرارة خلية 80567 بالصيف؟,كم كانت حرارة خلية 80567 بالصيف؟,shared_levantine,urban_heat_lst,get_cell_temperature,,supported,PG-0006,,synthetic_illustrative,unverified
+URB-0036,احكيلي عن حرارة الخلية 12045,احكيلي عن حرارة الخلية 12045,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0007,,synthetic_illustrative,unverified
+URB-0037,بدي اعرف حرارة cell رقم 66190,بدي اعرف حرارة cell رقم 66190,code_switch,urban_heat_lst,get_cell_temperature,,supported,PG-0008,,synthetic_illustrative,unverified
+URB-0038,شو أعلى درجة حرارة مسجلة عندكو؟,شو أعلى درجة حرارة مسجلة عندكو؟,shared_levantine,urban_heat_lst,rank_hottest_cells,,supported,PG-0022,,synthetic_illustrative,unverified
+URB-0039,اعطيني الخلايا الأعلى حرارة,اعطيني الخلايا الأعلى حرارة,palestinian,urban_heat_lst,rank_hottest_cells,,supported,PG-0022,,synthetic_illustrative,unverified
+URB-0040,hottest cell رقم كم؟,hottest cell رقم كم؟,code_switch,urban_heat_lst,rank_hottest_cells,,supported,PG-0022,,synthetic_illustrative,unverified
+URB-0041,قديش حرارة سطح الخلية 38890 بالضبط؟,قديش حرارة سطح الخلية 38890 بالضبط؟,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0012,,synthetic_illustrative,unverified
+URB-0042,ممكن حرارة الخلية 60345؟,ممكن حرارة الخلية 60345؟,shared_levantine,urban_heat_lst,get_cell_temperature,,supported,PG-0013,,synthetic_illustrative,unverified
+URB-0043,كم درجة الخليه 77213؟ بدي اعرف,كم درجة الخليه 77213؟ بدي اعرف,jordanian,urban_heat_lst,get_cell_temperature,,supported,PG-0014,,synthetic_illustrative,unverified
+URB-0044,اديش بتوصل حرارة أسخن خلية؟,اديش بتوصل حرارة أسخن خلية؟,palestinian,urban_heat_lst,rank_hottest_cells,,supported,PG-0022,,synthetic_illustrative,unverified
+URB-0045,3atini 7araret cell 94235,3atini 7araret cell 94235,arabizi,urban_heat_lst,get_cell_temperature,,supported,PG-0002,,synthetic_illustrative,unverified
+URB-0046,wein a5an khaliyeh bel 7arara?,wein a5an khaliyeh bel 7arara?,arabizi,urban_heat_lst,rank_hottest_cells,,supported,PG-0022,,synthetic_illustrative,unverified
+URB-0047,اديش حرارة الخلية 58210 يا ريت,اديش حرارة الخلية 58210 يا ريت,palestinian,urban_heat_lst,get_cell_temperature,,supported,PG-0004,,synthetic_illustrative,unverified
+URB-0048,ممكن تعطيني أعلى 20 خلية حرارة؟,ممكن تعطيني أعلى 20 خلية حرارة؟,msa,urban_heat_lst,rank_hottest_cells,,supported,PG-0018,,synthetic_illustrative,unverified
+URB-0049,شو متوسط الحرارة بأمانة عمان الكبرى؟,شو متوسط الحرارة بأمانة عمان الكبرى؟,palestinian,urban_heat_lst,get_area_average_temperature,,partial,PG-0021,,synthetic_illustrative,unverified
+URB-0050,حرارة سطح الخلية 12045 لو سمحتي,حرارة سطح الخلية 12045 لو سمحتي,shared_levantine,urban_heat_lst,get_cell_temperature,,supported,PG-0007,,synthetic_illustrative,unverified
+URB-0051,شو الـ HPI تبع الخلية 71198؟,شو ال HPI تبع الخلية 71198؟,code_switch,heat_priority_index,get_cell_hpi,,supported,PG-0023,,synthetic_illustrative,unverified
+URB-0052,قديش مؤشر الأولوية للخلية 94235؟,قديش مؤشر الأولوية للخلية 94235؟,jordanian,heat_priority_index,get_cell_hpi,,supported,PG-0024,,synthetic_illustrative,unverified
+URB-0053,اديش أولوية الخلية 10432 الحرارية؟,اديش أولوية الخلية 10432 الحرارية؟,palestinian,heat_priority_index,get_cell_hpi,,supported,PG-0025,,synthetic_illustrative,unverified
+URB-0054,ما قيمة مؤشر الأولوية الحرارية للخلية 58210؟,ما قيمة مؤشر الأولوية الحرارية للخلية 58210؟,msa,heat_priority_index,get_cell_hpi,,supported,PG-0026,,synthetic_illustrative,unverified
+URB-0055,الخلية 33871 أولويتها قديش؟,الخلية 33871 أولويتها قديش؟,jordanian,heat_priority_index,get_cell_hpi,,supported,PG-0027,,synthetic_illustrative,unverified
+URB-0056,priority index للخلية 80567؟,priority index للخلية 80567؟,code_switch,heat_priority_index,get_cell_hpi,,supported,PG-0028,,synthetic_illustrative,unverified
+URB-0057,قديش اولويه الخليه 12045؟,قديش اولويه الخليه 12045؟,jordanian,heat_priority_index,get_cell_hpi,,supported,PG-0029,,synthetic_illustrative,unverified
+URB-0058,شو الـ HPI تبع الخلية 66190؟,شو ال HPI تبع الخلية 66190؟,code_switch,heat_priority_index,get_cell_hpi,,supported,PG-0030,,synthetic_illustrative,unverified
+URB-0059,قديش مؤشر الأولوية للخلية 47523؟,قديش مؤشر الأولوية للخلية 47523؟,jordanian,heat_priority_index,get_cell_hpi,,supported,PG-0031,,synthetic_illustrative,unverified
+URB-0060,اديش أولوية الخلية 29004 الحرارية؟,اديش أولوية الخلية 29004 الحرارية؟,palestinian,heat_priority_index,get_cell_hpi,,supported,PG-0032,,synthetic_illustrative,unverified
+URB-0061,ما قيمة مؤشر الأولوية الحرارية للخلية 51120؟,ما قيمة مؤشر الأولوية الحرارية للخلية 51120؟,msa,heat_priority_index,get_cell_hpi,,supported,PG-0033,,synthetic_illustrative,unverified
+URB-0062,الخلية 38890 أولويتها قديش؟,الخلية 38890 أولويتها قديش؟,jordanian,heat_priority_index,get_cell_hpi,,supported,PG-0034,,synthetic_illustrative,unverified
+URB-0063,priority index للخلية 60345؟,priority index للخلية 60345؟,code_switch,heat_priority_index,get_cell_hpi,,supported,PG-0035,,synthetic_illustrative,unverified
+URB-0064,قديش اولويه الخليه 77213؟,قديش اولويه الخليه 77213؟,jordanian,heat_priority_index,get_cell_hpi,,supported,PG-0036,,synthetic_illustrative,unverified
+URB-0065,أعلى 10 خلايا أولوية حرارية؟ وورجيني إياهن ع الخريطة,أعلى 10 خلايا أولوية حرارية؟ وورجيني إياهن ع الخريطة,shared_levantine,heat_priority_index,rank_hpi_cells,show_locations_on_map,supported,PG-0037,,synthetic_illustrative,unverified
+URB-0066,رتبيلي أكثر 5 خلايا حسب HPI,رتبيلي أكثر 5 خلايا حسب HPI,jordanian,heat_priority_index,rank_hpi_cells,,supported,PG-0038,,synthetic_illustrative,unverified
+URB-0067,عطيني أعلى 15 خلايا بالأولوية,عطيني أعلى 15 خلايا بالأولوية,palestinian,heat_priority_index,rank_hpi_cells,,supported,PG-0039,,synthetic_illustrative,unverified
+URB-0068,ما أعلى 20 خلايا حسب مؤشر الأولوية؟,ما أعلى 20 خلايا حسب مؤشر الأولوية؟,msa,heat_priority_index,rank_hpi_cells,,supported,PG-0040,,synthetic_illustrative,unverified
+URB-0069,top 3 HPI cells,top 3 HPI cells,code_switch,heat_priority_index,rank_hpi_cells,,supported,PG-0041,,synthetic_illustrative,unverified
+URB-0070,أعلى 25 خلايا أولوية حرارية؟ وورجيني إياهن ع الخريطة,أعلى 25 خلايا أولوية حرارية؟ وورجيني إياهن ع الخريطة,shared_levantine,heat_priority_index,rank_hpi_cells,show_locations_on_map,supported,PG-0042,,synthetic_illustrative,unverified
+URB-0071,رتبيلي أكثر 10 خلايا حسب HPI,رتبيلي أكثر 10 خلايا حسب HPI,jordanian,heat_priority_index,rank_hpi_cells,,supported,PG-0037,,synthetic_illustrative,unverified
+URB-0072,عطيني أعلى 5 خلايا بالأولوية,عطيني أعلى 5 خلايا بالأولوية,palestinian,heat_priority_index,rank_hpi_cells,,supported,PG-0038,,synthetic_illustrative,unverified
+URB-0073,ما أعلى 15 خلايا حسب مؤشر الأولوية؟,ما أعلى 15 خلايا حسب مؤشر الأولوية؟,msa,heat_priority_index,rank_hpi_cells,,supported,PG-0039,,synthetic_illustrative,unverified
+URB-0074,top 20 HPI cells,top 20 HPI cells,code_switch,heat_priority_index,rank_hpi_cells,,supported,PG-0040,,synthetic_illustrative,unverified
+URB-0075,شو يعني مؤشر الأولوية الحرارية؟,شو يعني مؤشر الأولوية الحرارية؟,shared_levantine,heat_priority_index,explain_hpi,,partial,PG-0043,,synthetic_illustrative,unverified
+URB-0076,على شو بيعتمد الـ HPI؟,على شو بيعتمد ال HPI؟,code_switch,heat_priority_index,explain_hpi,,partial,PG-0043,,synthetic_illustrative,unverified
+URB-0077,اشرحيلي يعني ايش HPI,اشرحيلي يعني ايش HPI,palestinian,heat_priority_index,explain_hpi,,partial,PG-0043,,synthetic_illustrative,unverified
+URB-0078,ليش الخلية تطلع أولوية عالية؟,ليش الخلية تطلع أولوية عالية؟,jordanian,heat_priority_index,explain_hpi,,partial,PG-0043,,synthetic_illustrative,unverified
+URB-0079,وضّح لي معنى مؤشر الأولوية الحرارية,وضّح لي معنى مؤشر الأولوية الحرارية,msa,heat_priority_index,explain_hpi,,partial,PG-0043,,synthetic_illustrative,unverified
+URB-0080,HPI بيقيس الحرارة ولا شي ثاني؟,HPI بيقيس الحرارة ولا شي ثاني؟,shared_levantine,heat_priority_index,explain_hpi,,partial,PG-0043,,synthetic_illustrative,unverified
+URB-0081,لو زرعنا أشجار بالخلية 71198 قديش بتنزل الحرارة؟,لو زرعنا أشجار بالخلية 71198 قديش بتنزل الحرارة؟,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0044,,synthetic_illustrative,unverified
+URB-0082,اذا عملنا تشجير بالمنطقة شو بصير بالحرارة؟,اذا عملنا تشجير بالمنطقة شو بصير بالحرارة؟,palestinian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0045,,synthetic_illustrative,unverified
+URB-0083,شو تأثير مساحات خضراء على حرارة الخلية 10432؟,شو تأثير مساحات خضراء على حرارة الخلية 10432؟,shared_levantine,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0046,,synthetic_illustrative,unverified
+URB-0084,ما أثر إضافة أسطح بيضا على درجة الحرارة؟,ما أثر إضافة أسطح بيضا على درجة الحرارة؟,msa,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0047,,synthetic_illustrative,unverified
+URB-0085,run a أسطح عاكسة scenario للخلية 33871,run a أسطح عاكسة scenario للخلية 33871,code_switch,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0047,,synthetic_illustrative,unverified
+URB-0086,لو زدنا تظليل بنسبة ٢٠٪ قديش الفرق؟,لو زدنا تظليل بنسبة 20٪ قديش الفرق؟,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0048,,synthetic_illustrative,unverified
+URB-0087,ممكن نجرب سيناريو نوافير؟,ممكن نجرب سيناريو نوافير؟,shared_levantine,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0049,,synthetic_illustrative,unverified
+URB-0088,بدي اشوف اثر أشجار على المنطقة الحارة,بدي اشوف اثر أشجار على المنطقة الحارة,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0045,,synthetic_illustrative,unverified
+URB-0089,لو زرعنا تشجير بالخلية 47523 قديش بتنزل الحرارة؟,لو زرعنا تشجير بالخلية 47523 قديش بتنزل الحرارة؟,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0050,,synthetic_illustrative,unverified
+URB-0090,اذا عملنا مساحات خضراء بالمنطقة شو بصير بالحرارة؟,اذا عملنا مساحات خضراء بالمنطقة شو بصير بالحرارة؟,palestinian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0045,,synthetic_illustrative,unverified
+URB-0091,شو تأثير أسطح بيضا على حرارة الخلية 51120؟,شو تأثير أسطح بيضا على حرارة الخلية 51120؟,shared_levantine,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0051,,synthetic_illustrative,unverified
+URB-0092,ما أثر إضافة أسطح عاكسة على درجة الحرارة؟,ما أثر إضافة أسطح عاكسة على درجة الحرارة؟,msa,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0047,,synthetic_illustrative,unverified
+URB-0093,run a تظليل scenario للخلية 60345,run a تظليل scenario للخلية 60345,code_switch,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0052,,synthetic_illustrative,unverified
+URB-0094,لو زدنا نوافير بنسبة ٢٠٪ قديش الفرق؟,لو زدنا نوافير بنسبة 20٪ قديش الفرق؟,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0053,,synthetic_illustrative,unverified
+URB-0095,ممكن نجرب سيناريو أشجار؟,ممكن نجرب سيناريو أشجار؟,shared_levantine,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0045,,synthetic_illustrative,unverified
+URB-0096,بدي اشوف اثر تشجير على المنطقة الحارة,بدي اشوف اثر تشجير على المنطقة الحارة,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0045,,synthetic_illustrative,unverified
+URB-0097,لو زرعنا مساحات خضراء بالخلية 10432 قديش بتنزل الحرارة؟,لو زرعنا مساحات خضراء بالخلية 10432 قديش بتنزل الحرارة؟,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0046,,synthetic_illustrative,unverified
+URB-0098,اذا عملنا أسطح بيضا بالمنطقة شو بصير بالحرارة؟,اذا عملنا أسطح بيضا بالمنطقة شو بصير بالحرارة؟,palestinian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0047,,synthetic_illustrative,unverified
+URB-0099,شو تأثير أسطح عاكسة على حرارة الخلية 33871؟,شو تأثير أسطح عاكسة على حرارة الخلية 33871؟,shared_levantine,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0054,,synthetic_illustrative,unverified
+URB-0100,ما أثر إضافة تظليل على درجة الحرارة؟,ما أثر إضافة تظليل على درجة الحرارة؟,msa,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0052,,synthetic_illustrative,unverified
+URB-0101,run a نوافير scenario للخلية 12045,run a نوافير scenario للخلية 12045,code_switch,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0049,,synthetic_illustrative,unverified
+URB-0102,لو زدنا أشجار بنسبة ٢٠٪ قديش الفرق؟,لو زدنا أشجار بنسبة 20٪ قديش الفرق؟,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0055,,synthetic_illustrative,unverified
+URB-0103,ممكن نجرب سيناريو تشجير؟,ممكن نجرب سيناريو تشجير؟,shared_levantine,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0045,,synthetic_illustrative,unverified
+URB-0104,بدي اشوف اثر مساحات خضراء على المنطقة الحارة,بدي اشوف اثر مساحات خضراء على المنطقة الحارة,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0045,,synthetic_illustrative,unverified
+URB-0105,لو زرعنا أسطح بيضا بالخلية 51120 قديش بتنزل الحرارة؟,لو زرعنا أسطح بيضا بالخلية 51120 قديش بتنزل الحرارة؟,jordanian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0051,,synthetic_illustrative,unverified
+URB-0106,اذا عملنا أسطح عاكسة بالمنطقة شو بصير بالحرارة؟,اذا عملنا أسطح عاكسة بالمنطقة شو بصير بالحرارة؟,palestinian,heat_mitigation_scenarios,run_vegetation_scenario,,planned,PG-0047,,synthetic_illustrative,unverified
+URB-0107,شو أحسن، أشجار ولا أسطح بيضا؟,شو أحسن، أشجار ولا أسطح بيضا؟,jordanian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0108,قارنيلي بين تشجير وتظليل للتبريد,قارنيلي بين تشجير وتظليل للتبريد,palestinian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0109,أيّهما أفضل لتخفيف الحرارة: مساحات خضراء أم نوافير؟,أيّهما أفضل لتخفيف الحرارة: مساحات خضراء أم نوافير؟,msa,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0110,أسطح عاكسة vs تشجير أيهن بينفع أكثر؟,أسطح عاكسة vs تشجير أيهن بينفع أكثر؟,code_switch,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0111,بتنصحيني بـ تظليل ولا مساحات خضراء؟,بتنصحيني ب تظليل ولا مساحات خضراء؟,jordanian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0112,شو أحسن، أشجار ولا أسطح بيضا؟,شو أحسن، أشجار ولا أسطح بيضا؟,jordanian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0113,قارنيلي بين تشجير وتظليل للتبريد,قارنيلي بين تشجير وتظليل للتبريد,palestinian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0114,أيّهما أفضل لتخفيف الحرارة: مساحات خضراء أم نوافير؟,أيّهما أفضل لتخفيف الحرارة: مساحات خضراء أم نوافير؟,msa,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0115,أسطح عاكسة vs تشجير أيهن بينفع أكثر؟,أسطح عاكسة vs تشجير أيهن بينفع أكثر؟,code_switch,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0116,بتنصحيني بـ تظليل ولا مساحات خضراء؟,بتنصحيني ب تظليل ولا مساحات خضراء؟,jordanian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0117,شو أحسن، أشجار ولا أسطح بيضا؟,شو أحسن، أشجار ولا أسطح بيضا؟,jordanian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0118,قارنيلي بين تشجير وتظليل للتبريد,قارنيلي بين تشجير وتظليل للتبريد,palestinian,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0119,أيّهما أفضل لتخفيف الحرارة: مساحات خضراء أم نوافير؟,أيّهما أفضل لتخفيف الحرارة: مساحات خضراء أم نوافير؟,msa,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0120,أسطح عاكسة vs تشجير أيهن بينفع أكثر؟,أسطح عاكسة vs تشجير أيهن بينفع أكثر؟,code_switch,heat_mitigation_scenarios,compare_scenarios,,planned,PG-0056,,synthetic_illustrative,unverified
+URB-0121,شو الشكاوي اللي إجت من صويلح هسا؟,شو الشكاوي اللي إجت من صويلح هسا؟,jordanian,citizen_complaints,get_complaints_by_location,,planned,PG-0057,,synthetic_illustrative,unverified
+URB-0122,في شكاوى مسجلة بمنطقة خلدا؟,في شكاوى مسجلة بمنطقة خلدا؟,shared_levantine,citizen_complaints,get_complaints_by_location,,planned,PG-0058,,synthetic_illustrative,unverified
+URB-0123,اعطيني شكاوى الجبيهة,اعطيني شكاوى الجبيهة,palestinian,citizen_complaints,get_complaints_by_location,,planned,PG-0059,,synthetic_illustrative,unverified
+URB-0124,ما الشكاوى المسجلة في ماركا خلال الصيف؟,ما الشكاوى المسجلة في ماركا خلال الصيف؟,msa,citizen_complaints,get_complaints_by_location,,planned,PG-0060,,synthetic_illustrative,unverified
+URB-0125,complaints من طبربور بالليل؟,complaints من طبربور بالليل؟,code_switch,citizen_complaints,get_complaints_by_location,,planned,PG-0061,,synthetic_illustrative,unverified
+URB-0126,شو الشكاوي اللي إجت من القويسمة هالاسبوع؟,شو الشكاوي اللي إجت من القويسمة هالاسبوع؟,jordanian,citizen_complaints,get_complaints_by_location,,planned,PG-0062,,synthetic_illustrative,unverified
+URB-0127,في شكاوى مسجلة بمنطقة صويلح؟,في شكاوى مسجلة بمنطقة صويلح؟,shared_levantine,citizen_complaints,get_complaints_by_location,,planned,PG-0063,,synthetic_illustrative,unverified
+URB-0128,اعطيني شكاوى خلدا,اعطيني شكاوى خلدا,palestinian,citizen_complaints,get_complaints_by_location,,planned,PG-0058,,synthetic_illustrative,unverified
+URB-0129,ما الشكاوى المسجلة في الجبيهة خلال هالشهر؟,ما الشكاوى المسجلة في الجبيهة خلال هالشهر؟,msa,citizen_complaints,get_complaints_by_location,,planned,PG-0064,,synthetic_illustrative,unverified
+URB-0130,complaints من ماركا الصيف؟,complaints من ماركا الصيف؟,code_switch,citizen_complaints,get_complaints_by_location,,planned,PG-0060,,synthetic_illustrative,unverified
+URB-0131,شو الشكاوي اللي إجت من طبربور بالليل؟,شو الشكاوي اللي إجت من طبربور بالليل؟,jordanian,citizen_complaints,get_complaints_by_location,,planned,PG-0061,,synthetic_illustrative,unverified
+URB-0132,في شكاوى مسجلة بمنطقة القويسمة؟,في شكاوى مسجلة بمنطقة القويسمة؟,shared_levantine,citizen_complaints,get_complaints_by_location,,planned,PG-0065,,synthetic_illustrative,unverified
+URB-0133,اعطيني شكاوى صويلح,اعطيني شكاوى صويلح,palestinian,citizen_complaints,get_complaints_by_location,,planned,PG-0063,,synthetic_illustrative,unverified
+URB-0134,ما الشكاوى المسجلة في خلدا خلال اليوم؟,ما الشكاوى المسجلة في خلدا خلال اليوم؟,msa,citizen_complaints,get_complaints_by_location,,planned,PG-0066,,synthetic_illustrative,unverified
+URB-0135,complaints من الجبيهة هالشهر؟,complaints من الجبيهة هالشهر؟,code_switch,citizen_complaints,get_complaints_by_location,,planned,PG-0064,,synthetic_illustrative,unverified
+URB-0136,شو الشكاوي اللي إجت من ماركا الصيف؟,شو الشكاوي اللي إجت من ماركا الصيف؟,jordanian,citizen_complaints,get_complaints_by_location,,planned,PG-0060,,synthetic_illustrative,unverified
+URB-0137,في شكاوى مسجلة بمنطقة طبربور؟,في شكاوى مسجلة بمنطقة طبربور؟,shared_levantine,citizen_complaints,get_complaints_by_location,,planned,PG-0067,,synthetic_illustrative,unverified
+URB-0138,اعطيني شكاوى القويسمة,اعطيني شكاوى القويسمة,palestinian,citizen_complaints,get_complaints_by_location,,planned,PG-0065,,synthetic_illustrative,unverified
+URB-0139,في نفايات جنب بيتنا وبدنا حل,في نفايات جنب بيتنا وبدنا حل,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0068,,synthetic_illustrative,unverified
+URB-0140,الشارع عنا مش منوّر بالليل,الشارع عنا مش منوّر بالليل,palestinian,citizen_complaints,classify_complaint_category,,planned,PG-0069,,synthetic_illustrative,unverified
+URB-0141,بدي أبلّغ عن إنارة,بدي أبلّغ عن إنارة,shared_levantine,citizen_complaints,classify_complaint_category,,planned,PG-0070,,synthetic_illustrative,unverified
+URB-0142,أريد الإبلاغ عن كهربا في الحي,أريد الإبلاغ عن كهربا في الحي,msa,citizen_complaints,classify_complaint_category,,planned,PG-0070,,synthetic_illustrative,unverified
+URB-0143,في مياه من زمان وما حدا تحرّك,في مياه من زمان وما حدا تحرّك,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0071,,synthetic_illustrative,unverified
+URB-0144,هون صرف صحي وريحتها بتجنن,هون صرف صحي وريحتها بتجنن,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0072,,synthetic_illustrative,unverified
+URB-0145,عنا مشكلة حفرة بالشارع بالمنطقة,عنا مشكلة حفرة بالشارع بالمنطقة,shared_levantine,citizen_complaints,classify_complaint_category,,planned,PG-0073,,synthetic_illustrative,unverified
+URB-0146,في ضوضاء جنب بيتنا وبدنا حل,في ضوضاء جنب بيتنا وبدنا حل,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0074,,synthetic_illustrative,unverified
+URB-0147,الشارع عنا مش منوّر بالليل,الشارع عنا مش منوّر بالليل,palestinian,citizen_complaints,classify_complaint_category,,planned,PG-0069,,synthetic_illustrative,unverified
+URB-0148,بدي أبلّغ عن مكب نفايات,بدي أبلّغ عن مكب نفايات,shared_levantine,citizen_complaints,classify_complaint_category,,planned,PG-0068,,synthetic_illustrative,unverified
+URB-0149,أريد الإبلاغ عن إنارة في الحي,أريد الإبلاغ عن إنارة في الحي,msa,citizen_complaints,classify_complaint_category,,planned,PG-0070,,synthetic_illustrative,unverified
+URB-0150,في كهربا من زمان وما حدا تحرّك,في كهربا من زمان وما حدا تحرّك,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0070,,synthetic_illustrative,unverified
+URB-0151,هون مياه وريحتها بتجنن,هون مياه وريحتها بتجنن,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0071,,synthetic_illustrative,unverified
+URB-0152,عنا مشكلة صرف صحي بالمنطقة,عنا مشكلة صرف صحي بالمنطقة,shared_levantine,citizen_complaints,classify_complaint_category,,planned,PG-0072,,synthetic_illustrative,unverified
+URB-0153,في حفرة بالشارع جنب بيتنا وبدنا حل,في حفرة بالشارع جنب بيتنا وبدنا حل,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0073,,synthetic_illustrative,unverified
+URB-0154,الشارع عنا مش منوّر بالليل,الشارع عنا مش منوّر بالليل,palestinian,citizen_complaints,classify_complaint_category,,planned,PG-0069,,synthetic_illustrative,unverified
+URB-0155,بدي أبلّغ عن نفايات,بدي أبلّغ عن نفايات,shared_levantine,citizen_complaints,classify_complaint_category,,planned,PG-0068,,synthetic_illustrative,unverified
+URB-0156,أريد الإبلاغ عن مكب نفايات في الحي,أريد الإبلاغ عن مكب نفايات في الحي,msa,citizen_complaints,classify_complaint_category,,planned,PG-0068,,synthetic_illustrative,unverified
+URB-0157,في إنارة من زمان وما حدا تحرّك,في إنارة من زمان وما حدا تحرّك,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0070,,synthetic_illustrative,unverified
+URB-0158,هون كهربا وريحتها بتجنن,هون كهربا وريحتها بتجنن,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0070,,synthetic_illustrative,unverified
+URB-0159,عنا مشكلة مياه بالمنطقة,عنا مشكلة مياه بالمنطقة,shared_levantine,citizen_complaints,classify_complaint_category,,planned,PG-0071,,synthetic_illustrative,unverified
+URB-0160,في صرف صحي جنب بيتنا وبدنا حل,في صرف صحي جنب بيتنا وبدنا حل,jordanian,citizen_complaints,classify_complaint_category,,planned,PG-0072,,synthetic_illustrative,unverified
+URB-0161,كيف الزحمة ع شارع المدينة المنورة هسا؟,كيف الزحمة ع شارع المدينة المنورة هسا؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0075,,synthetic_illustrative,unverified
+URB-0162,في ازمة سير ع شارع الجامعة؟,في ازمة سير ع شارع الجامعة؟,palestinian,traffic_transportation,get_traffic_status,,planned,PG-0076,,synthetic_illustrative,unverified
+URB-0163,ما حالة الازدحام على شارع مكة هالشهر؟,ما حالة الازدحام على شارع مكة هالشهر؟,msa,traffic_transportation,get_traffic_status,,planned,PG-0077,,synthetic_illustrative,unverified
+URB-0164,شو الـ traffic ع شارع الاستقلال؟,شو ال traffic ع شارع الاستقلال؟,code_switch,traffic_transportation,get_traffic_status,,planned,PG-0078,,synthetic_illustrative,unverified
+URB-0165,قديش بياخد الطريق لالدوار السابع بالليل؟,قديش بياخد الطريق لالدوار السابع بالليل؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0079,,synthetic_illustrative,unverified
+URB-0166,الطريق لشارع وصفي التل سالكة ولا زحمة؟,الطريق لشارع وصفي التل سالكة ولا زحمة؟,shared_levantine,traffic_transportation,get_traffic_status,,planned,PG-0080,,synthetic_illustrative,unverified
+URB-0167,كيف الزحمة ع شارع الملك عبدالله هسا؟,كيف الزحمة ع شارع الملك عبدالله هسا؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0081,,synthetic_illustrative,unverified
+URB-0168,في ازمة سير ع شارع المدينة المنورة؟,في ازمة سير ع شارع المدينة المنورة؟,palestinian,traffic_transportation,get_traffic_status,,planned,PG-0082,,synthetic_illustrative,unverified
+URB-0169,ما حالة الازدحام على شارع الجامعة هالشهر؟,ما حالة الازدحام على شارع الجامعة هالشهر؟,msa,traffic_transportation,get_traffic_status,,planned,PG-0083,,synthetic_illustrative,unverified
+URB-0170,شو الـ traffic ع شارع مكة؟,شو ال traffic ع شارع مكة؟,code_switch,traffic_transportation,get_traffic_status,,planned,PG-0084,,synthetic_illustrative,unverified
+URB-0171,قديش بياخد الطريق لشارع الاستقلال بالليل؟,قديش بياخد الطريق لشارع الاستقلال بالليل؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0085,,synthetic_illustrative,unverified
+URB-0172,الطريق لالدوار السابع سالكة ولا زحمة؟,الطريق لالدوار السابع سالكة ولا زحمة؟,shared_levantine,traffic_transportation,get_traffic_status,,planned,PG-0086,,synthetic_illustrative,unverified
+URB-0173,كيف الزحمة ع شارع وصفي التل هسا؟,كيف الزحمة ع شارع وصفي التل هسا؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0087,,synthetic_illustrative,unverified
+URB-0174,في ازمة سير ع شارع الملك عبدالله؟,في ازمة سير ع شارع الملك عبدالله؟,palestinian,traffic_transportation,get_traffic_status,,planned,PG-0088,,synthetic_illustrative,unverified
+URB-0175,ما حالة الازدحام على شارع المدينة المنورة هالشهر؟,ما حالة الازدحام على شارع المدينة المنورة هالشهر؟,msa,traffic_transportation,get_traffic_status,,planned,PG-0089,,synthetic_illustrative,unverified
+URB-0176,شو الـ traffic ع شارع الجامعة؟,شو ال traffic ع شارع الجامعة؟,code_switch,traffic_transportation,get_traffic_status,,planned,PG-0076,,synthetic_illustrative,unverified
+URB-0177,قديش بياخد الطريق لشارع مكة بالليل؟,قديش بياخد الطريق لشارع مكة بالليل؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0090,,synthetic_illustrative,unverified
+URB-0178,الطريق لشارع الاستقلال سالكة ولا زحمة؟,الطريق لشارع الاستقلال سالكة ولا زحمة؟,shared_levantine,traffic_transportation,get_traffic_status,,planned,PG-0078,,synthetic_illustrative,unverified
+URB-0179,كيف الزحمة ع الدوار السابع هسا؟,كيف الزحمة ع الدوار السابع هسا؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0091,,synthetic_illustrative,unverified
+URB-0180,في ازمة سير ع شارع وصفي التل؟,في ازمة سير ع شارع وصفي التل؟,palestinian,traffic_transportation,get_traffic_status,,planned,PG-0080,,synthetic_illustrative,unverified
+URB-0181,ما حالة الازدحام على شارع الملك عبدالله هالشهر؟,ما حالة الازدحام على شارع الملك عبدالله هالشهر؟,msa,traffic_transportation,get_traffic_status,,planned,PG-0092,,synthetic_illustrative,unverified
+URB-0182,شو الـ traffic ع شارع المدينة المنورة؟,شو ال traffic ع شارع المدينة المنورة؟,code_switch,traffic_transportation,get_traffic_status,,planned,PG-0082,,synthetic_illustrative,unverified
+URB-0183,قديش بياخد الطريق لشارع الجامعة بالليل؟,قديش بياخد الطريق لشارع الجامعة بالليل؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0093,,synthetic_illustrative,unverified
+URB-0184,الطريق لشارع مكة سالكة ولا زحمة؟,الطريق لشارع مكة سالكة ولا زحمة؟,shared_levantine,traffic_transportation,get_traffic_status,,planned,PG-0084,,synthetic_illustrative,unverified
+URB-0185,كيف الزحمة ع شارع الاستقلال هسا؟,كيف الزحمة ع شارع الاستقلال هسا؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0094,,synthetic_illustrative,unverified
+URB-0186,في ازمة سير ع الدوار السابع؟,في ازمة سير ع الدوار السابع؟,palestinian,traffic_transportation,get_traffic_status,,planned,PG-0086,,synthetic_illustrative,unverified
+URB-0187,ما حالة الازدحام على شارع وصفي التل هالشهر؟,ما حالة الازدحام على شارع وصفي التل هالشهر؟,msa,traffic_transportation,get_traffic_status,,planned,PG-0095,,synthetic_illustrative,unverified
+URB-0188,شو الـ traffic ع شارع الملك عبدالله؟,شو ال traffic ع شارع الملك عبدالله؟,code_switch,traffic_transportation,get_traffic_status,,planned,PG-0088,,synthetic_illustrative,unverified
+URB-0189,قديش بياخد الطريق لشارع المدينة المنورة بالليل؟,قديش بياخد الطريق لشارع المدينة المنورة بالليل؟,jordanian,traffic_transportation,get_traffic_status,,planned,PG-0096,,synthetic_illustrative,unverified
+URB-0190,الطريق لشارع الجامعة سالكة ولا زحمة؟,الطريق لشارع الجامعة سالكة ولا زحمة؟,shared_levantine,traffic_transportation,get_traffic_status,,planned,PG-0076,,synthetic_illustrative,unverified
+URB-0191,ورجيني خريطة الحرارة,ورجيني خريطة الحرارة,jordanian,gis_map_interaction,show_layer_on_map,,supported,PG-0097,,synthetic_illustrative,unverified
+URB-0192,افتحيلي خارطة LST,افتحيلي خارطة LST,palestinian,gis_map_interaction,show_layer_on_map,,supported,PG-0097,,synthetic_illustrative,unverified
+URB-0193,اعرض طبقة HPI على الخريطة,اعرض طبقة HPI على الخريطة,msa,gis_map_interaction,show_layer_on_map,,supported,PG-0098,,synthetic_illustrative,unverified
+URB-0194,open the الأولوية map,open the الأولوية map,code_switch,gis_map_interaction,show_layer_on_map,,supported,PG-0098,,synthetic_illustrative,unverified
+URB-0195,بدي أشوف خريطة الصور الفضائية,بدي أشوف خريطة الصور الفضائية,shared_levantine,gis_map_interaction,show_layer_on_map,,supported,PG-0099,,synthetic_illustrative,unverified
+URB-0196,فيكي تفتحي خريطة الصور؟,فيكي تفتحي خريطة الصور؟,jordanian,gis_map_interaction,show_layer_on_map,,supported,PG-0099,,synthetic_illustrative,unverified
+URB-0197,ورجيني خريطة الحرارة,ورجيني خريطة الحرارة,jordanian,gis_map_interaction,show_layer_on_map,,supported,PG-0097,,synthetic_illustrative,unverified
+URB-0198,افتحيلي خارطة LST,افتحيلي خارطة LST,palestinian,gis_map_interaction,show_layer_on_map,,supported,PG-0097,,synthetic_illustrative,unverified
+URB-0199,اعرض طبقة HPI على الخريطة,اعرض طبقة HPI على الخريطة,msa,gis_map_interaction,show_layer_on_map,,supported,PG-0098,,synthetic_illustrative,unverified
+URB-0200,open the الأولوية map,open the الأولوية map,code_switch,gis_map_interaction,show_layer_on_map,,supported,PG-0098,,synthetic_illustrative,unverified
+URB-0201,بدي أشوف خريطة الصور الفضائية,بدي أشوف خريطة الصور الفضائية,shared_levantine,gis_map_interaction,show_layer_on_map,,supported,PG-0099,,synthetic_illustrative,unverified
+URB-0202,فيكي تفتحي خريطة الصور؟,فيكي تفتحي خريطة الصور؟,jordanian,gis_map_interaction,show_layer_on_map,,supported,PG-0099,,synthetic_illustrative,unverified
+URB-0203,ورجيني خريطة الحرارة,ورجيني خريطة الحرارة,jordanian,gis_map_interaction,show_layer_on_map,,supported,PG-0097,,synthetic_illustrative,unverified
+URB-0204,افتحيلي خارطة LST,افتحيلي خارطة LST,palestinian,gis_map_interaction,show_layer_on_map,,supported,PG-0097,,synthetic_illustrative,unverified
+URB-0205,اعرض طبقة HPI على الخريطة,اعرض طبقة HPI على الخريطة,msa,gis_map_interaction,show_layer_on_map,,supported,PG-0098,,synthetic_illustrative,unverified
+URB-0206,open the الأولوية map,open the الأولوية map,code_switch,gis_map_interaction,show_layer_on_map,,supported,PG-0098,,synthetic_illustrative,unverified
+URB-0207,بدي أشوف خريطة الصور الفضائية,بدي أشوف خريطة الصور الفضائية,shared_levantine,gis_map_interaction,show_layer_on_map,,supported,PG-0099,,synthetic_illustrative,unverified
+URB-0208,فيكي تفتحي خريطة الصور؟,فيكي تفتحي خريطة الصور؟,jordanian,gis_map_interaction,show_layer_on_map,,supported,PG-0099,,synthetic_illustrative,unverified
+URB-0209,حطّيلي هالخلايا ع الخريطة,حطّيلي هالخلايا ع الخريطة,jordanian,gis_map_interaction,show_locations_on_map,,supported,PG-0100,,synthetic_illustrative,unverified
+URB-0210,ورجيني إياهن ع الخارطة,ورجيني إياهن ع الخارطة,palestinian,gis_map_interaction,show_locations_on_map,,supported,PG-0100,,synthetic_illustrative,unverified
+URB-0211,اعرض هذه الخلايا على الخريطة,اعرض هذه الخلايا على الخريطة,msa,gis_map_interaction,show_locations_on_map,,supported,PG-0100,,synthetic_illustrative,unverified
+URB-0212,show them on the map,show them on the map,code_switch,gis_map_interaction,show_locations_on_map,,supported,PG-0100,,synthetic_illustrative,unverified
+URB-0213,ورجيني الخلية 33871 ع الخريطة,ورجيني الخلية 33871 ع الخريطة,jordanian,gis_map_interaction,show_locations_on_map,,supported,PG-0101,,synthetic_illustrative,unverified
+URB-0214,زووم ع الخلية 80567 بالخريطة,زووم ع الخلية 80567 بالخريطة,code_switch,gis_map_interaction,show_locations_on_map,,supported,PG-0102,,synthetic_illustrative,unverified
+URB-0215,فين تقع الخلية 12045 ع الخارطة؟,فين تقع الخلية 12045 ع الخارطة؟,palestinian,gis_map_interaction,show_locations_on_map,,supported,PG-0103,,synthetic_illustrative,unverified
+URB-0216,وريني مكان الخلية 66190,وريني مكان الخلية 66190,shared_levantine,gis_map_interaction,show_locations_on_map,,supported,PG-0104,,synthetic_illustrative,unverified
+URB-0217,حدّديلي الخلية 47523 ع الخريطة,حدّديلي الخلية 47523 ع الخريطة,jordanian,gis_map_interaction,show_locations_on_map,,supported,PG-0105,,synthetic_illustrative,unverified
+URB-0218,locate cell 29004 على الخريطة,locate cell 29004 على الخريطة,code_switch,gis_map_interaction,show_locations_on_map,,supported,PG-0106,,synthetic_illustrative,unverified
+URB-0219,ورجيني مواقع أعلى الخلايا ع الخريطة,ورجيني مواقع أعلى الخلايا ع الخريطة,jordanian,gis_map_interaction,show_locations_on_map,,supported,PG-0100,,synthetic_illustrative,unverified
+URB-0220,اعرضيلي النتائج ع الخارطة,اعرضيلي النتائج ع الخارطة,shared_levantine,gis_map_interaction,show_locations_on_map,,supported,PG-0100,,synthetic_illustrative,unverified
+URB-0221,في صورة فضائية للخلية 71198؟,في صورة فضائية للخلية 71198؟,jordanian,image_captioning_visual,lookup_satellite_image,,supported,PG-0107,,synthetic_illustrative,unverified
+URB-0222,بتطلعيلي صورة ستلايت للخلية 94235؟,بتطلعيلي صورة ستلايت للخلية 94235؟,palestinian,image_captioning_visual,lookup_satellite_image,,supported,PG-0108,,synthetic_illustrative,unverified
+URB-0223,اعرض الصورة الفضائية للخلية 10432,اعرض الصورة الفضائية للخلية 10432,msa,image_captioning_visual,lookup_satellite_image,,supported,PG-0109,,synthetic_illustrative,unverified
+URB-0224,satellite image للخلية 58210,satellite image للخلية 58210,code_switch,image_captioning_visual,lookup_satellite_image,,supported,PG-0110,,synthetic_illustrative,unverified
+URB-0225,ورجيني صورة الخلية 33871,ورجيني صورة الخلية 33871,shared_levantine,image_captioning_visual,lookup_satellite_image,,supported,PG-0111,,synthetic_illustrative,unverified
+URB-0226,في صورة فضائية للخلية 80567؟,في صورة فضائية للخلية 80567؟,jordanian,image_captioning_visual,lookup_satellite_image,,supported,PG-0112,,synthetic_illustrative,unverified
+URB-0227,بتطلعيلي صورة ستلايت للخلية 12045؟,بتطلعيلي صورة ستلايت للخلية 12045؟,palestinian,image_captioning_visual,lookup_satellite_image,,supported,PG-0113,,synthetic_illustrative,unverified
+URB-0228,اعرض الصورة الفضائية للخلية 66190,اعرض الصورة الفضائية للخلية 66190,msa,image_captioning_visual,lookup_satellite_image,,supported,PG-0114,,synthetic_illustrative,unverified
+URB-0229,بهالصورة قديش في أشجار وخضرة؟,بهالصورة قديش في أشجار وخضرة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0230,شو نسبة المساحات الخضرا بصورة الخلية 94235؟,شو نسبة المساحات الخضرا بصورة الخلية 94235؟,shared_levantine,image_captioning_visual,analyze_uploaded_image,,planned,PG-0116,,synthetic_illustrative,unverified
+URB-0231,في هالصورة قديش إسفلت ومناطق مبلّطة؟,في هالصورة قديش إسفلت ومناطق مبلّطة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0232,اديش نسبة الشوارع المعبّدة بالصورة؟,اديش نسبة الشوارع المعبّدة بالصورة؟,palestinian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0233,قديش في مباني وكثافة عمرانية بالصورة؟,قديش في مباني وكثافة عمرانية بالصورة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0234,ما نسبة المباني في هذه الصورة؟,ما نسبة المباني في هذه الصورة؟,msa,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0235,في ظل وأشجار بتظلل بهالصورة؟,في ظل وأشجار بتظلل بهالصورة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0236,هل يوجد تظليل كافٍ في الصورة؟,هل يوجد تظليل كافٍ في الصورة؟,msa,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0237,في حفر أو تلف بالشارع بالصورة؟,في حفر أو تلف بالشارع بالصورة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0238,شكل الطريق فيه خراب بالصورة؟,شكل الطريق فيه خراب بالصورة؟,shared_levantine,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0239,كيف حالة الأرصفة بهالصورة؟,كيف حالة الأرصفة بهالصورة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0240,في رصيف مناسب للمشي بالصورة؟,في رصيف مناسب للمشي بالصورة؟,shared_levantine,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0241,في تجمّع نفايات بهالصورة؟,في تجمّع نفايات بهالصورة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0242,بتشوفي زبالة متجمّعة بالصورة؟,بتشوفي زبالة متجمّعة بالصورة؟,palestinian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0243,في مشاكل تصريف مياه أو برك بالصورة؟,في مشاكل تصريف مياه أو برك بالصورة؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0244,هل تظهر مشكلة تصريف في الصورة؟,هل تظهر مشكلة تصريف في الصورة؟,msa,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0245,describe this image لمنطقة حضرية,describe this image لمنطقة حضرية,code_switch,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0246,وصفيلي شو في بهالصورة اللي رفعتها,وصفيلي شو في بهالصورة اللي رفعتها,palestinian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0247,حلّلي هالصورة الحضرية,حلّلي هالصورة الحضرية,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0248,شو أهم المعالم الظاهرة بالصورة؟,شو أهم المعالم الظاهرة بالصورة؟,shared_levantine,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0249,قارنيلي صورة الخلية 12045 من ناحية الخضرة,قارنيلي صورة الخلية 12045 من ناحية الخضرة,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0117,,synthetic_illustrative,unverified
+URB-0250,بهالصورة المنطقة خضرا ولا إسمنتية أكثر؟,بهالصورة المنطقة خضرا ولا إسمنتية أكثر؟,jordanian,image_captioning_visual,analyze_uploaded_image,,planned,PG-0115,,synthetic_illustrative,unverified
+URB-0251,قديش حرارة الخلية 71198؟,قديش حرارة الخلية 71198؟,jordanian,multi_turn_conversations,get_cell_temperature,,supported,PG-0118,CONV-1001,synthetic_illustrative,unverified
+URB-0252,وهاي الخلية؟ ,وهاي الخلية؟,shared_levantine,multi_turn_conversations,follow_up_question,,planned,PG-0119,CONV-1001,synthetic_illustrative,unverified
+URB-0253,طب و94235؟,طب و94235؟,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0120,CONV-1001,synthetic_illustrative,unverified
+URB-0254,ورجيني أعلى 5 خلايا حرارة,ورجيني أعلى 5 خلايا حرارة,jordanian,multi_turn_conversations,rank_hottest_cells,,supported,PG-0121,CONV-1002,synthetic_illustrative,unverified
+URB-0255,والأولوية إلهن قديش؟,والأولوية إلهن قديش؟,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0122,CONV-1002,synthetic_illustrative,unverified
+URB-0256,حطّهن ع الخريطة,حطّهن ع الخريطة,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0122,CONV-1002,synthetic_illustrative,unverified
+URB-0257,شو الـ HPI للخلية 94235؟,شو ال HPI للخلية 94235؟,code_switch,multi_turn_conversations,get_cell_hpi,,supported,PG-0123,CONV-1003,synthetic_illustrative,unverified
+URB-0258,ليش طلعت عالية؟,ليش طلعت عالية؟,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0124,CONV-1003,synthetic_illustrative,unverified
+URB-0259,وفي صورة إلها؟,وفي صورة إلها؟,shared_levantine,multi_turn_conversations,follow_up_question,,planned,PG-0124,CONV-1003,synthetic_illustrative,unverified
+URB-0260,اديش متوسط حرارة أمانة عمّان؟,اديش متوسط حرارة أمانة عمّان؟,palestinian,multi_turn_conversations,get_area_average_temperature,,partial,PG-0125,CONV-1004,synthetic_illustrative,unverified
+URB-0261,وأعلى خلية فيها؟,وأعلى خلية فيها؟,palestinian,multi_turn_conversations,follow_up_question,,planned,PG-0126,CONV-1004,synthetic_illustrative,unverified
+URB-0262,ورجيهالي ع الخارطة,ورجيهالي ع الخارطة,palestinian,multi_turn_conversations,follow_up_question,,planned,PG-0126,CONV-1004,synthetic_illustrative,unverified
+URB-0263,ما أعلى 10 خلايا حسب مؤشر الأولوية؟,ما أعلى 10 خلايا حسب مؤشر الأولوية؟,msa,multi_turn_conversations,rank_hpi_cells,,supported,PG-0127,CONV-1005,synthetic_illustrative,unverified
+URB-0264,اعرضها على الخريطة,اعرضها على الخريطة,msa,multi_turn_conversations,follow_up_question,,planned,PG-0128,CONV-1005,synthetic_illustrative,unverified
+URB-0265,وما حرارة الأولى منها؟,وما حرارة الأولى منها؟,msa,multi_turn_conversations,follow_up_question,,planned,PG-0128,CONV-1005,synthetic_illustrative,unverified
+URB-0266,في صورة فضائية للخلية 33871؟,في صورة فضائية للخلية 33871؟,jordanian,multi_turn_conversations,lookup_satellite_image,,supported,PG-0129,CONV-1006,synthetic_illustrative,unverified
+URB-0267,شو باين فيها؟,شو باين فيها؟,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0130,CONV-1006,synthetic_illustrative,unverified
+URB-0268,وقديش حرارتها؟,وقديش حرارتها؟,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0130,CONV-1006,synthetic_illustrative,unverified
+URB-0269,ورجيني خريطة الحرارة,ورجيني خريطة الحرارة,shared_levantine,multi_turn_conversations,show_layer_on_map,,supported,PG-0131,CONV-1007,synthetic_illustrative,unverified
+URB-0270,بدّليها لطبقة الأولوية,بدّليها لطبقة الأولوية,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0132,CONV-1007,synthetic_illustrative,unverified
+URB-0271,وزووم ع أسخن منطقة,وزووم ع أسخن منطقة,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0132,CONV-1007,synthetic_illustrative,unverified
+URB-0272,قارنيلي الخلية 10432 والخلية 58210,قارنيلي الخلية 10432 والخلية 58210,jordanian,multi_turn_conversations,get_cell_temperature,,supported,PG-0133,CONV-1008,synthetic_illustrative,unverified
+URB-0273,أيّهن أسخن؟,أيّهن أسخن؟,shared_levantine,multi_turn_conversations,follow_up_question,,planned,PG-0134,CONV-1008,synthetic_illustrative,unverified
+URB-0274,والأولوية؟,والأولوية؟,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0134,CONV-1008,synthetic_illustrative,unverified
+URB-0275,بدي أعلى 3 خلايا حرارة,بدي أعلى 3 خلايا حرارة,shared_levantine,multi_turn_conversations,rank_hottest_cells,,supported,PG-0135,CONV-1009,synthetic_illustrative,unverified
+URB-0276,طيب خليهن 10,طيب خليهن 10,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0136,CONV-1009,synthetic_illustrative,unverified
+URB-0277,تمام، ورجيهن ع الخريطة,تمام، ورجيهن ع الخريطة,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0137,CONV-1009,synthetic_illustrative,unverified
+URB-0278,شو حرارة خلية 10432؟,شو حرارة خلية 10432؟,shared_levantine,multi_turn_conversations,get_cell_temperature,,supported,PG-0138,CONV-1010,synthetic_illustrative,unverified
+URB-0279,وهي ضمن أمانة عمّان؟,وهي ضمن أمانة عمّان؟,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0139,CONV-1010,synthetic_illustrative,unverified
+URB-0280,طب ورجيني المتوسط العام,طب ورجيني المتوسط العام,jordanian,multi_turn_conversations,follow_up_question,,planned,PG-0139,CONV-1010,synthetic_illustrative,unverified
+URB-0281,قديش حرارة عمّان؟,قديش حرارة عمّان؟,jordanian,ambiguous_unsupported,request_clarification,,supported,PG-0140,,synthetic_illustrative,unverified
+URB-0282,بدي أعرف عن الحرارة,بدي أعرف عن الحرارة,shared_levantine,ambiguous_unsupported,request_clarification,,supported,PG-0141,,synthetic_illustrative,unverified
+URB-0283,اعطيني معلومات,اعطيني معلومات,palestinian,ambiguous_unsupported,request_clarification,,supported,PG-0141,,synthetic_illustrative,unverified
+URB-0284,الخلية؟,الخلية؟,jordanian,ambiguous_unsupported,request_clarification,,supported,PG-0141,,synthetic_illustrative,unverified
+URB-0285,قديش حرارة الجو هسا بعمّان؟,قديش حرارة الجو هسا بعمّان؟,jordanian,ambiguous_unsupported,out_of_scope,,supported,PG-0142,,synthetic_illustrative,unverified
+URB-0286,شو درجة الحرارة بكرا؟,شو درجة الحرارة بكرا؟,jordanian,ambiguous_unsupported,out_of_scope,,supported,PG-0143,,synthetic_illustrative,unverified
+URB-0287,اديش عدد سكان المنطقة؟,اديش عدد سكان المنطقة؟,palestinian,ambiguous_unsupported,out_of_scope,,supported,PG-0144,,synthetic_illustrative,unverified
+URB-0288,قديش نسبة الرطوبة اليوم؟,قديش نسبة الرطوبة اليوم؟,shared_levantine,ambiguous_unsupported,out_of_scope,,supported,PG-0145,,synthetic_illustrative,unverified
+URB-0289,كم مساحة عمّان؟,كم مساحة عمّان؟,shared_levantine,ambiguous_unsupported,out_of_scope,,supported,PG-0144,,synthetic_illustrative,unverified
+URB-0290,وين أقرب مطعم؟,وين أقرب مطعم؟,jordanian,ambiguous_unsupported,out_of_scope,,supported,PG-0144,,synthetic_illustrative,unverified
+URB-0291,قديش حرارة حي عبدون؟,قديش حرارة حي عبدون؟,jordanian,ambiguous_unsupported,handle_unavailable_data,,supported,PG-0146,,synthetic_illustrative,unverified
+URB-0292,اديش سخونة منطقة خلدا؟,اديش سخونة منطقة خلدا؟,palestinian,ambiguous_unsupported,handle_unavailable_data,,supported,PG-0147,,synthetic_illustrative,unverified
+URB-0293,متوسط حرارة الصويفية؟,متوسط حرارة الصويفية؟,shared_levantine,ambiguous_unsupported,handle_unavailable_data,,supported,PG-0148,,synthetic_illustrative,unverified
+URB-0294,قارنيلي بين خلدا وعبدون بالحرارة,قارنيلي بين خلدا وعبدون بالحرارة,jordanian,ambiguous_unsupported,handle_unavailable_data,,supported,PG-0149,,synthetic_illustrative,unverified
+URB-0295,قديش حرارة الخلية 999999؟,قديش حرارة الخلية 999999؟,jordanian,ambiguous_unsupported,handle_unavailable_data,,supported,PG-0150,,synthetic_illustrative,unverified
+URB-0296,ورجيني HPI للخلية 888888,ورجيني HPI للخلية 888888,code_switch,ambiguous_unsupported,handle_unavailable_data,,supported,PG-0151,,synthetic_illustrative,unverified
+URB-0297,قديش ارتفاع المنطقة عن سطح البحر؟,قديش ارتفاع المنطقة عن سطح البحر؟,shared_levantine,ambiguous_unsupported,out_of_scope,,supported,PG-0144,,synthetic_illustrative,unverified
+URB-0298,شو أخبارك؟,شو أخبارك؟,jordanian,ambiguous_unsupported,out_of_scope,,supported,PG-0144,,synthetic_illustrative,unverified
+URB-0299,بدي تقرير كامل عن كل شي,بدي تقرير كامل عن كل شي,shared_levantine,ambiguous_unsupported,request_clarification,,supported,PG-0141,,synthetic_illustrative,unverified
+URB-0300,احكيلي عن المدينة,احكيلي عن المدينة,jordanian,ambiguous_unsupported,request_clarification,,supported,PG-0141,,synthetic_illustrative,unverified

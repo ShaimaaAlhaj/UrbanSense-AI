@@ -1,0 +1,211 @@
+{
+  "schema": "urban_entity_schema",
+  "version": "1.0.0-phase4",
+  "project": "Amman Urban Digital Twin — Jordanian/Palestinian Arabic smart assistant",
+  "generated": "2026-12-05",
+  "grounding": "Geographic resolution reflects the live backend: amanet-Amman (GAM) is the only VERIFIED area; a fixed list of known Amman neighbourhoods is recognised ONLY to refuse gracefully (no fabricated polygons). cell_id is an integer grid id (grid of 41,524 cells).",
+  "annotation_conventions": {
+    "span_format": "character offsets [start, end) over the ORIGINAL user_query (not the normalized text)",
+    "overlap": "entities may not overlap; prefer the longest meaningful span",
+    "normalization_field": "store the resolved/canonical value in entity.value; keep the surface string in entity.text",
+    "confidence": "annotators may add entity.confidence in [0,1] for ambiguous spans"
+  },
+  "bio_tagging_conventions": {
+    "scheme": "BIO / IOB2 at the WORD (whitespace+punctuation) token level. B- marks the first token of an entity, I- its continuation, O everything else.",
+    "label_set_source": "The 31-label BIO set and the entity_type -> NER_LABEL map are defined once in 02_pilot_annotation/Entity_Label_Map.json (single source of truth). bio_label_to_id there is the model label vocabulary.",
+    "tokenizer": "regex TOK = Arabic letters | Arabic-Indic digits | ASCII word chars/apostrophe | single other char. Matches the tokenizer used by build_phase4_data.py; CoNLL and BIO JSONL are produced by it.",
+    "clitic_policy": "Word-level tagging labels the WHOLE orthographic token including attached clitics (proclitics ال/بـ/لـ/و and pronominal enclitics). Example: 'بالخلية' (بـ+الخلية) if it ever carried a cell concept would still be ONE token -> tag the token, not the clitic. Sub-token clitic separation is deferred to the model's own tokenizer at training time (see Token_Alignment_Strategy.md); the gold BIO is defined on raw whitespace tokens so it is tokenizer-agnostic.",
+    "digit_tokens": "Arabic-Indic (٧١١٩٨) and Western (71198) digit runs are each a single token; cell_id / count / percentage numbers are tagged on that one token.",
+    "implicit_slots": "A slot that is semantically present but has NO surface span (e.g. an implied HPI concept in 'ليش الخلية أولوية عالية؟') is recorded in entities with start=-1 and is DELIBERATELY excluded from bio_tags and character_offsets, so it never injects a phantom span into NER training. These are the only 'unlocated' entities and are expected.",
+    "alignment_guarantee": "Validator enforces len(tokens)==len(bio_tags), IOB2 validity, and user_query[start:end]==entity.text for every located span (currently 0 violations over 300 records)."
+  },
+  "named_entity_vs_slot": {
+    "principle": "Two annotation families share one BIO layer but feed different consumers.",
+    "named_entity": "Open-class, real-world referents a geocoder/gazetteer resolves: LOCATION (area), NEIGHBORHOOD, STREET, LANDMARK, TIME_REFERENCE. Evaluated as classic NER (entity-level F1).",
+    "slot": "Closed-class / typed task arguments the tool layer consumes directly: CELL_ID, METRIC, TOP_K, SCENARIO_ID, INTERVENTION_TYPE, PERCENTAGE, PERCENTAGE_POINT_CHANGE, COMPLAINT_CATEGORY, TRAFFIC_INDICATOR, IMAGE_REFERENCE. Evaluated as slot-filling (slot accuracy / value-normalisation accuracy).",
+    "mapping_source": "Per-label assignment is in Entity_Label_Map.json -> named_entity_vs_slot."
+  },
+  "entity_types": [
+    {
+      "type": "cell_id",
+      "label_ar": "رقم الخلية",
+      "value_type": "integer",
+      "definition": "A grid cell identifier in the 100 m LST/HPI grid (e.g. 71198).",
+      "examples": ["الخلية 71198", "cell ٩٤٢٣٥", "خلية رقم 71198"],
+      "boundaries": "Tag only the number that denotes a cell; do not tag a count (e.g. 'أعلى 10 خلايا' -> 10 is a count, not a cell_id).",
+      "annotation_rules": "A number is a cell_id only when bound to a singular cell keyword (خلية/cell) or presented as an id. Plural خلايا + number = count.",
+      "ambiguous_cases": ["'أعلى 71198 خلية' is implausible as a count -> treat as id only with a cell keyword", "bare numbers with no cell keyword -> leave untagged, request clarification"],
+      "resolution": "Validated downstream by heat_retrieval against the 41,524-cell grid; out-of-grid -> NO_DATA."
+    },
+    {
+      "type": "count",
+      "label_ar": "العدد (N)",
+      "value_type": "integer",
+      "definition": "The N in a top-N ranking request.",
+      "examples": ["أعلى 10 خلايا", "أكثر ٥ خلايا", "top 20"],
+      "boundaries": "Only the ranking quantity. Spelled-out small numbers (خمس، عشر) also count.",
+      "annotation_rules": "Defaults to 10 if a ranking intent is present with no explicit number.",
+      "ambiguous_cases": ["'أعلى خلية' (no number) -> count defaults to 1 or ask"],
+      "resolution": "Passed as n to top_lst_cells / hpi_ranking."
+    },
+    {
+      "type": "area",
+      "label_ar": "منطقة إدارية",
+      "value_type": "controlled",
+      "definition": "An administrative area with verified boundaries. Currently only Greater Amman Municipality (GAM).",
+      "examples": ["أمانة عمّان الكبرى", "امانة عمان", "GAM", "عمان الكبرى"],
+      "boundaries": "Tag the full area name span.",
+      "annotation_rules": "value = 'GAM' for any recognised municipality alias; set capability_status=supported.",
+      "ambiguous_cases": ["'عمّان' alone may mean the city generally vs the municipality -> resolve to GAM for area-average intents, else leave as general reference"],
+      "resolution": "Resolved by query_router.verified_gam_name() to the real source name; the ONLY verified area."
+    },
+    {
+      "type": "neighborhood",
+      "label_ar": "حي / منطقة فرعية",
+      "value_type": "string",
+      "definition": "A named Amman neighbourhood/district (e.g. صويلح، خلدا، عبدون).",
+      "examples": ["صويلح", "الجبيهة", "خلدا", "عبدون", "تلاع العلي", "وادي السير"],
+      "boundaries": "Tag the neighbourhood name span only.",
+      "annotation_rules": "Set capability_status=planned/unsupported: no verified polygons exist, so neighbourhood-level numbers are refused (never fabricated).",
+      "ambiguous_cases": ["neighbourhood names that are also person names or generic words", "spelling variants (الجبيهة/جبيهة)"],
+      "resolution": "Matched against the backend's KNOWN_NEIGHBOURHOODS list only to produce a grounded NOT_SUPPORTED refusal; no geometry is returned."
+    },
+    {
+      "type": "street",
+      "label_ar": "شارع / طريق",
+      "value_type": "string",
+      "definition": "A named street, road, or circle (دوار).",
+      "examples": ["شارع المدينة المنورة", "شارع الجامعة", "الدوار السابع", "شارع مكة"],
+      "boundaries": "Include the type word (شارع/طريق/دوار) in the span.",
+      "annotation_rules": "Used mainly by the PLANNED traffic module; mark capability_status=planned.",
+      "ambiguous_cases": ["'الدوار السابع' is a landmark-like circle — may double as landmark"],
+      "resolution": "No current resolver; planned for the traffic module."
+    },
+    {
+      "type": "landmark",
+      "label_ar": "معلم",
+      "value_type": "string",
+      "definition": "A well-known point of interest (mall, university, circle, site).",
+      "examples": ["الجامعة الأردنية", "سيتي مول", "المدرج الروماني", "رغدان"],
+      "boundaries": "Tag the full landmark name.",
+      "annotation_rules": "May anchor a location when neighbourhood/cell is absent; planned resolution.",
+      "ambiguous_cases": ["landmark vs neighbourhood vs street overlap"],
+      "resolution": "No current geocoder; planned (gazetteer, possibly seeded by Maknuune-style name lists)."
+    },
+    {
+      "type": "temperature_metric",
+      "label_ar": "مقياس الحرارة",
+      "value_type": "controlled",
+      "definition": "The heat quantity referred to: surface temperature (LST) vs air/weather temperature.",
+      "examples": ["حرارة السطح", "LST", "درجة الحرارة", "سخونة"],
+      "allowed_values": ["lst_surface", "air_weather_out_of_scope"],
+      "annotation_rules": "If the user clearly means current air/weather temperature, value=air_weather_out_of_scope -> routes to OUT_OF_SCOPE.",
+      "ambiguous_cases": ["'درجة الحرارة هسا' = current weather (out of scope), not historical LST"],
+      "resolution": "Disambiguated by the 'current/weather' keyword bank in arabic_nlp.py."
+    },
+    {
+      "type": "heat_priority_indicator",
+      "label_ar": "مؤشر الأولوية الحرارية",
+      "value_type": "controlled",
+      "definition": "Reference to the HPI metric or one of its tiers.",
+      "examples": ["HPI", "مؤشر الأولوية", "أولوية حرارية", "تصنيف حرج/مرتفع"],
+      "allowed_values": ["hpi_value", "Critical", "High", "Moderate", "Low", "Very_Low"],
+      "annotation_rules": "Tier words map to the stored categorical tiers; display Arabic is in answer_formatter.HPI_TIER_AR.",
+      "ambiguous_cases": ["'أولوية' without 'حرارية' may be generic"],
+      "resolution": "Served by get_hpi_by_cell / hpi_ranking."
+    },
+    {
+      "type": "intervention_type",
+      "label_ar": "نوع التدخّل",
+      "value_type": "controlled",
+      "definition": "A heat-mitigation intervention (PLANNED module).",
+      "examples": ["تشجير", "مساحات خضراء", "أسطح عاكسة", "أسطح بيضاء", "تظليل"],
+      "allowed_values": ["vegetation", "cool_roofs", "shading", "water_features", "other"],
+      "annotation_rules": "capability_status=planned; do not imply a scenario was run.",
+      "ambiguous_cases": ["generic 'نزرع' vs specific intervention"],
+      "resolution": "Planned mitigation module."
+    },
+    {
+      "type": "scenario_id",
+      "label_ar": "معرّف السيناريو",
+      "value_type": "string",
+      "definition": "Identifier of a saved/what-if mitigation scenario (PLANNED).",
+      "examples": ["سيناريو 1", "scenario A", "خطة التخضير"],
+      "annotation_rules": "capability_status=planned.",
+      "ambiguous_cases": [],
+      "resolution": "Planned."
+    },
+    {
+      "type": "percentage_change",
+      "label_ar": "نسبة أو تغيّر نقطي",
+      "value_type": "number_with_unit",
+      "definition": "A percentage or percentage-point change (e.g. +20% vegetation, -1.5°C).",
+      "examples": ["٢٠٪", "بنسبة 20%", "نقطتين مئويتين", "ناقص 1.5 درجة"],
+      "boundaries": "Include the number and its unit/sign.",
+      "annotation_rules": "Distinguish percent (%) from percentage-points and from absolute °C deltas; store unit in value.",
+      "ambiguous_cases": ["'نقطتين' = points vs percent"],
+      "resolution": "Planned mitigation module (never fabricate the resulting delta)."
+    },
+    {
+      "type": "complaint_category",
+      "label_ar": "فئة الشكوى",
+      "value_type": "controlled",
+      "definition": "Category of a citizen complaint (PLANNED module).",
+      "examples": ["نفايات", "إنارة", "مياه", "صرف صحي", "طرق", "ضوضاء"],
+      "allowed_values": ["waste", "lighting", "water", "sewage", "roads", "noise", "other"],
+      "annotation_rules": "capability_status=planned; taxonomy to be finalised with the complaints data owner.",
+      "ambiguous_cases": ["multi-category complaints -> allow a list"],
+      "resolution": "Planned complaints module."
+    },
+    {
+      "type": "traffic_indicator",
+      "label_ar": "مؤشر المرور",
+      "value_type": "controlled",
+      "definition": "A traffic/congestion indicator (PLANNED module).",
+      "examples": ["زحمة", "ازمة سير", "ازدحام", "انسيابية"],
+      "allowed_values": ["congestion", "flow", "incident", "travel_time"],
+      "annotation_rules": "capability_status=planned.",
+      "ambiguous_cases": [],
+      "resolution": "Planned traffic module."
+    },
+    {
+      "type": "time_reference",
+      "label_ar": "إشارة زمنية",
+      "value_type": "string",
+      "definition": "A time expression (now, today, this month, a season, a year).",
+      "examples": ["هسا", "اليوم", "هالشهر", "صيف 2024", "بالليل"],
+      "boundaries": "Tag the full time phrase.",
+      "annotation_rules": "'الآن/هسا/اليوم' with a weather sense signals current-weather OUT_OF_SCOPE (LST data is historical 2021–2025).",
+      "ambiguous_cases": ["relative time needs context in multi-turn"],
+      "resolution": "Used by planned modules and by the OUT_OF_SCOPE current-weather guard."
+    },
+    {
+      "type": "image_reference",
+      "label_ar": "مرجع صورة",
+      "value_type": "string",
+      "definition": "A reference to a satellite patch (by cell) or a user-uploaded image.",
+      "examples": ["صورة الخلية 71198", "الصورة اللي رفعتها", "this image"],
+      "boundaries": "Tag the referring phrase.",
+      "annotation_rules": "Satellite-by-cell = supported; uploaded-image analysis = planned.",
+      "ambiguous_cases": ["'الصورة' with no cell and no upload -> clarify"],
+      "resolution": "Supported path: get_image_by_cell(cell_id). Uploaded-image analysis is planned."
+    },
+    {
+      "type": "map_layer",
+      "label_ar": "طبقة الخريطة",
+      "value_type": "controlled",
+      "definition": "Which map layer to display.",
+      "examples": ["خريطة الحرارة", "طبقة HPI", "خريطة الصور"],
+      "allowed_values": ["lst", "hpi", "images"],
+      "annotation_rules": "Defaults to lst when a map is requested without a named layer.",
+      "ambiguous_cases": [],
+      "resolution": "map_action.show_layer."
+    }
+  ],
+  "geographic_name_resolution": {
+    "verified_areas": ["Greater Amman Municipality (GAM) — the only area with validated boundaries"],
+    "known_but_unsupported_neighbourhoods": ["صويلح", "الجبيهة", "خلدا", "عبدون", "الصويفية", "تلاع العلي", "وادي السير", "ماركا", "طبربور", "شفا بدران", "أبو نصير", "المقابلين", "الدوار السابع", "الدوار الخامس", "جبل عمّان", "جبل الحسين", "الهاشمي", "النصر", "القويسمة", "ياجوز", "رغدان", "سحاب"],
+    "cell_grid": "41,524 cells at ~100 m resolution; cell_id is the primary spatial key that is fully supported today.",
+    "policy": "Resolve to GAM or to a cell_id when possible. For a known neighbourhood with no polygon, resolve to a NOT_SUPPORTED refusal (grounded), never to invented coordinates or averages."
+  }
+}
