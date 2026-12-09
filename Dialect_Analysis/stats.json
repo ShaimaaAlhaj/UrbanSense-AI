@@ -1,0 +1,675 @@
+{
+  "inventory": [
+    {
+      "dataset": "Alexandria-Jordan",
+      "split": "train",
+      "format": "parquet",
+      "unit": "conversation",
+      "records": 1730,
+      "turns": 5501.0,
+      "columns": 9,
+      "size_bytes": 820672,
+      "size_MB": 0.82
+    },
+    {
+      "dataset": "Alexandria-Jordan",
+      "split": "dev",
+      "format": "parquet",
+      "unit": "conversation",
+      "records": 352,
+      "turns": 1113.0,
+      "columns": 9,
+      "size_bytes": 179001,
+      "size_MB": 0.18
+    },
+    {
+      "dataset": "Alexandria-Jordan",
+      "split": "test",
+      "format": "parquet",
+      "unit": "conversation",
+      "records": 347,
+      "turns": 1107.0,
+      "columns": 9,
+      "size_bytes": 180468,
+      "size_MB": 0.18
+    },
+    {
+      "dataset": "Alexandria-Palestine",
+      "split": "train",
+      "format": "parquet",
+      "unit": "conversation",
+      "records": 4669,
+      "turns": 14933.0,
+      "columns": 9,
+      "size_bytes": 2311269,
+      "size_MB": 2.31
+    },
+    {
+      "dataset": "Alexandria-Palestine",
+      "split": "dev",
+      "format": "parquet",
+      "unit": "conversation",
+      "records": 352,
+      "turns": 1110.0,
+      "columns": 9,
+      "size_bytes": 188491,
+      "size_MB": 0.19
+    },
+    {
+      "dataset": "Alexandria-Palestine",
+      "split": "test",
+      "format": "parquet",
+      "unit": "conversation",
+      "records": 370,
+      "turns": 1109.0,
+      "columns": 9,
+      "size_bytes": 191758,
+      "size_MB": 0.19
+    },
+    {
+      "dataset": "JODA",
+      "split": "train",
+      "format": "xlsx",
+      "unit": "sentence",
+      "records": 54135,
+      "turns": NaN,
+      "columns": 5,
+      "size_bytes": 8621327,
+      "size_MB": 8.62
+    },
+    {
+      "dataset": "JODA",
+      "split": "valid",
+      "format": "xlsx",
+      "unit": "sentence",
+      "records": 2500,
+      "turns": NaN,
+      "columns": 5,
+      "size_bytes": 404357,
+      "size_MB": 0.4
+    },
+    {
+      "dataset": "JODA",
+      "split": "test",
+      "format": "xlsx",
+      "unit": "sentence",
+      "records": 2500,
+      "turns": NaN,
+      "columns": 5,
+      "size_bytes": 400119,
+      "size_MB": 0.4
+    },
+    {
+      "dataset": "Maknuune",
+      "split": "(single)",
+      "format": "tsv",
+      "unit": "lexicon_entry",
+      "records": 36302,
+      "turns": NaN,
+      "columns": 17,
+      "size_bytes": 7363500,
+      "size_MB": 7.36
+    }
+  ],
+  "meta": {
+    "Alexandria-Jordan": {
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "purpose": "Parallel English->Jordanian-dialect task-oriented conversations (domain-grounded).",
+      "source": "Alexandria multilingual dialectal conversation dataset (Jordanian subset).",
+      "license": "See dataset card on source hub (per-dataset terms)."
+    },
+    "Alexandria-Palestine": {
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "purpose": "Parallel English->Palestinian-dialect task-oriented conversations (domain-grounded).",
+      "source": "Alexandria multilingual dialectal conversation dataset (Palestinian subset)."
+    },
+    "JODA": {
+      "columns": [
+        "Source",
+        "Text",
+        "Type",
+        "Corrected Text",
+        "Diacritized Text"
+      ],
+      "purpose": "Jordanian dialect sentences with MSA-style correction + full diacritization.",
+      "source": "JODA (Jordanian Diacritized) — see JODA/README.md + LICENSE.txt in the dataset."
+    },
+    "Maknuune": {
+      "columns": [
+        "ID",
+        "ROOT",
+        "ROOT_NTWS",
+        "ROOT_1",
+        "LEMMA",
+        "LEMMA_SEARCH",
+        "FORM",
+        "LEMMA_BW",
+        "FORM_BW",
+        "CAPHI++",
+        "ANALYSIS",
+        "GLOSS",
+        "GLOSS_MSA",
+        "EXAMPLE_USAGE",
+        "NOTES",
+        "SOURCE",
+        "ANNOTATOR"
+      ],
+      "purpose": "Open Palestinian Arabic lexicon (roots/lemmas/forms/glosses) for lexical enrichment.",
+      "source": "Maknuune v1.0.1 Palestinian Arabic lexicon — see LICENSE.txt in the dataset."
+    }
+  },
+  "quality": {
+    "Alexandria-Jordan (dialect turns)": {
+      "name": "Alexandria-Jordan",
+      "rows": 7721,
+      "blank": 0,
+      "blank_ex": [],
+      "exact_dupes": 9,
+      "exact_dup_ex": [
+        "أكيد، تفضل.",
+        "أكيد، تفضل.",
+        "ممتاز، شكرا إلك."
+      ],
+      "near_dupes_norm": 9,
+      "zero_width_rows": 0,
+      "zero_width_ex": [],
+      "replacement_char_rows": 0,
+      "repl_ex": [],
+      "nonarabic_rows": 5,
+      "nonarabic_ex": [
+        "الايميل هو info@sahetna-pharmacy.com",
+        "بكتبلي \"Error 734: Database connection timed out\".",
+        "Imagine a friend visits your home unexpectedly. What is the first thing we should do to sh"
+      ],
+      "codeswitch_rows": 226,
+      "codeswitch_ex": [
+        "أهلا سعيد أساعد، شو وضع تحملها للحرارة ومقاومتها ل TYLCV؟ هاد أهم شي للفلاحين بالأغوار",
+        "عندها تحمل عالي للحرارة ومقاومة متوسطة ل TYLCV، والثمرة صلبة وعمرها طويل بعد القطاف",
+        "مرحبا، جاري حكالي بستخدم سماد إسباني من عندك، بتوقع الماركة إسمها Fertigonia، عندك إياها؟"
+      ],
+      "arabizi_rows": 0,
+      "arabizi_ex": [],
+      "tok_mean": 12.09,
+      "tok_median": 12.0,
+      "tok_max": 42,
+      "spelling": {
+        "hamza_alef": 11863,
+        "plain_alef": 54667,
+        "alef_variants_pct": 17.8,
+        "ta_marbuta": 11684,
+        "ha": 12324,
+        "alef_maqsura": 1926,
+        "ya": 33482
+      },
+      "dialect_labels": {
+        "Jordanian Irbidi Dialect": 2429
+      },
+      "country_values": {
+        "JO": 2429
+      },
+      "domains": {
+        "Everyday and social": 258,
+        "Construction and real estate": 227,
+        "Agriculture and farming": 227,
+        "Education and academia": 227,
+        "Commerce and transactions": 225,
+        "Professional and workplace": 222,
+        "Logistics and transportation": 217,
+        "Legal and financial": 217,
+        "Healthcare and medical": 205,
+        "Tourism and hospitality": 203,
+        "Energy and resources": 201
+      },
+      "top_translator_share_pct": 31.5,
+      "leakage_norm_text": {
+        "train∩dev": 2,
+        "train∩test": 0,
+        "dev∩test": 0
+      },
+      "leakage_conv_id": {
+        "train∩dev": 0,
+        "train∩test": 0,
+        "dev∩test": 0
+      }
+    },
+    "Alexandria-Palestine (dialect turns)": {
+      "name": "Alexandria-Palestine",
+      "rows": 17152,
+      "blank": 0,
+      "blank_ex": [],
+      "exact_dupes": 6,
+      "exact_dup_ex": [
+        "أكيد، تفضلي.",
+        "أكيد. بقدر أحجزلك سواق مضمون. بس حابة أخبرك، كست ما بتقدري تدخلي جوا الدير، بس السواق رح ي",
+        "شكرا كثير."
+      ],
+      "near_dupes_norm": 6,
+      "zero_width_rows": 0,
+      "zero_width_ex": [],
+      "replacement_char_rows": 0,
+      "repl_ex": [],
+      "nonarabic_rows": 6,
+      "nonarabic_ex": [
+        "Good morning. I'd like a breakfast platter with a mix of everything، please.",
+        "يمكن \"New resolution adopted in Security Council\"؟",
+        "Beeter... لا، Peter، Peter."
+      ],
+      "codeswitch_rows": 402,
+      "codeswitch_ex": [
+        "بنسمع كثير عن شهادة GlobalG.A.P، شكلها معقدة وغالية علينا.",
+        "شكرا على الشرح، انتي حكيتي عن القيود على المي في المنطقة C. شو التأثير العملي لهاد الاشي؟",
+        "منرتب جدول أسبوعي. وبالأمد الطويل التوفير من إنتاج 'black gold' تبعنا رح يساوي التعب وزياد"
+      ],
+      "arabizi_rows": 0,
+      "arabizi_ex": [],
+      "tok_mean": 13.23,
+      "tok_median": 13.0,
+      "tok_max": 63,
+      "spelling": {
+        "hamza_alef": 23619,
+        "plain_alef": 134644,
+        "alef_variants_pct": 14.9,
+        "ta_marbuta": 29306,
+        "ha": 28206,
+        "alef_maqsura": 3738,
+        "ya": 83475
+      },
+      "dialect_labels": {
+        "Palestinian Arabic (Surif Falahi) Dialect": 916,
+        "Palestinian Arabic (Kobar Falahi) Dialect": 908,
+        "Palestinian Arabic (Noba Falahi) Dialect": 907,
+        "Palestinian Nabulsi (Urban) dialect ": 897,
+        "Palestinian Arabic (Ni'lin Falahi) Dialect": 297,
+        "Palestinian Arabic (Shuqba Falahi) Dialect": 294,
+        "Palestinian Albira (Urban) Dialect": 294,
+        "Palestinian Nabulsi (Urban) dialect": 282,
+        "Palestinian Arabic (Aboud Falahi) Dialect": 279,
+        "Palestinian Arabic (Silwad Falahi) Dialect": 278,
+        "Palestinian Arabic (Ramallah Falahi) Dialect": 39
+      },
+      "country_values": {
+        "PS": 5391
+      },
+      "domains": {
+        "Professional and workplace": 507,
+        "Everyday and social": 504,
+        "Healthcare and medical": 503,
+        "Commerce and transactions": 502,
+        "Construction and real estate": 500,
+        "Agriculture and farming": 499,
+        "Energy and resources": 488,
+        "Legal and financial": 487,
+        "Education and academia": 486,
+        "Tourism and hospitality": 479,
+        "Logistics and transportation": 436
+      },
+      "top_translator_share_pct": 17.0,
+      "leakage_norm_text": {
+        "train∩dev": 0,
+        "train∩test": 0,
+        "dev∩test": 0
+      },
+      "leakage_conv_id": {
+        "train∩dev": 0,
+        "train∩test": 0,
+        "dev∩test": 0
+      }
+    },
+    "JODA-train (Text)": {
+      "name": "JODA-train",
+      "rows": 54135,
+      "blank": 0,
+      "blank_ex": [],
+      "exact_dupes": 94,
+      "exact_dup_ex": [
+        "وانتي شو عرفك !",
+        "بتحس حالك زلمة و بدك تنزل تصيح على ولاد الحارة الصغار بقلو قيمتك و بروحوك",
+        "خير شو في؟"
+      ],
+      "near_dupes_norm": 151,
+      "zero_width_rows": 176,
+      "zero_width_ex": [
+        "‏كم بقي على رمضان",
+        "‏وما نقرأه اليوم من دفاعات أو دعوات للتعايش مع هذه الفئة؛",
+        "​ يكون بالعون دائما العراق والأردن وضع الأسئلة فيهم عبارة عن غباء مطلق"
+      ],
+      "replacement_char_rows": 0,
+      "repl_ex": [],
+      "nonarabic_rows": 0,
+      "nonarabic_ex": [],
+      "codeswitch_rows": 2,
+      "codeswitch_ex": [
+        "يلي كان مستلم الآي تي IT عمل هجرة على امريكا من سنتين وسافر هو ومرته وأولاده",
+        "هل تعلم أن حرف B هو نفسه R الحرف بس مطلع لسانهه"
+      ],
+      "arabizi_rows": 0,
+      "arabizi_ex": [],
+      "tok_mean": 9.46,
+      "tok_median": 8.0,
+      "tok_max": 55,
+      "spelling": {
+        "hamza_alef": 26863,
+        "plain_alef": 332959,
+        "alef_variants_pct": 7.5,
+        "ta_marbuta": 29404,
+        "ha": 93588,
+        "alef_maqsura": 12015,
+        "ya": 172414
+      },
+      "source_dist": {
+        "Youtube": 17121,
+        "Facebook": 15718,
+        "Shami Corpora": 8707,
+        "Instagram": 4733,
+        "Movie": 3550,
+        "DART-Dataset": 3064,
+        "Twitter": 1242
+      },
+      "type_dist": {
+        "0": 33767,
+        "1": 20368
+      },
+      "missing_corrected": 0,
+      "missing_diacritized": 0
+    },
+    "JODA-valid (Text)": {
+      "name": "JODA-valid",
+      "rows": 2500,
+      "blank": 0,
+      "blank_ex": [],
+      "exact_dupes": 1,
+      "exact_dup_ex": [
+        "ما بصير"
+      ],
+      "near_dupes_norm": 1,
+      "zero_width_rows": 7,
+      "zero_width_ex": [
+        "​ ونصيب وفير ههه",
+        "‏اللهم أسعدنا في أبسط حياتنا وقرب لنا الخير حيث كان،",
+        "​​​​الصبر مات والنفس ملت دير بالك ع اللي دار باله عليك"
+      ],
+      "replacement_char_rows": 0,
+      "repl_ex": [],
+      "nonarabic_rows": 0,
+      "nonarabic_ex": [],
+      "codeswitch_rows": 0,
+      "codeswitch_ex": [],
+      "arabizi_rows": 0,
+      "arabizi_ex": [],
+      "tok_mean": 9.48,
+      "tok_median": 8.0,
+      "tok_max": 44,
+      "spelling": {
+        "hamza_alef": 1227,
+        "plain_alef": 15195,
+        "alef_variants_pct": 7.5,
+        "ta_marbuta": 1330,
+        "ha": 4345,
+        "alef_maqsura": 553,
+        "ya": 7831
+      },
+      "source_dist": {
+        "Youtube": 791,
+        "Facebook": 726,
+        "Shami Corpora": 402,
+        "Instagram": 218,
+        "Movie": 164,
+        "DART-Dataset": 142,
+        "Twitter": 57
+      },
+      "type_dist": {
+        "0": 1560,
+        "1": 940
+      },
+      "missing_corrected": 0,
+      "missing_diacritized": 0
+    },
+    "JODA-test (Text)": {
+      "name": "JODA-test",
+      "rows": 2500,
+      "blank": 0,
+      "blank_ex": [],
+      "exact_dupes": 0,
+      "exact_dup_ex": [],
+      "near_dupes_norm": 0,
+      "zero_width_rows": 4,
+      "zero_width_ex": [
+        "‏‪‬‏ رائع استاذ وزارة التربيه والتعليم فاشله و دائرة الامتحانات افشل منها لا يستطيعون المن",
+        "​ اذا هو ما اشترا،",
+        "​ ليييش بدي اصير زيو ؟"
+      ],
+      "replacement_char_rows": 0,
+      "repl_ex": [],
+      "nonarabic_rows": 0,
+      "nonarabic_ex": [],
+      "codeswitch_rows": 0,
+      "codeswitch_ex": [],
+      "arabizi_rows": 0,
+      "arabizi_ex": [],
+      "tok_mean": 9.34,
+      "tok_median": 8.0,
+      "tok_max": 54,
+      "spelling": {
+        "hamza_alef": 1187,
+        "plain_alef": 14948,
+        "alef_variants_pct": 7.4,
+        "ta_marbuta": 1250,
+        "ha": 4119,
+        "alef_maqsura": 525,
+        "ya": 7710
+      },
+      "source_dist": {
+        "Youtube": 790,
+        "Facebook": 726,
+        "Shami Corpora": 403,
+        "Instagram": 219,
+        "Movie": 164,
+        "DART-Dataset": 141,
+        "Twitter": 57
+      },
+      "type_dist": {
+        "0": 1559,
+        "1": 941
+      },
+      "missing_corrected": 0,
+      "missing_diacritized": 0
+    },
+    "JODA (leakage Text)": {
+      "train∩valid": 14,
+      "train∩test": 15,
+      "valid∩test": 1
+    },
+    "Maknuune (lexicon)": {
+      "name": "Maknuune",
+      "rows": 36302,
+      "unique_lemmas": 16821,
+      "unique_roots": 3704,
+      "unique_forms": 34618,
+      "missing_gloss": 0,
+      "missing_gloss_msa": 24397,
+      "missing_example": 18162,
+      "missing_root": 0,
+      "dup_lemma_analysis": 626,
+      "pos_dist": {
+        "VERB": 19622,
+        "NOUN": 11591,
+        "ADJ": 3027,
+        "NOUN_ACT": 903,
+        "NOUN_PASS": 341,
+        "INTERJ": 127,
+        "ADJ/NOUN": 114,
+        "NOUN_PROP": 98,
+        "ADV": 92,
+        "ADJ_COMP": 89,
+        "NOUN_NUM": 40,
+        "PRON_DEM": 30,
+        "CONJ_SUB": 24,
+        "NOUN_QUANT": 22,
+        "VERB_PSEUDO": 21
+      },
+      "top_annotator_share_pct": 96.5
+    }
+  },
+  "eda": {
+    "records_by_dataset": {
+      "Alexandria-Jordan": 2429,
+      "Alexandria-Palestine": 5391,
+      "JODA": 59135,
+      "Maknuune": 36302
+    },
+    "turns_per_conv_mean": {
+      "Jordan": 3.18,
+      "Palestine": 3.18
+    },
+    "token_len": {
+      "alex_JO_mean": 12.09,
+      "alex_PS_mean": 13.23,
+      "joda_mean": 9.46
+    },
+    "vocab": {
+      "alex_JO": 19848,
+      "alex_PS": 34754,
+      "JODA": 84329,
+      "Maknuune_forms": 26992
+    },
+    "top_JO": [
+      "من",
+      "علي",
+      "رح",
+      "بس",
+      "ما",
+      "اللي",
+      "شو",
+      "في",
+      "شكرا",
+      "لازم",
+      "كل",
+      "اه",
+      "اكيد",
+      "انه",
+      "هاي"
+    ],
+    "top_PS": [
+      "من",
+      "في",
+      "رح",
+      "بس",
+      "علي",
+      "ما",
+      "لازم",
+      "عشان",
+      "شو",
+      "اللي",
+      "هاد",
+      "اه",
+      "كثير",
+      "كل",
+      "مع"
+    ],
+    "top_JODA": [
+      "من",
+      "في",
+      "ما",
+      "الله",
+      "علي",
+      "لا",
+      "ان",
+      "انا",
+      "كل",
+      "شو",
+      "بس",
+      "الي",
+      "يا",
+      "مش",
+      "ولا"
+    ],
+    "jo_ps_jaccard": 0.37,
+    "jo_ps_counts": {
+      "JO_only": 1803,
+      "shared": 6285,
+      "PS_only": 8898
+    },
+    "distinctive_JO": [
+      "رم",
+      "البترا",
+      "بهاظ",
+      "لهاظ",
+      "البتراء",
+      "للتوضيح",
+      "الذكي",
+      "اربد",
+      "هظول",
+      "تبعيت",
+      "العقبه",
+      "دينار"
+    ],
+    "distinctive_PS": [
+      "شيكل",
+      "هان",
+      "رام",
+      "اغلبك",
+      "نابلس",
+      "الحاجز",
+      "الخليل",
+      "صباحك",
+      "ايش",
+      "الزتون",
+      "فلسطين",
+      "ازا"
+    ],
+    "code_switch_pct": {
+      "Alex-JO": 2.93,
+      "Alex-PS": 2.34,
+      "JODA": 0.0
+    },
+    "blank_pct": {
+      "Alex-JO": 0.0,
+      "Alex-PS": 0.0,
+      "JODA": 0.0
+    },
+    "dup_pct": {
+      "Alex-JO": 0.12,
+      "Alex-PS": 0.03,
+      "JODA": 0.2
+    },
+    "n_domains": 11,
+    "joda_sources_top": {
+      "Youtube": 18702,
+      "Facebook": 17170,
+      "Shami Corpora": 9512,
+      "Instagram": 5170,
+      "Movie": 3878,
+      "DART-Dataset": 3347,
+      "Twitter": 1356
+    },
+    "joda_type_dist": {
+      "0": 36886,
+      "1": 22249
+    },
+    "maknuune_coverage_pct": {
+      "gloss": 100.0,
+      "gloss_msa": 32.8,
+      "example": 50.0
+    }
+  }
+}

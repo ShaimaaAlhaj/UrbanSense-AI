@@ -1,0 +1,11 @@
+﻿dataset,split,format,unit,records,turns,columns,size_bytes,size_MB
+Alexandria-Jordan,train,parquet,conversation,1730,5501.0,9,820672,0.82
+Alexandria-Jordan,dev,parquet,conversation,352,1113.0,9,179001,0.18
+Alexandria-Jordan,test,parquet,conversation,347,1107.0,9,180468,0.18
+Alexandria-Palestine,train,parquet,conversation,4669,14933.0,9,2311269,2.31
+Alexandria-Palestine,dev,parquet,conversation,352,1110.0,9,188491,0.19
+Alexandria-Palestine,test,parquet,conversation,370,1109.0,9,191758,0.19
+JODA,train,xlsx,sentence,54135,,5,8621327,8.62
+JODA,valid,xlsx,sentence,2500,,5,404357,0.4
+JODA,test,xlsx,sentence,2500,,5,400119,0.4
+Maknuune,(single),tsv,lexicon_entry,36302,,17,7363500,7.36

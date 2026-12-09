@@ -1,0 +1,140 @@
+{
+  "alexandria": {
+    "Jordan": {
+      "country": "Jordan",
+      "train_conversations": 1730,
+      "train_duplicate_conversations_removed": 0,
+      "turns_before": 15442,
+      "turns_after": 15442,
+      "blank_turns": 0,
+      "corrupt_turns": 0,
+      "zero_width_fixed": 0,
+      "codeswitch_turns_dialect": 226,
+      "dialect_labels": {
+        "Jordanian Irbidi Dialect": 7721
+      },
+      "vocab_before": 19848,
+      "vocab_after": 19848,
+      "conv_ids_preserved": true,
+      "turn_order_preserved": true,
+      "dialect_marker_preservation": {
+        "شو": {
+          "raw": 601,
+          "clean": 601
+        },
+        "مش": {
+          "raw": 319,
+          "clean": 319
+        },
+        "بدي": {
+          "raw": 360,
+          "clean": 360
+        },
+        "هاد": {
+          "raw": 229,
+          "clean": 229
+        },
+        "وين": {
+          "raw": 61,
+          "clean": 61
+        }
+      },
+      "codeswitch_turns_after": 226
+    },
+    "Palestine": {
+      "country": "Palestine",
+      "train_conversations": 4669,
+      "train_duplicate_conversations_removed": 0,
+      "turns_before": 34304,
+      "turns_after": 34304,
+      "blank_turns": 0,
+      "corrupt_turns": 0,
+      "zero_width_fixed": 0,
+      "codeswitch_turns_dialect": 402,
+      "dialect_labels": {
+        "Palestinian Nabulsi (Urban) dialect": 3786,
+        "Palestinian Arabic (Surif Falahi) Dialect": 2915,
+        "Palestinian Arabic (Kobar Falahi) Dialect": 2888,
+        "Palestinian Arabic (Noba Falahi) Dialect": 2867,
+        "Palestinian Arabic (Ni'lin Falahi) Dialect": 942,
+        "Palestinian Arabic (Shuqba Falahi) Dialect": 923,
+        "Palestinian Albira (Urban) Dialect": 912,
+        "Palestinian Arabic (Aboud Falahi) Dialect": 897,
+        "Palestinian Arabic (Silwad Falahi) Dialect": 885,
+        "Palestinian Arabic (Ramallah Falahi) Dialect": 137
+      },
+      "vocab_before": 34754,
+      "vocab_after": 34754,
+      "conv_ids_preserved": true,
+      "turn_order_preserved": true,
+      "dialect_marker_preservation": {
+        "شو": {
+          "raw": 1324,
+          "clean": 1324
+        },
+        "مش": {
+          "raw": 930,
+          "clean": 930
+        },
+        "بدي": {
+          "raw": 739,
+          "clean": 739
+        },
+        "هاد": {
+          "raw": 1196,
+          "clean": 1196
+        },
+        "وين": {
+          "raw": 151,
+          "clean": 151
+        }
+      },
+      "codeswitch_turns_after": 402
+    }
+  },
+  "joda": {
+    "train_rows": 54135,
+    "train_zero_width_fixed": 176,
+    "train_blank_after": 0,
+    "train_missing_corrected": 0,
+    "train_missing_diacritized": 0,
+    "valid_rows": 2500,
+    "valid_zero_width_fixed": 7,
+    "valid_blank_after": 0,
+    "valid_missing_corrected": 0,
+    "valid_missing_diacritized": 0,
+    "test_rows": 2500,
+    "test_zero_width_fixed": 4,
+    "test_blank_after": 0,
+    "test_missing_corrected": 0,
+    "test_missing_diacritized": 0,
+    "train_exact_dupes": 113,
+    "train_norm_dupes": 174,
+    "train_rows_after_dedup": 53961,
+    "train_leakage_rows": 35,
+    "train_rows_leakfree": 53926,
+    "leakage_train_valid": 19,
+    "leakage_train_test": 16,
+    "leakage_valid_test": 3,
+    "vocab_before": 80111,
+    "vocab_after": 80095,
+    "leakage_after_removal": 0,
+    "dups_after_removal": 0,
+    "zero_width_after_train": 0,
+    "raw_rows_unchanged": {
+      "train": 54135,
+      "valid": 2500,
+      "test": 2500
+    }
+  },
+  "maknuune": {
+    "rows_before": 36302,
+    "duplicate_entries": 626,
+    "rows_after": 35676,
+    "unique_lemmas": 16821,
+    "unique_roots": 3702,
+    "unique_forms": 34039,
+    "missing_gloss_msa_pct": 67.1,
+    "missing_example_pct": 49.7
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "generated": "see Before_After_Summary.csv",
+  "joda_correction_nature": {
+    "rows": 54135,
+    "pct_identical_raw": 2.1,
+    "pct_identical_normalized": 7.9,
+    "dialect_markers_in_TEXT": {
+      "شو": 3069,
+      "هاد": 604,
+      "هاي": 849,
+      "هسا": 235,
+      "مش": 2471,
+      "ايش": 209,
+      "ليش": 720,
+      "كتير": 363,
+      "بدي": 559,
+      "وين": 486
+    },
+    "dialect_markers_in_CORRECTED": {
+      "شو": 3,
+      "هاد": 0,
+      "هاي": 0,
+      "هسا": 0,
+      "مش": 0,
+      "ايش": 0,
+      "ليش": 2,
+      "كتير": 0,
+      "بدي": 0,
+      "وين": 0
+    },
+    "msa_markers_in_CORRECTED": {
+      "ماذا": 1435,
+      "هذا": 3300,
+      "هذه": 2197,
+      "الآن": 639,
+      "ليس": 1471,
+      "لماذا": 693,
+      "كثير": 176,
+      "أريد": 549,
+      "أين": 631
+    },
+    "examples": [
+      {
+        "Text": "ليست بريئة ،",
+        "Corrected": "ليست بريئة"
+      },
+      {
+        "Text": "أو الذي يطمئن على أحوالي من فترة لأخرى،",
+        "Corrected": "أو الذي يطمئن على أحوالي بين فترة وأخرى"
+      },
+      {
+        "Text": "يلي واثق من حاله وإجاباته روح ع بيته ولا فتح فيس يشكي ولا يوتيوب يبكي ",
+        "Corrected": "الذي يثق بنفسه وإجاباته ذهب إلى منزله ولم يفتح \"فيس\" ليشكو أو \"يوتيوب\""
+      },
+      {
+        "Text": "وشكلو قرر ينام عندهم لانو كان الوقت متأخرر",
+        "Corrected": "ويبدو أنه قرر أن ينام عندهم لأن الوقت كان متأخرا"
+      },
+      {
+        "Text": "الله يهدي بال الجميع",
+        "Corrected": "الله يهدئ بال الجميع"
+      },
+      {
+        "Text": "ذرع وشهادات تفوق",
+        "Corrected": "درع، وشهادات تفوق"
+      }
+    ],
+    "verdict": "JODA 'Corrected Text' is a rewrite toward Modern Standard Arabic (dialect markers removed, MSA forms inserted) plus orthographic/punctuation fixes — NOT a dialect-preserving spelling correction."
+  },
+  "alexandria_leakage": {
+    "Jordan_convid_overlap": {
+      "train∩dev": 0,
+      "train∩test": 0,
+      "dev∩test": 0
+    },
+    "Jordan_english_overlap": {
+      "train∩dev": 0,
+      "train∩test": 0,
+      "dev∩test": 0
+    },
+    "Palestine_convid_overlap": {
+      "train∩dev": 0,
+      "train∩test": 0,
+      "dev∩test": 0
+    },
+    "Palestine_english_overlap": {
+      "train∩dev": 0,
+      "train∩test": 0,
+      "dev∩test": 0
+    },
+    "english_shared_JO_PS": 0,
+    "convid_shared_JO_PS": 0,
+    "verdict": "Zero conversation-level leakage: conv_id and full English-conversation overlaps are 0 across splits and across JO↔PS, so the two dialect subsets are not translations of the same prompts."
+  },
+  "cleaning_demo": [
+    {
+      "raw": "​ ونصيب وفير ههه",
+      "clean": "ونصيب وفير ههه",
+      "norm": "ونصيب وفير ههه",
+      "code_switch_in_clean": false
+    },
+    {
+      "raw": "الحـــراره كتيــر عاليه!!!!",
+      "clean": "الحراره كتير عاليه!",
+      "norm": "الحراره كتير عاليه!",
+      "code_switch_in_clean": false
+    },
+    {
+      "raw": "شو الـ LST تبع cell 71198؟",
+      "clean": "شو ال LST تبع cell 71198؟",
+      "norm": "شو ال LST تبع cell 71198؟",
+      "code_switch_in_clean": true
+    },
+    {
+      "raw": "مش عارفة شو صار",
+      "clean": "مش عارفة شو صار",
+      "norm": "مش عارفه شو صار",
+      "code_switch_in_clean": false
+    }
+  ]
+}

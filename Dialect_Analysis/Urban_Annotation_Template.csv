@@ -1,0 +1,1 @@
+﻿record_id,user_query,dialect_label,dialect_label_confidence,normalized_query,domain,intent,entities,conversation_id,turn_index,context_required,expected_tool,expected_tool_arguments,expected_response_template,visualization_action,capability_status,requires_clarification,source_type,annotation_status,reviewer_notes

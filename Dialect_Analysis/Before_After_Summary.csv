@@ -1,0 +1,7 @@
+﻿dataset,unit,records_before,records_after,exact_dupes_removed,norm_dupes_removed,duplicate_conversations_removed,leakage_removed,zero_width_fixed,blank_after,corrupt_after,vocab_before,vocab_after,structure_preserved
+Alexandria-Jordan,turn,15442,15442,,,0,0,0,0,0,19848,19848,conv_id+turn_order+speaker+direction
+Alexandria-Palestine,turn,34304,34304,,,0,0,0,0,0,34754,34754,conv_id+turn_order+speaker+direction
+JODA-train,sentence,54135,53926,113,174,,35,176,0,,80111,80095,Text/Corrected/Diacritized triples aligned
+JODA-valid,sentence,2500,2500,0,0,,(held-out: untouched benchmark),7,0,,,,original eval split preserved
+JODA-test,sentence,2500,2500,0,0,,(held-out: untouched benchmark),4,0,,,,original eval split preserved
+Maknuune,lexicon_entry,36302,35676,626,,,n/a (lexicon),,,,34039,34039,lemma/root/form/gloss columns
