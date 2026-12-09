@@ -184,21 +184,71 @@ import os; os.environ["DIALECT_DATA_DIR"] = "/kaggle/input/your-dialect-datasets
 
 ## What's left to do
 
-The next steps that still concern the **dialect data itself**:
+This is the full roadmap for the dialect / Arabic-NLP side of the assistant. The data foundation and
+the model designs are ready — but **nothing below is trained or finished yet** unless it says so.
+I've grouped it so it's clear what blocks what.
 
-1. **Apply the cleaning on working copies.** Strip JODA's zero-width characters, remove the
-   duplicates, and remove the cross-split leaked rows — all on copies, never on the raw files in
-   `D:\Dialect_Datasets`.
+### 1. Clean the data & close coverage gaps
 
-2. **Fill the Jordanian coverage gap.** The current Jordanian data is Irbidi-only. To support Ammani
-   Arabic properly, collect native **Ammani** dialect data, and reduce the single-translator bias
-   (one translator ≈ 31.5% of the Jordanian side) by broadening the contributor pool.
+- **Apply the cleaning on working copies.** Strip JODA's zero-width characters (U+200B), remove the
+  duplicates, and remove the cross-split leaked rows — all on copies, never on the raw files in
+  `D:\Dialect_Datasets`.
+- **Fill the Jordanian coverage gap.** The current Jordanian data is Irbidi-only. To support Ammani
+  Arabic properly, collect native **Ammani** dialect data, and reduce the single-translator bias
+  (one translator ≈ 31.5% of the Jordanian side) by broadening the contributor pool.
+- **Keep the datasets separate**, each in its fitted role (Alexandria → style, JODA →
+  normalization/diacritization, Maknuune → Palestinian lexicon). Do not merge them.
+- **Re-run the validation after cleaning** — confirm 0 leakage, 0 zero-width, 0 duplicates, and that
+  dialect markers and sentence structure are preserved.
 
-3. **Keep the datasets separate and use each in its fitted role** — Alexandria for dialect style,
-   JODA for normalization/diacritization, Maknuune for Palestinian lexical coverage. Do not merge them.
+### 2. Build the assistant's lexicon (قاموس)
 
-4. **Re-run the validation after cleaning** to confirm 0 leakage, 0 zero-width, and 0 duplicates, and
-   to re-check that dialect markers and sentence structure are preserved.
+- **Dialect lexicon** — a table of *dialect term → MSA / normalized form → gloss*, assembled from
+  **Maknuune** (Palestinian), **JODA** (dialect→MSA pairs), and the **distinctive JO/PS word lists**
+  this EDA already produced. Built entirely from existing data — nothing invented.
+- **Place gazetteer** — Amman locations and landmarks for entity linking, built **only from real
+  geographic sources** (OSM / official GAM data). Never fabricate place names or coordinates.
+
+### 3. Create a labelled Ammani urban dataset *(the real blocker)*
+
+- None of the four corpora carry intent or entity labels, so we have to build a purpose-made set.
+- Collect real native Jordanian/Palestinian urban queries and label them for **intent + entities
+  (NER)**. The intent taxonomy (19 intents) and the entity schema (15 entity types / 31 BIO tags) are
+  already designed and ready to annotate against.
+- The current pilot is small and **synthetic / illustrative only** — a schema & QA harness, *not*
+  training data. It does not replace a real labelled set.
+
+### 4. Human annotation & inter-annotator agreement
+
+- Run the **blind double review + adjudication**. The two reviewer workbooks and the adjudication
+  workbook are ready; so far **0 rows reviewed / 0 approved** — no agreement has been fabricated.
+- Clear the **IAA gates** before scaling up: intent/domain **κ ≥ 0.75**, dialect **κ ≥ 0.70**, entity
+  **token-F1 ≥ 0.85**.
+
+### 5. Close the QA items before freezing any split
+
+- **Paraphrase leakage:** 53 paraphrase groups still span more than one leakage group. Fold
+  `paraphrase_group_id` into the leakage grouping so paraphrases can never cross train/test.
+- **Run the MARBERTv2 subword-alignment test** — it has never been executed (the `transformers`
+  library isn't installed), so subword alignment for the BERT models is not yet verified.
+- **Freeze leakage-safe train / val / test splits** on the merged leakage key.
+
+### 6. Build & evaluate the models *(designed, not trained yet)*
+
+- **Intent classification:** baseline TF-IDF + SVM → BiLSTM → **Arabic BERT**
+  (MARBERTv2 / AraBERTv2 / CAMeLBERT-DA).
+- **NER:** **CRF** baseline → BiLSTM-CRF → **BERT + CRF** (word-level CRF; subwords pooled to word
+  level before the CRF).
+- **Normalization / diacritization:** a seq2seq model trained on JODA's
+  dialect → corrected → diacritized triples.
+- **Dialect response style:** a JO/PS response bank, with style exemplars drawn from Alexandria.
+- Run the preprocessing **ablations (E1–E5)** on the frozen splits.
+- Train only on **Kaggle / Colab** against the frozen, leakage-safe splits.
+
+### 7. Evaluation
+
+- A fixed evaluation protocol on the frozen splits: report per-intent and per-entity metrics plus
+  IAA, and never evaluate on leaked or duplicated rows.
 
 ---
 
