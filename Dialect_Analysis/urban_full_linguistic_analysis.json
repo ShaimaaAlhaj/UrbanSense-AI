@@ -1,0 +1,3992 @@
+[
+  {
+    "raw_query": "قديش حرارة الخلية ٧١١٩٨؟",
+    "normalized_query": "قديش حراره الخليه 71198؟",
+    "dialect": "jordanian",
+    "domain": "urban_heat_lst",
+    "intent": "get_cell_temperature",
+    "tool": "heat_retrieval.get_lst_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "٧١١٩٨",
+        "start": 18,
+        "end": 23
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      },
+      {
+        "token": "الخلية",
+        "iob": "O"
+      },
+      {
+        "token": "٧١١٩٨؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الخلية",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "٧١١٩٨؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "٧١١٩٨"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "عطيني أعلى عشر خلايا حرارة",
+    "normalized_query": "عطيني اعلي عشر خلايا حراره",
+    "dialect": "palestinian",
+    "domain": "urban_heat_lst",
+    "intent": "rank_hottest_cells",
+    "tool": "heat_retrieval.top_lst_cells",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "عطيني",
+        "iob": "O"
+      },
+      {
+        "token": "أعلى",
+        "iob": "O"
+      },
+      {
+        "token": "عشر",
+        "iob": "O"
+      },
+      {
+        "token": "خلايا",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "عطيني",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أعلى",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "عشر",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "خلايا",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "قديش متوسط الحرارة بأمانة عمّان؟",
+    "normalized_query": "قديش متوسط الحراره بامانه عمان؟",
+    "dialect": "jordanian",
+    "domain": "urban_heat_lst",
+    "intent": "get_area_average_temperature",
+    "tool": "heat_retrieval.lst_by_area",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بأمانة عمّان",
+        "canonical": "أمانة عمّان",
+        "start": 19,
+        "end": 31
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "متوسط",
+        "iob": "O"
+      },
+      {
+        "token": "الحرارة",
+        "iob": "O"
+      },
+      {
+        "token": "بأمانة",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "عمّان؟",
+        "iob": "I-NEIGHBORHOOD"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "متوسط",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحرارة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بأمانة",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "عمّان؟",
+        "pos": "NOUN_NEIGHBORHOOD"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "أمانة عمّان"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "شو الـ LST تبع cell 71198؟",
+    "normalized_query": "شو ال lst تبع cell 71198؟",
+    "dialect": "code_switch",
+    "domain": "urban_heat_lst",
+    "intent": "get_cell_temperature",
+    "tool": "heat_retrieval.get_lst_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "71198",
+        "start": 20,
+        "end": 25
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "الـ",
+        "iob": "O"
+      },
+      {
+        "token": "LST",
+        "iob": "O"
+      },
+      {
+        "token": "تبع",
+        "iob": "O"
+      },
+      {
+        "token": "cell",
+        "iob": "O"
+      },
+      {
+        "token": "71198؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "الـ",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "LST",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "تبع",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "cell",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "71198؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "71198"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "شو الـ HPI تبع الخلية ٩٤٢٣٥؟",
+    "normalized_query": "شو ال hpi تبع الخليه 94235؟",
+    "dialect": "code_switch",
+    "domain": "heat_priority_index",
+    "intent": "get_cell_hpi",
+    "tool": "heat_retrieval.get_hpi_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "٩٤٢٣٥",
+        "start": 22,
+        "end": 27
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "الـ",
+        "iob": "O"
+      },
+      {
+        "token": "HPI",
+        "iob": "O"
+      },
+      {
+        "token": "تبع",
+        "iob": "O"
+      },
+      {
+        "token": "الخلية",
+        "iob": "O"
+      },
+      {
+        "token": "٩٤٢٣٥؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "الـ",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "HPI",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "تبع",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الخلية",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "٩٤٢٣٥؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "٩٤٢٣٥"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "بدي أعلى ٥ خلايا أولوية حرارية",
+    "normalized_query": "بدي اعلي 5 خلايا اولويه حراريه",
+    "dialect": "shared_levantine",
+    "domain": "heat_priority_index",
+    "intent": "rank_hpi_cells",
+    "tool": "heat_retrieval.hpi_ranking",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "بدي",
+        "iob": "O"
+      },
+      {
+        "token": "أعلى",
+        "iob": "O"
+      },
+      {
+        "token": "٥",
+        "iob": "O"
+      },
+      {
+        "token": "خلايا",
+        "iob": "O"
+      },
+      {
+        "token": "أولوية",
+        "iob": "O"
+      },
+      {
+        "token": "حرارية",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "بدي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أعلى",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "٥",
+        "pos": "NUM"
+      },
+      {
+        "token": "خلايا",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "أولوية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "حرارية",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "شو يعني مؤشر الأولوية الحرارية؟",
+    "normalized_query": "شو يعني مؤشر الاولويه الحراريه؟",
+    "dialect": "jordanian",
+    "domain": "heat_priority_index",
+    "intent": "explain_hpi",
+    "tool": "none",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "يعني",
+        "iob": "O"
+      },
+      {
+        "token": "مؤشر",
+        "iob": "O"
+      },
+      {
+        "token": "الأولوية",
+        "iob": "O"
+      },
+      {
+        "token": "الحرارية؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "يعني",
+        "pos": "INTERJ_DIALECT"
+      },
+      {
+        "token": "مؤشر",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الأولوية",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الحرارية؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "domain_metric"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "لو زرعنا أشجار بهاي المنطقة قديش بتنزل الحرارة؟",
+    "normalized_query": "لو زرعنا اشجار بهاي المنطقه قديش بتنزل الحراره؟",
+    "dialect": "jordanian",
+    "domain": "heat_mitigation_scenarios",
+    "intent": "run_vegetation_scenario",
+    "tool": "planned:mitigation.run_scenario",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "لو",
+        "iob": "O"
+      },
+      {
+        "token": "زرعنا",
+        "iob": "O"
+      },
+      {
+        "token": "أشجار",
+        "iob": "O"
+      },
+      {
+        "token": "بهاي",
+        "iob": "O"
+      },
+      {
+        "token": "المنطقة",
+        "iob": "O"
+      },
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "بتنزل",
+        "iob": "O"
+      },
+      {
+        "token": "الحرارة؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "لو",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "زرعنا",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "أشجار",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بهاي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "المنطقة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "بتنزل",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحرارة؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "domain_metric"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "شو أحسن، أشجار ولا أسطح بيضا؟",
+    "normalized_query": "شو احسن، اشجار ولا اسطح بيضا؟",
+    "dialect": "jordanian",
+    "domain": "heat_mitigation_scenarios",
+    "intent": "compare_scenarios",
+    "tool": "planned:mitigation.compare_scenarios",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "أحسن،",
+        "iob": "O"
+      },
+      {
+        "token": "أشجار",
+        "iob": "O"
+      },
+      {
+        "token": "ولا",
+        "iob": "O"
+      },
+      {
+        "token": "أسطح",
+        "iob": "O"
+      },
+      {
+        "token": "بيضا؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "أحسن،",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أشجار",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "ولا",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أسطح",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بيضا؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "domain_metric"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "شو الشكاوي اللي إجت من صويلح هالشهر؟",
+    "normalized_query": "شو الشكاوي اللي اجت من صويلح هالشهر؟",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "get_complaints_by_location",
+    "tool": "planned:complaints.by_location",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "صويلح",
+        "canonical": "صويلح",
+        "start": 23,
+        "end": 28
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "الشكاوي",
+        "iob": "O"
+      },
+      {
+        "token": "اللي",
+        "iob": "O"
+      },
+      {
+        "token": "إجت",
+        "iob": "O"
+      },
+      {
+        "token": "من",
+        "iob": "O"
+      },
+      {
+        "token": "صويلح",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "هالشهر؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "الشكاوي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "اللي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "إجت",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "من",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "صويلح",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "هالشهر؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "صويلح"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "في مكب نفايات جنب بيتنا وريحته بتجنّن",
+    "normalized_query": "في مكب نفايات جنب بيتنا وريحته بتجنن",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "classify_complaint_category",
+    "tool": "planned:complaints.classify",
+    "ner_entities": [
+      {
+        "type": "DEFECT_TYPE",
+        "text": "نفايات",
+        "canonical": "نفايات",
+        "start": 7,
+        "end": 13
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "في",
+        "iob": "O"
+      },
+      {
+        "token": "مكب",
+        "iob": "O"
+      },
+      {
+        "token": "نفايات",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "جنب",
+        "iob": "O"
+      },
+      {
+        "token": "بيتنا",
+        "iob": "O"
+      },
+      {
+        "token": "وريحته",
+        "iob": "O"
+      },
+      {
+        "token": "بتجنّن",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "في",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "مكب",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "نفايات",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "جنب",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "بيتنا",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "وريحته",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بتجنّن",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "كيف الزحمة ع الدوار السابع هالوقت؟",
+    "normalized_query": "كيف الزحمه ع الدوار السابع هالوقت؟",
+    "dialect": "jordanian",
+    "domain": "traffic_transportation",
+    "intent": "get_traffic_status",
+    "tool": "planned:traffic.status",
+    "ner_entities": [
+      {
+        "type": "LANDMARK",
+        "text": "الدوار السابع",
+        "canonical": "الدوار السابع",
+        "start": 13,
+        "end": 26
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "كيف",
+        "iob": "O"
+      },
+      {
+        "token": "الزحمة",
+        "iob": "O"
+      },
+      {
+        "token": "ع",
+        "iob": "O"
+      },
+      {
+        "token": "الدوار",
+        "iob": "B-LANDMARK"
+      },
+      {
+        "token": "السابع",
+        "iob": "I-LANDMARK"
+      },
+      {
+        "token": "هالوقت؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "كيف",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "الزحمة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "ع",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "الدوار",
+        "pos": "NOUN_LANDMARK"
+      },
+      {
+        "token": "السابع",
+        "pos": "NOUN_LANDMARK"
+      },
+      {
+        "token": "هالوقت؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "كيف",
+        "relation": "query_target",
+        "dependent": "الدوار السابع"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "ورجيني خريطة الـ HPI",
+    "normalized_query": "ورجيني خريطه ال hpi",
+    "dialect": "code_switch",
+    "domain": "gis_map_interaction",
+    "intent": "show_layer_on_map",
+    "tool": "query_router.map_action",
+    "ner_entities": [
+      {
+        "type": "MAP_LAYER",
+        "text": "خريطة",
+        "canonical": "خريطة",
+        "start": 7,
+        "end": 12
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "ورجيني",
+        "iob": "O"
+      },
+      {
+        "token": "خريطة",
+        "iob": "B-MAP_LAYER"
+      },
+      {
+        "token": "الـ",
+        "iob": "O"
+      },
+      {
+        "token": "HPI",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "ورجيني",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "خريطة",
+        "pos": "NOUN_MAP_LAYER"
+      },
+      {
+        "token": "الـ",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "HPI",
+        "pos": "LATIN_TERM"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "حطّيلي هالخلايا ع الخريطة",
+    "normalized_query": "حطيلي هالخلايا ع الخريطه",
+    "dialect": "jordanian",
+    "domain": "gis_map_interaction",
+    "intent": "show_locations_on_map",
+    "tool": "query_router.map_action",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "حطّيلي",
+        "iob": "O"
+      },
+      {
+        "token": "هالخلايا",
+        "iob": "O"
+      },
+      {
+        "token": "ع",
+        "iob": "O"
+      },
+      {
+        "token": "الخريطة",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "حطّيلي",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "هالخلايا",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "ع",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "الخريطة",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "بتطلعيلي صورة ستلايت للخلية 71198؟",
+    "normalized_query": "بتطلعيلي صوره ستلايت للخليه 71198؟",
+    "dialect": "palestinian",
+    "domain": "image_captioning_visual",
+    "intent": "lookup_satellite_image",
+    "tool": "heat_retrieval.get_image_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "71198",
+        "start": 28,
+        "end": 33
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "بتطلعيلي",
+        "iob": "O"
+      },
+      {
+        "token": "صورة",
+        "iob": "O"
+      },
+      {
+        "token": "ستلايت",
+        "iob": "O"
+      },
+      {
+        "token": "للخلية",
+        "iob": "O"
+      },
+      {
+        "token": "71198؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "بتطلعيلي",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "صورة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "ستلايت",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "للخلية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "71198؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "وصفيلي هاي الصورة اللي رفعتها شو فيها",
+    "normalized_query": "وصفيلي هاي الصوره اللي رفعتها شو فيها",
+    "dialect": "palestinian",
+    "domain": "image_captioning_visual",
+    "intent": "analyze_uploaded_image",
+    "tool": "planned:vision.caption",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "وصفيلي",
+        "iob": "O"
+      },
+      {
+        "token": "هاي",
+        "iob": "O"
+      },
+      {
+        "token": "الصورة",
+        "iob": "O"
+      },
+      {
+        "token": "اللي",
+        "iob": "O"
+      },
+      {
+        "token": "رفعتها",
+        "iob": "O"
+      },
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "فيها",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "وصفيلي",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "هاي",
+        "pos": "DEM_PRON"
+      },
+      {
+        "token": "الصورة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "اللي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "رفعتها",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "فيها",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "domain_metric"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "وهاي الخلية؟",
+    "normalized_query": "وهاي الخليه؟",
+    "dialect": "shared_levantine",
+    "domain": "multi_turn_conversation",
+    "intent": "follow_up_question",
+    "tool": "none",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "وهاي",
+        "iob": "O"
+      },
+      {
+        "token": "الخلية؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "وهاي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الخلية؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {
+      "anaphora": "هاي الخلية",
+      "resolved_cell_id": "71198"
+    }
+  },
+  {
+    "raw_query": "بدي أعرف عن الحرارة",
+    "normalized_query": "بدي اعرف عن الحراره",
+    "dialect": "shared_levantine",
+    "domain": "general_and_unsupported",
+    "intent": "request_clarification",
+    "tool": "query_router.CLARIFICATION_REQUIRED",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "بدي",
+        "iob": "O"
+      },
+      {
+        "token": "أعرف",
+        "iob": "O"
+      },
+      {
+        "token": "عن",
+        "iob": "O"
+      },
+      {
+        "token": "الحرارة",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "بدي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أعرف",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "عن",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحرارة",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "قديش حرارة حي عبدون؟",
+    "normalized_query": "قديش حراره حي عبدون؟",
+    "dialect": "jordanian",
+    "domain": "general_and_unsupported",
+    "intent": "handle_unavailable_data",
+    "tool": "heat_retrieval.lst_by_area",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "عبدون",
+        "canonical": "عبدون",
+        "start": 14,
+        "end": 19
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      },
+      {
+        "token": "حي",
+        "iob": "O"
+      },
+      {
+        "token": "عبدون؟",
+        "iob": "B-NEIGHBORHOOD"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "حي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "عبدون؟",
+        "pos": "NOUN_NEIGHBORHOOD"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "عبدون"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "قديش حرارة الجو هسا بعمّان؟",
+    "normalized_query": "قديش حراره الجو هسا بعمان؟",
+    "dialect": "jordanian",
+    "domain": "general_and_unsupported",
+    "intent": "out_of_scope",
+    "tool": "query_router.OUT_OF_SCOPE",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بعمّان",
+        "canonical": "عمّان",
+        "start": 20,
+        "end": 26
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      },
+      {
+        "token": "الجو",
+        "iob": "O"
+      },
+      {
+        "token": "هسا",
+        "iob": "O"
+      },
+      {
+        "token": "بعمّان؟",
+        "iob": "B-NEIGHBORHOOD"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الجو",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "هسا",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بعمّان؟",
+        "pos": "NOUN_NEIGHBORHOOD"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "عمّان"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "اديش عدد سكان المنطقة؟",
+    "normalized_query": "اديش عدد سكان المنطقه؟",
+    "dialect": "palestinian",
+    "domain": "general_and_unsupported",
+    "intent": "out_of_scope",
+    "tool": "query_router.OUT_OF_SCOPE",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "اديش",
+        "iob": "O"
+      },
+      {
+        "token": "عدد",
+        "iob": "O"
+      },
+      {
+        "token": "سكان",
+        "iob": "O"
+      },
+      {
+        "token": "المنطقة؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "اديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "عدد",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "سكان",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "المنطقة؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "اديش",
+        "relation": "query_target",
+        "dependent": "domain_metric"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "قديش حرارة عمّان؟",
+    "normalized_query": "قديش حراره عمان؟",
+    "dialect": "jordanian",
+    "domain": "urban_heat_lst",
+    "intent": "request_clarification",
+    "tool": "query_router.CLARIFICATION_REQUIRED",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "عمّان",
+        "canonical": "عمّان",
+        "start": 11,
+        "end": 16
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      },
+      {
+        "token": "عمّان؟",
+        "iob": "B-NEIGHBORHOOD"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "عمّان؟",
+        "pos": "NOUN_NEIGHBORHOOD"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "عمّان"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "قديش حراره الخليه ٧١١٩٨؟",
+    "normalized_query": "قديش حراره الخليه 71198؟",
+    "dialect": "jordanian",
+    "domain": "urban_heat_lst",
+    "intent": "get_cell_temperature",
+    "tool": "heat_retrieval.get_lst_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "٧١١٩٨",
+        "start": 18,
+        "end": 23
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "حراره",
+        "iob": "O"
+      },
+      {
+        "token": "الخليه",
+        "iob": "O"
+      },
+      {
+        "token": "٧١١٩٨؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "حراره",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الخليه",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "٧١١٩٨؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "٧١١٩٨"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "قديش حرارة الخلية 999999؟",
+    "normalized_query": "قديش حراره الخليه 999999؟",
+    "dialect": "jordanian",
+    "domain": "urban_heat_lst",
+    "intent": "handle_unavailable_data",
+    "tool": "heat_retrieval.get_lst_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "999999",
+        "start": 18,
+        "end": 24
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      },
+      {
+        "token": "الخلية",
+        "iob": "O"
+      },
+      {
+        "token": "999999؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الخلية",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "999999؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "999999"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "ما درجة حرارة سطح الأرض للخلية 71198؟",
+    "normalized_query": "ما درجه حراره سطح الارض للخليه 71198؟",
+    "dialect": "msa",
+    "domain": "urban_heat_lst",
+    "intent": "get_cell_temperature",
+    "tool": "heat_retrieval.get_lst_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "71198",
+        "start": 31,
+        "end": 36
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "ما",
+        "iob": "O"
+      },
+      {
+        "token": "درجة",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      },
+      {
+        "token": "سطح",
+        "iob": "O"
+      },
+      {
+        "token": "الأرض",
+        "iob": "O"
+      },
+      {
+        "token": "للخلية",
+        "iob": "O"
+      },
+      {
+        "token": "71198؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "ما",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "درجة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "سطح",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الأرض",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "للخلية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "71198؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "ما",
+        "relation": "query_target",
+        "dependent": "71198"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "open the LST map",
+    "normalized_query": "open the lst map",
+    "dialect": "code_switch",
+    "domain": "gis_map_interaction",
+    "intent": "show_layer_on_map",
+    "tool": "query_router.map_action",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "open",
+        "iob": "O"
+      },
+      {
+        "token": "the",
+        "iob": "O"
+      },
+      {
+        "token": "LST",
+        "iob": "O"
+      },
+      {
+        "token": "map",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "open",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "the",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "LST",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "map",
+        "pos": "LATIN_TERM"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "والي بعدها؟",
+    "normalized_query": "والي بعدها؟",
+    "dialect": "shared_levantine",
+    "domain": "multi_turn_conversation",
+    "intent": "follow_up_question",
+    "tool": "none",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "والي",
+        "iob": "O"
+      },
+      {
+        "token": "بعدها؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "والي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بعدها؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {
+      "anaphora": "والي بعدها",
+      "inherited_intent": "show_layer_on_map",
+      "pagination_offset": "+1"
+    }
+  },
+  {
+    "raw_query": "قارنيلي بين خلدا وعبدون",
+    "normalized_query": "قارنيلي بين خلدا وعبدون",
+    "dialect": "jordanian",
+    "domain": "urban_heat_lst",
+    "intent": "handle_unavailable_data",
+    "tool": "heat_retrieval.compare_areas",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "خلدا",
+        "canonical": "خلدا",
+        "start": 12,
+        "end": 16
+      },
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "وعبدون",
+        "canonical": "عبدون",
+        "start": 17,
+        "end": 23
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قارنيلي",
+        "iob": "O"
+      },
+      {
+        "token": "بين",
+        "iob": "O"
+      },
+      {
+        "token": "خلدا",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "وعبدون",
+        "iob": "B-NEIGHBORHOOD"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قارنيلي",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "بين",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "خلدا",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "وعبدون",
+        "pos": "NOUN_NEIGHBORHOOD"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "في حفرة كبيرة بوسط شارع الجامعة مقابل البوابة الرئيسية عم تكسر السيارات",
+    "normalized_query": "في حفره كبيره بوسط شارع الجامعه مقابل البوابه الرئيسيه عم تكسر السيارات",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "report_road_defect",
+    "tool": "planned:complaints.create",
+    "ner_entities": [
+      {
+        "type": "DEFECT_TYPE",
+        "text": "حفرة",
+        "canonical": "حفرة",
+        "start": 3,
+        "end": 7
+      },
+      {
+        "type": "STREET",
+        "text": "شارع الجامعة",
+        "canonical": "شارع الجامعة",
+        "start": 19,
+        "end": 31
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "في",
+        "iob": "O"
+      },
+      {
+        "token": "حفرة",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "كبيرة",
+        "iob": "O"
+      },
+      {
+        "token": "بوسط",
+        "iob": "O"
+      },
+      {
+        "token": "شارع",
+        "iob": "B-STREET"
+      },
+      {
+        "token": "الجامعة",
+        "iob": "I-STREET"
+      },
+      {
+        "token": "مقابل",
+        "iob": "O"
+      },
+      {
+        "token": "البوابة",
+        "iob": "O"
+      },
+      {
+        "token": "الرئيسية",
+        "iob": "O"
+      },
+      {
+        "token": "عم",
+        "iob": "O"
+      },
+      {
+        "token": "تكسر",
+        "iob": "O"
+      },
+      {
+        "token": "السيارات",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "في",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "حفرة",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "كبيرة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بوسط",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "شارع",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "الجامعة",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "مقابل",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "البوابة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الرئيسية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "عم",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "تكسر",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "السيارات",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "حفرة",
+        "relation": "located_at",
+        "dependent": "شارع الجامعة"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "المناهل بوسط البلد طافت من المطر والشارع كله غرقان مي",
+    "normalized_query": "المناهل بوسط البلد طافت من المطر والشارع كله غرقان مي",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "report_drainage_issue",
+    "tool": "planned:complaints.create",
+    "ner_entities": [
+      {
+        "type": "DEFECT_TYPE",
+        "text": "المناهل",
+        "canonical": "المناهل",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بوسط البلد",
+        "canonical": "وسط البلد",
+        "start": 8,
+        "end": 18
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "المناهل",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "بوسط",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "البلد",
+        "iob": "I-NEIGHBORHOOD"
+      },
+      {
+        "token": "طافت",
+        "iob": "O"
+      },
+      {
+        "token": "من",
+        "iob": "O"
+      },
+      {
+        "token": "المطر",
+        "iob": "O"
+      },
+      {
+        "token": "والشارع",
+        "iob": "O"
+      },
+      {
+        "token": "كله",
+        "iob": "O"
+      },
+      {
+        "token": "غرقان",
+        "iob": "O"
+      },
+      {
+        "token": "مي",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "المناهل",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "بوسط",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "البلد",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "طافت",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "من",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "المطر",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "والشارع",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "كله",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "غرقان",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "مي",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "المناهل",
+        "relation": "located_at",
+        "dependent": "وسط البلد"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "الإنارة طافية على طول طريق المطار من امبارح بالليل والوضع خطير",
+    "normalized_query": "الاناره طافيه علي طول طريق المطار من امبارح بالليل والوضع خطير",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "report_lighting_issue",
+    "tool": "planned:complaints.create",
+    "ner_entities": [
+      {
+        "type": "DEFECT_TYPE",
+        "text": "الإنارة",
+        "canonical": "الإنارة",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "type": "STREET",
+        "text": "طريق المطار",
+        "canonical": "طريق المطار",
+        "start": 22,
+        "end": 33
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "الإنارة",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "طافية",
+        "iob": "O"
+      },
+      {
+        "token": "على",
+        "iob": "O"
+      },
+      {
+        "token": "طول",
+        "iob": "O"
+      },
+      {
+        "token": "طريق",
+        "iob": "B-STREET"
+      },
+      {
+        "token": "المطار",
+        "iob": "I-STREET"
+      },
+      {
+        "token": "من",
+        "iob": "O"
+      },
+      {
+        "token": "امبارح",
+        "iob": "O"
+      },
+      {
+        "token": "بالليل",
+        "iob": "O"
+      },
+      {
+        "token": "والوضع",
+        "iob": "O"
+      },
+      {
+        "token": "خطير",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "الإنارة",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "طافية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "على",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "طول",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "طريق",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "المطار",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "من",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "امبارح",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بالليل",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "والوضع",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "خطير",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "الإنارة",
+        "relation": "located_at",
+        "dependent": "طريق المطار"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "قديش عدد شكاوى الحفريات اللي تسجلت بالجبيهة؟",
+    "normalized_query": "قديش عدد شكاوي الحفريات اللي تسجلت بالجبيهه؟",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "get_complaints_by_location",
+    "tool": "planned:complaints.by_location",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بالجبيهة",
+        "canonical": "الجبيهة",
+        "start": 35,
+        "end": 43
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "عدد",
+        "iob": "O"
+      },
+      {
+        "token": "شكاوى",
+        "iob": "O"
+      },
+      {
+        "token": "الحفريات",
+        "iob": "O"
+      },
+      {
+        "token": "اللي",
+        "iob": "O"
+      },
+      {
+        "token": "تسجلت",
+        "iob": "O"
+      },
+      {
+        "token": "بالجبيهة؟",
+        "iob": "B-NEIGHBORHOOD"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "عدد",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "شكاوى",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الحفريات",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "اللي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "تسجلت",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بالجبيهة؟",
+        "pos": "NOUN_NEIGHBORHOOD"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "الجبيهة"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "الزفتة هابطة بشارع الاستقلال وصار في مطب مفاجئ بيسوي حوادث",
+    "normalized_query": "الزفته هابطه بشارع الاستقلال وصار في مطب مفاجئ بيسوي حوادث",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "classify_complaint_category",
+    "tool": "planned:complaints.classify",
+    "ner_entities": [
+      {
+        "type": "DEFECT_TYPE",
+        "text": "الزفتة هابطة",
+        "canonical": "الزفتة هابطة",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "type": "STREET",
+        "text": "بشارع الاستقلال",
+        "canonical": "شارع الاستقلال",
+        "start": 13,
+        "end": 28
+      },
+      {
+        "type": "DEFECT_TYPE",
+        "text": "مطب",
+        "canonical": "مطب",
+        "start": 37,
+        "end": 40
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "الزفتة",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "هابطة",
+        "iob": "I-DEFECT_TYPE"
+      },
+      {
+        "token": "بشارع",
+        "iob": "B-STREET"
+      },
+      {
+        "token": "الاستقلال",
+        "iob": "I-STREET"
+      },
+      {
+        "token": "وصار",
+        "iob": "O"
+      },
+      {
+        "token": "في",
+        "iob": "O"
+      },
+      {
+        "token": "مطب",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "مفاجئ",
+        "iob": "O"
+      },
+      {
+        "token": "بيسوي",
+        "iob": "O"
+      },
+      {
+        "token": "حوادث",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "الزفتة",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "هابطة",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "بشارع",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "الاستقلال",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "وصار",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "في",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "مطب",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "مفاجئ",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بيسوي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "حوادث",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "الزفتة هابطة",
+        "relation": "located_at",
+        "dependent": "شارع الاستقلال"
+      },
+      {
+        "head": "مطب",
+        "relation": "located_at",
+        "dependent": "شارع الاستقلال"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "شو وضع الشكاوى المفتوحة بمرج الحمام اللي لسه ما انحلت؟",
+    "normalized_query": "شو وضع الشكاوي المفتوحه بمرج الحمام اللي لسه ما انحلت؟",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "get_unresolved_complaints",
+    "tool": "planned:complaints.status",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بمرج الحمام",
+        "canonical": "مرج الحمام",
+        "start": 24,
+        "end": 35
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "وضع",
+        "iob": "O"
+      },
+      {
+        "token": "الشكاوى",
+        "iob": "O"
+      },
+      {
+        "token": "المفتوحة",
+        "iob": "O"
+      },
+      {
+        "token": "بمرج",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "الحمام",
+        "iob": "I-NEIGHBORHOOD"
+      },
+      {
+        "token": "اللي",
+        "iob": "O"
+      },
+      {
+        "token": "لسه",
+        "iob": "O"
+      },
+      {
+        "token": "ما",
+        "iob": "O"
+      },
+      {
+        "token": "انحلت؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "وضع",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الشكاوى",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "المفتوحة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بمرج",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "الحمام",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "اللي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "لسه",
+        "pos": "NEG_PART"
+      },
+      {
+        "token": "ما",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "انحلت؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "مرج الحمام"
+      },
+      {
+        "head": "لسه",
+        "relation": "negation_scope",
+        "dependent": "clause_predicate"
+      },
+      {
+        "head": "ما",
+        "relation": "query_target",
+        "dependent": "مرج الحمام"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "في حفرية لشركة الكهربا بطبربور تركوها مفتوحة بدون إشارات تحذيرية",
+    "normalized_query": "في حفريه لشركه الكهربا بطبربور تركوها مفتوحه بدون اشارات تحذيريه",
+    "dialect": "jordanian",
+    "domain": "citizen_complaints",
+    "intent": "report_road_defect",
+    "tool": "planned:complaints.create",
+    "ner_entities": [
+      {
+        "type": "DEFECT_TYPE",
+        "text": "حفرية",
+        "canonical": "حفرية",
+        "start": 3,
+        "end": 8
+      },
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بطبربور",
+        "canonical": "طبربور",
+        "start": 23,
+        "end": 30
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "في",
+        "iob": "O"
+      },
+      {
+        "token": "حفرية",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "لشركة",
+        "iob": "O"
+      },
+      {
+        "token": "الكهربا",
+        "iob": "O"
+      },
+      {
+        "token": "بطبربور",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "تركوها",
+        "iob": "O"
+      },
+      {
+        "token": "مفتوحة",
+        "iob": "O"
+      },
+      {
+        "token": "بدون",
+        "iob": "O"
+      },
+      {
+        "token": "إشارات",
+        "iob": "O"
+      },
+      {
+        "token": "تحذيرية",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "في",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "حفرية",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "لشركة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الكهربا",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بطبربور",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "تركوها",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "مفتوحة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بدون",
+        "pos": "NEG_PART"
+      },
+      {
+        "token": "إشارات",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "تحذيرية",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "حفرية",
+        "relation": "located_at",
+        "dependent": "طبربور"
+      },
+      {
+        "head": "بدون",
+        "relation": "negation_scope",
+        "dependent": "clause_predicate"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "اديش نسبة الشكاوى اللي انحلت بأمانة عمّان هالسنة؟",
+    "normalized_query": "اديش نسبه الشكاوي اللي انحلت بامانه عمان هالسنه؟",
+    "dialect": "palestinian",
+    "domain": "citizen_complaints",
+    "intent": "get_resolution_statistics",
+    "tool": "planned:complaints.stats",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بأمانة عمّان",
+        "canonical": "أمانة عمّان",
+        "start": 29,
+        "end": 41
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "اديش",
+        "iob": "O"
+      },
+      {
+        "token": "نسبة",
+        "iob": "O"
+      },
+      {
+        "token": "الشكاوى",
+        "iob": "O"
+      },
+      {
+        "token": "اللي",
+        "iob": "O"
+      },
+      {
+        "token": "انحلت",
+        "iob": "O"
+      },
+      {
+        "token": "بأمانة",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "عمّان",
+        "iob": "I-NEIGHBORHOOD"
+      },
+      {
+        "token": "هالسنة؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "اديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "نسبة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الشكاوى",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "اللي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "انحلت",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بأمانة",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "عمّان",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "هالسنة؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "اديش",
+        "relation": "query_target",
+        "dependent": "أمانة عمّان"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "بدي أبلغ عن منهل مكسور جنب إشارات الجاردنز",
+    "normalized_query": "بدي ابلغ عن منهل مكسور جنب اشارات الجاردنز",
+    "dialect": "shared_levantine",
+    "domain": "citizen_complaints",
+    "intent": "report_drainage_issue",
+    "tool": "planned:complaints.create",
+    "ner_entities": [
+      {
+        "type": "DEFECT_TYPE",
+        "text": "منهل مكسور",
+        "canonical": "منهل مكسور",
+        "start": 12,
+        "end": 22
+      },
+      {
+        "type": "STREET",
+        "text": "الجاردنز",
+        "canonical": "الجاردنز",
+        "start": 34,
+        "end": 42
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "بدي",
+        "iob": "O"
+      },
+      {
+        "token": "أبلغ",
+        "iob": "O"
+      },
+      {
+        "token": "عن",
+        "iob": "O"
+      },
+      {
+        "token": "منهل",
+        "iob": "B-DEFECT_TYPE"
+      },
+      {
+        "token": "مكسور",
+        "iob": "I-DEFECT_TYPE"
+      },
+      {
+        "token": "جنب",
+        "iob": "O"
+      },
+      {
+        "token": "إشارات",
+        "iob": "O"
+      },
+      {
+        "token": "الجاردنز",
+        "iob": "B-STREET"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "بدي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أبلغ",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "عن",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "منهل",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "مكسور",
+        "pos": "NOUN_DEFECT_TYPE"
+      },
+      {
+        "token": "جنب",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "إشارات",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الجاردنز",
+        "pos": "NOUN_STREET"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "منهل مكسور",
+        "relation": "located_at",
+        "dependent": "الجاردنز"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "الباص السريع واقف عند صويلح وفي أزمة سير خانقة",
+    "normalized_query": "الباص السريع واقف عند صويلح وفي ازمه سير خانقه",
+    "dialect": "jordanian",
+    "domain": "traffic_transportation",
+    "intent": "get_transit_corridor_status",
+    "tool": "planned:traffic.brt_status",
+    "ner_entities": [
+      {
+        "type": "TRANSIT_SYSTEM",
+        "text": "الباص السريع",
+        "canonical": "الباص السريع",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "صويلح",
+        "canonical": "صويلح",
+        "start": 22,
+        "end": 27
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "الباص",
+        "iob": "B-TRANSIT_SYSTEM"
+      },
+      {
+        "token": "السريع",
+        "iob": "I-TRANSIT_SYSTEM"
+      },
+      {
+        "token": "واقف",
+        "iob": "O"
+      },
+      {
+        "token": "عند",
+        "iob": "O"
+      },
+      {
+        "token": "صويلح",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "وفي",
+        "iob": "O"
+      },
+      {
+        "token": "أزمة",
+        "iob": "O"
+      },
+      {
+        "token": "سير",
+        "iob": "O"
+      },
+      {
+        "token": "خانقة",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "الباص",
+        "pos": "NOUN_TRANSIT_SYSTEM"
+      },
+      {
+        "token": "السريع",
+        "pos": "NOUN_TRANSIT_SYSTEM"
+      },
+      {
+        "token": "واقف",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "عند",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "صويلح",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "وفي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أزمة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "سير",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "خانقة",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "الباص السريع",
+        "relation": "located_at",
+        "dependent": "صويلح"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "في تحويلات مرورية جديدة عند المدينة الرياضية؟",
+    "normalized_query": "في تحويلات مروريه جديده عند المدينه الرياضيه؟",
+    "dialect": "shared_levantine",
+    "domain": "traffic_transportation",
+    "intent": "get_traffic_detours",
+    "tool": "planned:traffic.detours",
+    "ner_entities": [
+      {
+        "type": "LANDMARK",
+        "text": "المدينة الرياضية",
+        "canonical": "المدينة الرياضية",
+        "start": 28,
+        "end": 44
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "في",
+        "iob": "O"
+      },
+      {
+        "token": "تحويلات",
+        "iob": "O"
+      },
+      {
+        "token": "مرورية",
+        "iob": "O"
+      },
+      {
+        "token": "جديدة",
+        "iob": "O"
+      },
+      {
+        "token": "عند",
+        "iob": "O"
+      },
+      {
+        "token": "المدينة",
+        "iob": "B-LANDMARK"
+      },
+      {
+        "token": "الرياضية؟",
+        "iob": "I-LANDMARK"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "في",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "تحويلات",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "مرورية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "جديدة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "عند",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "المدينة",
+        "pos": "NOUN_LANDMARK"
+      },
+      {
+        "token": "الرياضية؟",
+        "pos": "NOUN_LANDMARK"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "كيف حركة السير بشارع وصفي التل هسا؟",
+    "normalized_query": "كيف حركه السير بشارع وصفي التل هسا؟",
+    "dialect": "jordanian",
+    "domain": "traffic_transportation",
+    "intent": "get_traffic_status",
+    "tool": "planned:traffic.status",
+    "ner_entities": [
+      {
+        "type": "STREET",
+        "text": "بشارع وصفي التل",
+        "canonical": "شارع وصفي التل",
+        "start": 15,
+        "end": 30
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "كيف",
+        "iob": "O"
+      },
+      {
+        "token": "حركة",
+        "iob": "O"
+      },
+      {
+        "token": "السير",
+        "iob": "O"
+      },
+      {
+        "token": "بشارع",
+        "iob": "B-STREET"
+      },
+      {
+        "token": "وصفي",
+        "iob": "I-STREET"
+      },
+      {
+        "token": "التل",
+        "iob": "I-STREET"
+      },
+      {
+        "token": "هسا؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "كيف",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "حركة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "السير",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بشارع",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "وصفي",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "التل",
+        "pos": "NOUN_STREET"
+      },
+      {
+        "token": "هسا؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "كيف",
+        "relation": "query_target",
+        "dependent": "شارع وصفي التل"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "وين أقرب محطة للباص السريع من الجامعة الأردنية؟",
+    "normalized_query": "وين اقرب محطه للباص السريع من الجامعه الاردنيه؟",
+    "dialect": "shared_levantine",
+    "domain": "traffic_transportation",
+    "intent": "find_transit_station",
+    "tool": "planned:traffic.nearest_station",
+    "ner_entities": [
+      {
+        "type": "TRANSIT_SYSTEM",
+        "text": "للباص السريع",
+        "canonical": "للباص السريع",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "type": "LANDMARK",
+        "text": "الجامعة الأردنية",
+        "canonical": "الجامعة الأردنية",
+        "start": 30,
+        "end": 46
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "وين",
+        "iob": "O"
+      },
+      {
+        "token": "أقرب",
+        "iob": "O"
+      },
+      {
+        "token": "محطة",
+        "iob": "O"
+      },
+      {
+        "token": "للباص",
+        "iob": "B-TRANSIT_SYSTEM"
+      },
+      {
+        "token": "السريع",
+        "iob": "I-TRANSIT_SYSTEM"
+      },
+      {
+        "token": "من",
+        "iob": "O"
+      },
+      {
+        "token": "الجامعة",
+        "iob": "B-LANDMARK"
+      },
+      {
+        "token": "الأردنية؟",
+        "iob": "I-LANDMARK"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "وين",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "أقرب",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "محطة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "للباص",
+        "pos": "NOUN_TRANSIT_SYSTEM"
+      },
+      {
+        "token": "السريع",
+        "pos": "NOUN_TRANSIT_SYSTEM"
+      },
+      {
+        "token": "من",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "الجامعة",
+        "pos": "NOUN_LANDMARK"
+      },
+      {
+        "token": "الأردنية؟",
+        "pos": "NOUN_LANDMARK"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "للباص السريع",
+        "relation": "located_at",
+        "dependent": "الجامعة الأردنية"
+      },
+      {
+        "head": "وين",
+        "relation": "query_target",
+        "dependent": "للباص السريع"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "الطريق مسكّر بنزول عين غزال بسبب حادث أو صيانة؟",
+    "normalized_query": "الطريق مسكر بنزول عين غزال بسبب حادث او صيانه؟",
+    "dialect": "jordanian",
+    "domain": "traffic_transportation",
+    "intent": "get_road_closure_status",
+    "tool": "planned:traffic.closures",
+    "ner_entities": [
+      {
+        "type": "LANDMARK",
+        "text": "بنزول عين غزال",
+        "canonical": "نزول عين غزال",
+        "start": 13,
+        "end": 27
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "الطريق",
+        "iob": "O"
+      },
+      {
+        "token": "مسكّر",
+        "iob": "O"
+      },
+      {
+        "token": "بنزول",
+        "iob": "B-LANDMARK"
+      },
+      {
+        "token": "عين",
+        "iob": "I-LANDMARK"
+      },
+      {
+        "token": "غزال",
+        "iob": "I-LANDMARK"
+      },
+      {
+        "token": "بسبب",
+        "iob": "O"
+      },
+      {
+        "token": "حادث",
+        "iob": "O"
+      },
+      {
+        "token": "أو",
+        "iob": "O"
+      },
+      {
+        "token": "صيانة؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "الطريق",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "مسكّر",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بنزول",
+        "pos": "NOUN_LANDMARK"
+      },
+      {
+        "token": "عين",
+        "pos": "NOUN_LANDMARK"
+      },
+      {
+        "token": "غزال",
+        "pos": "NOUN_LANDMARK"
+      },
+      {
+        "token": "بسبب",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "حادث",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أو",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "صيانة؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "شو أكثر منطقة شوب بعمّان حسب بيانات الستلايت؟",
+    "normalized_query": "شو اكثر منطقه شوب بعمان حسب بيانات الستلايت؟",
+    "dialect": "jordanian",
+    "domain": "urban_heat_lst",
+    "intent": "rank_hottest_cells",
+    "tool": "heat_retrieval.top_lst_cells",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بعمّان",
+        "canonical": "عمّان",
+        "start": 18,
+        "end": 24
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "شو",
+        "iob": "O"
+      },
+      {
+        "token": "أكثر",
+        "iob": "O"
+      },
+      {
+        "token": "منطقة",
+        "iob": "O"
+      },
+      {
+        "token": "شوب",
+        "iob": "O"
+      },
+      {
+        "token": "بعمّان",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "حسب",
+        "iob": "O"
+      },
+      {
+        "token": "بيانات",
+        "iob": "O"
+      },
+      {
+        "token": "الستلايت؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "شو",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "أكثر",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "منطقة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "شوب",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "بعمّان",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "حسب",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بيانات",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الستلايت؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "شو",
+        "relation": "query_target",
+        "dependent": "عمّان"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "اعرضلي توزيع الـ HPI على الخريطة للمناطق الحرجة",
+    "normalized_query": "اعرضلي توزيع ال hpi علي الخريطه للمناطق الحرجه",
+    "dialect": "code_switch",
+    "domain": "gis_map_interaction",
+    "intent": "show_layer_on_map",
+    "tool": "query_router.map_action",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "اعرضلي",
+        "iob": "O"
+      },
+      {
+        "token": "توزيع",
+        "iob": "O"
+      },
+      {
+        "token": "الـ",
+        "iob": "O"
+      },
+      {
+        "token": "HPI",
+        "iob": "O"
+      },
+      {
+        "token": "على",
+        "iob": "O"
+      },
+      {
+        "token": "الخريطة",
+        "iob": "O"
+      },
+      {
+        "token": "للمناطق",
+        "iob": "O"
+      },
+      {
+        "token": "الحرجة",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "اعرضلي",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "توزيع",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الـ",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "HPI",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "على",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "الخريطة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "للمناطق",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحرجة",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "إيش الفرق بين حرارة السطح LST ومؤشر الأولوية HPI؟",
+    "normalized_query": "ايش الفرق بين حراره السطح lst ومؤشر الاولويه hpi؟",
+    "dialect": "code_switch",
+    "domain": "heat_priority_index",
+    "intent": "explain_hpi",
+    "tool": "none",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "إيش",
+        "iob": "O"
+      },
+      {
+        "token": "الفرق",
+        "iob": "O"
+      },
+      {
+        "token": "بين",
+        "iob": "O"
+      },
+      {
+        "token": "حرارة",
+        "iob": "O"
+      },
+      {
+        "token": "السطح",
+        "iob": "O"
+      },
+      {
+        "token": "LST",
+        "iob": "O"
+      },
+      {
+        "token": "ومؤشر",
+        "iob": "O"
+      },
+      {
+        "token": "الأولوية",
+        "iob": "O"
+      },
+      {
+        "token": "HPI؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "إيش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "الفرق",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بين",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "حرارة",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "السطح",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "LST",
+        "pos": "LATIN_TERM"
+      },
+      {
+        "token": "ومؤشر",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الأولوية",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "HPI؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "إيش",
+        "relation": "query_target",
+        "dependent": "domain_metric"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "لو عملنا أسطح عاكسة بالخلايا الحرجة قديش بخف الحمل الحراري؟",
+    "normalized_query": "لو عملنا اسطح عاكسه بالخلايا الحرجه قديش بخف الحمل الحراري؟",
+    "dialect": "jordanian",
+    "domain": "heat_mitigation_scenarios",
+    "intent": "run_cool_roof_scenario",
+    "tool": "planned:mitigation.run_scenario",
+    "ner_entities": [],
+    "iob2_tags": [
+      {
+        "token": "لو",
+        "iob": "O"
+      },
+      {
+        "token": "عملنا",
+        "iob": "O"
+      },
+      {
+        "token": "أسطح",
+        "iob": "O"
+      },
+      {
+        "token": "عاكسة",
+        "iob": "O"
+      },
+      {
+        "token": "بالخلايا",
+        "iob": "O"
+      },
+      {
+        "token": "الحرجة",
+        "iob": "O"
+      },
+      {
+        "token": "قديش",
+        "iob": "O"
+      },
+      {
+        "token": "بخف",
+        "iob": "O"
+      },
+      {
+        "token": "الحمل",
+        "iob": "O"
+      },
+      {
+        "token": "الحراري؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "لو",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "عملنا",
+        "pos": "VERB_ACT"
+      },
+      {
+        "token": "أسطح",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "عاكسة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بالخلايا",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحرجة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "قديش",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "بخف",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحمل",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحراري؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "قديش",
+        "relation": "query_target",
+        "dependent": "domain_metric"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "في مدارس قريبة من الخلية 15420 بالمنطقة الحارة؟",
+    "normalized_query": "في مدارس قريبه من الخليه 15420 بالمنطقه الحاره؟",
+    "dialect": "shared_levantine",
+    "domain": "heat_priority_index",
+    "intent": "get_cell_sensitivity",
+    "tool": "heat_retrieval.get_hpi_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "15420",
+        "start": 25,
+        "end": 30
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "في",
+        "iob": "O"
+      },
+      {
+        "token": "مدارس",
+        "iob": "O"
+      },
+      {
+        "token": "قريبة",
+        "iob": "O"
+      },
+      {
+        "token": "من",
+        "iob": "O"
+      },
+      {
+        "token": "الخلية",
+        "iob": "O"
+      },
+      {
+        "token": "15420",
+        "iob": "B-CELL_ID"
+      },
+      {
+        "token": "بالمنطقة",
+        "iob": "O"
+      },
+      {
+        "token": "الحارة؟",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "في",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "مدارس",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "قريبة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "من",
+        "pos": "PREP_LOC"
+      },
+      {
+        "token": "الخلية",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "15420",
+        "pos": "NOUN_CELL_ID"
+      },
+      {
+        "token": "بالمنطقة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحارة؟",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "بدي أشوف صورة القمر الصناعي للخلية 8810 لو سمحتي",
+    "normalized_query": "بدي اشوف صوره القمر الصناعي للخليه 8810 لو سمحتي",
+    "dialect": "jordanian",
+    "domain": "image_captioning_visual",
+    "intent": "lookup_satellite_image",
+    "tool": "heat_retrieval.get_image_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "8810",
+        "start": 35,
+        "end": 39
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "بدي",
+        "iob": "O"
+      },
+      {
+        "token": "أشوف",
+        "iob": "O"
+      },
+      {
+        "token": "صورة",
+        "iob": "O"
+      },
+      {
+        "token": "القمر",
+        "iob": "O"
+      },
+      {
+        "token": "الصناعي",
+        "iob": "O"
+      },
+      {
+        "token": "للخلية",
+        "iob": "O"
+      },
+      {
+        "token": "8810",
+        "iob": "B-CELL_ID"
+      },
+      {
+        "token": "لو",
+        "iob": "O"
+      },
+      {
+        "token": "سمحتي",
+        "iob": "O"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "بدي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "أشوف",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "صورة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "القمر",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الصناعي",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "للخلية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "8810",
+        "pos": "NOUN_CELL_ID"
+      },
+      {
+        "token": "لو",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "سمحتي",
+        "pos": "NOUN_GEN"
+      }
+    ],
+    "dependencies": [],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "ما هو مؤشر الأولوية الحرارية للخلية رقم 41000؟",
+    "normalized_query": "ما هو مؤشر الاولويه الحراريه للخليه رقم 41000؟",
+    "dialect": "msa",
+    "domain": "heat_priority_index",
+    "intent": "get_cell_hpi",
+    "tool": "heat_retrieval.get_hpi_by_cell",
+    "ner_entities": [
+      {
+        "type": "CELL_ID",
+        "text": "41000",
+        "start": 40,
+        "end": 45
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "ما",
+        "iob": "O"
+      },
+      {
+        "token": "هو",
+        "iob": "O"
+      },
+      {
+        "token": "مؤشر",
+        "iob": "O"
+      },
+      {
+        "token": "الأولوية",
+        "iob": "O"
+      },
+      {
+        "token": "الحرارية",
+        "iob": "O"
+      },
+      {
+        "token": "للخلية",
+        "iob": "O"
+      },
+      {
+        "token": "رقم",
+        "iob": "O"
+      },
+      {
+        "token": "41000؟",
+        "iob": "B-CELL_ID"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "ما",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "هو",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "مؤشر",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الأولوية",
+        "pos": "NOUN_METRIC"
+      },
+      {
+        "token": "الحرارية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "للخلية",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "رقم",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "41000؟",
+        "pos": "NOUN_CELL_ID"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "ما",
+        "relation": "query_target",
+        "dependent": "41000"
+      }
+    ],
+    "coreference_resolved": {}
+  },
+  {
+    "raw_query": "كم عدد الخلايا الموجودة ضمن الفئة الحرجة بأمانة عمّان؟",
+    "normalized_query": "كم عدد الخلايا الموجوده ضمن الفئه الحرجه بامانه عمان؟",
+    "dialect": "msa",
+    "domain": "heat_priority_index",
+    "intent": "count_cells_by_tier",
+    "tool": "heat_retrieval.tier_summary",
+    "ner_entities": [
+      {
+        "type": "NEIGHBORHOOD",
+        "text": "بأمانة عمّان",
+        "canonical": "أمانة عمّان",
+        "start": 41,
+        "end": 53
+      }
+    ],
+    "iob2_tags": [
+      {
+        "token": "كم",
+        "iob": "O"
+      },
+      {
+        "token": "عدد",
+        "iob": "O"
+      },
+      {
+        "token": "الخلايا",
+        "iob": "O"
+      },
+      {
+        "token": "الموجودة",
+        "iob": "O"
+      },
+      {
+        "token": "ضمن",
+        "iob": "O"
+      },
+      {
+        "token": "الفئة",
+        "iob": "O"
+      },
+      {
+        "token": "الحرجة",
+        "iob": "O"
+      },
+      {
+        "token": "بأمانة",
+        "iob": "B-NEIGHBORHOOD"
+      },
+      {
+        "token": "عمّان؟",
+        "iob": "I-NEIGHBORHOOD"
+      }
+    ],
+    "pos_tags": [
+      {
+        "token": "كم",
+        "pos": "INT_PRON"
+      },
+      {
+        "token": "عدد",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الخلايا",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الموجودة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "ضمن",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الفئة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "الحرجة",
+        "pos": "NOUN_GEN"
+      },
+      {
+        "token": "بأمانة",
+        "pos": "NOUN_NEIGHBORHOOD"
+      },
+      {
+        "token": "عمّان؟",
+        "pos": "NOUN_NEIGHBORHOOD"
+      }
+    ],
+    "dependencies": [
+      {
+        "head": "كم",
+        "relation": "query_target",
+        "dependent": "أمانة عمّان"
+      }
+    ],
+    "coreference_resolved": {}
+  }
+]

@@ -1,0 +1,51 @@
+﻿record_id,user_query,true_dialect,pred_dialect,true_domain,pred_domain,match,routed_tool,confidence
+URB-0001,قديش حرارة الخلية ٧١١٩٨؟,jordanian,jordanian,urban_heat_lst,urban_heat_lst,True,heat_retrieval.get_lst_by_cell,0.958
+URB-0002,عطيني أعلى عشر خلايا حرارة,palestinian,shared_levantine,urban_heat_lst,heat_priority_index,False,heat_retrieval.hpi_ranking,0.287
+URB-0003,قديش متوسط الحرارة بأمانة عمّان؟,shared_levantine,jordanian,urban_heat_lst,urban_heat_lst,True,query_router.CLARIFICATION_REQUIRED,0.596
+URB-0004,شو الـ LST تبع cell 71198؟,code_switch,code_switch,urban_heat_lst,urban_heat_lst,True,heat_retrieval.get_lst_by_cell,0.445
+URB-0005,شو الـ HPI تبع الخلية ٩٤٢٣٥؟,code_switch,code_switch,heat_priority_index,heat_priority_index,True,heat_retrieval.get_hpi_by_cell,0.391
+URB-0006,بدي أعلى ٥ خلايا أولوية حرارية,shared_levantine,palestinian,heat_priority_index,heat_priority_index,True,none,0.46
+URB-0007,شو يعني مؤشر الأولوية الحرارية؟,shared_levantine,jordanian,heat_priority_index,heat_priority_index,True,heat_retrieval.get_hpi_by_cell,0.795
+URB-0008,لو زرعنا أشجار بهاي المنطقة قديش بتنزل الحرارة؟,jordanian,jordanian,heat_mitigation_scenarios,heat_mitigation_scenarios,True,planned:mitigation.run_scenario,0.276
+URB-0009,شو أحسن، أشجار ولا أسطح بيضا؟,jordanian,jordanian,heat_mitigation_scenarios,heat_mitigation_scenarios,True,planned:mitigation.run_scenario,0.269
+URB-0010,شو الشكاوي اللي إجت من صويلح هالشهر؟,jordanian,jordanian,citizen_complaints,citizen_complaints,True,planned:complaints.stats,0.24
+URB-0011,في مكب نفايات جنب بيتنا وريحته بتجنّن,jordanian,shared_levantine,citizen_complaints,citizen_complaints,True,planned:complaints.create,0.478
+URB-0012,كيف الزحمة ع الدوار السابع هالوقت؟,jordanian,jordanian,traffic_transportation,traffic_transportation,True,planned:traffic.status,0.14
+URB-0013,ورجيني خريطة الـ HPI,jordanian,code_switch,gis_map_interaction,gis_map_interaction,True,query_router.map_action,0.573
+URB-0014,حطّيلي هالخلايا ع الخريطة,jordanian,code_switch,gis_map_interaction,gis_map_interaction,True,query_router.map_action,0.511
+URB-0015,بتطلعيلي صورة ستلايت للخلية 71198؟,palestinian,palestinian,image_captioning_visual,image_captioning_visual,True,heat_retrieval.get_image_by_cell,0.256
+URB-0016,وصفيلي هاي الصورة اللي رفعتها شو فيها,palestinian,palestinian,image_captioning_visual,image_captioning_visual,True,heat_retrieval.get_image_by_cell,0.21
+URB-0017,وهاي الخلية؟,shared_levantine,jordanian,multi_turn_conversation,multi_turn_conversation,True,none,0.171
+URB-0018,بدي أعرف عن الحرارة,shared_levantine,shared_levantine,general_and_unsupported,general_and_unsupported,True,heat_retrieval.lst_by_area,0.594
+URB-0019,قديش حرارة حي عبدون؟,jordanian,jordanian,general_and_unsupported,urban_heat_lst,False,query_router.CLARIFICATION_REQUIRED,0.393
+URB-0020,قديش حرارة الجو هسا بعمّان؟,jordanian,jordanian,general_and_unsupported,general_and_unsupported,True,heat_retrieval.lst_by_area,0.667
+URB-0021,اديش عدد سكان المنطقة؟,palestinian,palestinian,general_and_unsupported,general_and_unsupported,True,query_router.CLARIFICATION_REQUIRED,0.524
+URB-0022,قديش حرارة عمّان؟,jordanian,jordanian,urban_heat_lst,general_and_unsupported,False,query_router.OUT_OF_SCOPE,0.339
+URB-0023,قديش حراره الخليه ٧١١٩٨؟,jordanian,jordanian,urban_heat_lst,urban_heat_lst,True,heat_retrieval.get_lst_by_cell,0.958
+URB-0024,قديش حرارة الخلية 999999؟,jordanian,jordanian,urban_heat_lst,urban_heat_lst,True,heat_retrieval.get_lst_by_cell,0.817
+URB-0025,ما درجة حرارة سطح الأرض للخلية 71198؟,msa,jordanian,urban_heat_lst,urban_heat_lst,True,heat_retrieval.get_lst_by_cell,0.611
+URB-0026,open the LST map,code_switch,code_switch,gis_map_interaction,urban_heat_lst,False,heat_retrieval.get_lst_by_cell,0.126
+URB-0027,والي بعدها؟,shared_levantine,jordanian,multi_turn_conversation,multi_turn_conversation,True,none,0.204
+URB-0028,قارنيلي بين خلدا وعبدون,jordanian,palestinian,urban_heat_lst,urban_heat_lst,True,heat_retrieval.top_lst_cells,0.351
+URB-0029,في حفرة كبيرة بوسط شارع الجامعة مقابل البوابة الرئيسية عم تكسر السيارات,jordanian,jordanian,citizen_complaints,citizen_complaints,True,planned:complaints.create,0.441
+URB-0030,المناهل بوسط البلد طافت من المطر والشارع كله غرقان مي,jordanian,jordanian,citizen_complaints,citizen_complaints,True,planned:complaints.create,0.431
+URB-0031,الإنارة طافية على طول طريق المطار من امبارح بالليل والوضع خطير,jordanian,jordanian,citizen_complaints,citizen_complaints,True,planned:complaints.create,0.409
+URB-0032,قديش عدد شكاوى الحفريات اللي تسجلت بالجبيهة؟,jordanian,jordanian,citizen_complaints,citizen_complaints,True,planned:complaints.stats,0.207
+URB-0033,الزفتة هابطة بشارع الاستقلال وصار في مطب مفاجئ بيسوي حوادث,jordanian,jordanian,citizen_complaints,citizen_complaints,True,planned:complaints.create,0.408
+URB-0034,شو وضع الشكاوى المفتوحة بمرج الحمام اللي لسه ما انحلت؟,shared_levantine,jordanian,citizen_complaints,citizen_complaints,True,planned:complaints.stats,0.266
+URB-0035,في حفرية لشركة الكهربا بطبربور تركوها مفتوحة بدون إشارات تحذيرية,jordanian,shared_levantine,citizen_complaints,citizen_complaints,True,planned:complaints.create,0.483
+URB-0036,اديش نسبة الشكاوى اللي انحلت بأمانة عمّان هالسنة؟,palestinian,palestinian,citizen_complaints,citizen_complaints,True,planned:complaints.by_location,0.251
+URB-0037,بدي أبلغ عن منهل مكسور جنب إشارات الجاردنز,shared_levantine,shared_levantine,citizen_complaints,citizen_complaints,True,planned:complaints.create,0.471
+URB-0038,الباص السريع واقف عند صويلح وفي أزمة سير خانقة,jordanian,shared_levantine,traffic_transportation,traffic_transportation,True,planned:traffic.nearest_station,0.574
+URB-0039,في تحويلات مرورية جديدة عند المدينة الرياضية؟,shared_levantine,jordanian,traffic_transportation,traffic_transportation,True,planned:traffic.brt_status,0.185
+URB-0040,كيف حركة السير بشارع وصفي التل هسا؟,jordanian,jordanian,traffic_transportation,traffic_transportation,True,planned:traffic.status,0.17
+URB-0041,وين أقرب محطة للباص السريع من الجامعة الأردنية؟,shared_levantine,jordanian,traffic_transportation,traffic_transportation,True,planned:traffic.brt_status,0.527
+URB-0042,الطريق مسكّر بنزول عين غزال بسبب حادث أو صيانة؟,jordanian,jordanian,traffic_transportation,traffic_transportation,True,planned:traffic.nearest_station,0.127
+URB-0043,شو أكثر منطقة شوب بعمّان حسب بيانات الستلايت؟,jordanian,jordanian,urban_heat_lst,image_captioning_visual,False,heat_retrieval.get_image_by_cell,0.1
+URB-0044,اعرضلي توزيع الـ HPI على الخريطة للمناطق الحرجة,code_switch,code_switch,gis_map_interaction,gis_map_interaction,True,query_router.map_action,0.582
+URB-0045,إيش الفرق بين حرارة السطح LST ومؤشر الأولوية HPI؟,palestinian,code_switch,heat_priority_index,heat_priority_index,True,none,0.629
+URB-0046,لو عملنا أسطح عاكسة بالخلايا الحرجة قديش بخف الحمل الحراري؟,jordanian,jordanian,heat_mitigation_scenarios,heat_mitigation_scenarios,True,planned:mitigation.run_scenario,0.305
+URB-0047,في مدارس قريبة من الخلية 15420 بالمنطقة الحارة؟,shared_levantine,jordanian,heat_priority_index,heat_priority_index,True,heat_retrieval.get_hpi_by_cell,0.454
+URB-0048,بدي أشوف صورة القمر الصناعي للخلية 8810 لو سمحتي,palestinian,jordanian,image_captioning_visual,image_captioning_visual,True,heat_retrieval.get_image_by_cell,0.314
+URB-0049,ما هو مؤشر الأولوية الحرارية للخلية رقم 41000؟,msa,shared_levantine,heat_priority_index,heat_priority_index,True,none,0.82
+URB-0050,كم عدد الخلايا الموجودة ضمن الفئة الحرجة بأمانة عمّان؟,msa,shared_levantine,heat_priority_index,heat_priority_index,True,heat_retrieval.hpi_ranking,0.452
