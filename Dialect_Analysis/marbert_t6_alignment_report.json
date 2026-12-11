@@ -1,0 +1,15 @@
+{
+  "test_id": "T6_MARBERTv2_Subword_Alignment",
+  "model_tokenizer": "UBC-NLP/MARBERTv2",
+  "dataset_checked": "Dialect_Analysis/Phase4/Phase4_QA_Revision/Revised_Urban_Pilot_Dataset.csv",
+  "total_rows": 291,
+  "rows_exceeding_128_tokens": 0,
+  "implicit_entities_skipped": 7,
+  "explicit_span_entities_checked": 346,
+  "strict_boundary_aligned": 305,
+  "clitic_aware_aligned": 346,
+  "true_misaligned_count": 0,
+  "effective_alignment_pct": 100.0,
+  "status": "PASS",
+  "residual_misaligned": []
+}
