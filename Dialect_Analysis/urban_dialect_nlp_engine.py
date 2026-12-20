@@ -3,6 +3,9 @@ from collections import Counter, defaultdict
 import pandas as pd
 import numpy as np
 
+# ---------------------------------------------------------
+# 1. تحميل البيانات المرجعية
+# ---------------------------------------------------------
 p_path = glob.glob("**/Urban_Pilot_Examples.csv", recursive=True)[0]
 t_path = glob.glob("**/Urban_Annotation_Template.csv", recursive=True)[0]
 df = pd.concat([
@@ -10,6 +13,13 @@ df = pd.concat([
     pd.read_csv(t_path, encoding="utf-8-sig")
 ], ignore_index=True)
 
+# [NEW] تحميل داتا الشكاوى المنظفة
+complaints_matches = glob.glob("**/Amman_Complaints_NLP_Processed2.csv", recursive=True)
+df_complaints = pd.read_csv(complaints_matches[0], encoding="utf-8-sig") if complaints_matches else pd.DataFrame()
+
+# ---------------------------------------------------------
+# 2. دوال التنظيف (Normalization)
+# ---------------------------------------------------------
 def normalize_dialect(text):
     text = str(text).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))
     text = re.sub(r"[\u064B-\u065F\u0640]", "", text)
@@ -19,9 +29,28 @@ def normalize_dialect(text):
     text = re.sub(r"[^\w\s\u0600-\u06FF]", " ", text)
     return re.sub(r"\s+", " ", text).strip().lower()
 
+def normalize_ar(text):
+    """نفس دالة التنظيف المستخدمة وقت تدريب MARBERTv2 (للحفاظ على دقة 95.56%)"""
+    text = str(text)
+    text = re.sub(r"[إأآا]", "ا", text)
+    text = re.sub(r"ى", "ي", text)
+    text = re.sub(r"ة", "ه", text)
+    text = re.sub(r"[ًٌٍَُِّْـ]", "", text)
+    return re.sub(r"\s+", " ", text).strip()
+
 df["nlp_text"] = df["user_query"].apply(normalize_dialect)
 
-# قاموس موسّع لمناطق وشوارع ومعالم عمّان وصيغ المفرد والجمع للأعطال
+# ربط كل intent بالـ expected_tool الخاص به
+INTENT_TO_TOOL = (
+    df.dropna(subset=["intent", "expected_tool"])
+      .groupby("intent")["expected_tool"]
+      .agg(lambda s: s.mode().iloc[0] if not s.mode().empty else s.iloc[0])
+      .to_dict()
+)
+
+# ---------------------------------------------------------
+# 3. قاموس الكيانات والتحليل اللغوي
+# ---------------------------------------------------------
 GAZETTEER = {
     "NEIGHBORHOOD": [
         "جبل الحسين", "الحسين", "صويلح", "وسط البلد", "الجبيهة", "مرج الحمام",
@@ -47,12 +76,9 @@ def extract_urban_entities(query):
     for m in re.finditer(r"\b[\d٠-٩]{4,6}\b", query):
         found.append({"type": "CELL_ID", "text": m.group(), "start": m.start(), "end": m.end()})
     for ent_type, terms in GAZETTEER.items():
-        # ترتيب المصطلحات من الأطول للأقصر لمنع التداخل الجزئي (مثلاً جبل الحسين قبل الحسين)
         for term in sorted(terms, key=len, reverse=True):
-            # مطابقة الكلمة حتى لو سبقتها بادئة ملتصقة مثل (بـ، لـ، و، فـ)
             pattern = rf"(?:^|(?<=[\s،؟!]))(?:ب|ل|و|ف)?{re.escape(term)}(?=$|[\s،؟!])"
             for m in re.finditer(pattern, query):
-                # تجنب تكرار نفس النطاق إذا طابقه مصطلح أطول
                 if not any(f["start"] <= m.start() and m.end() <= f["end"] for f in found):
                     found.append({
                         "type": ent_type,
@@ -143,6 +169,47 @@ def linguistic_analysis(query, entities):
 
     return pos_tags, iob_tags, dependencies
 
+# [NEW] دالة البحث في داتا الشكاوى المنظفة
+def search_complaints(entities, df_comp, top_k=3):
+    if df_comp is None or df_comp.empty:
+        return {"total_matches": 0, "results": []}
+
+    loc_terms = [normalize_ar(e["canonical"]) for e in entities if e["type"] in ("NEIGHBORHOOD", "STREET", "LANDMARK")]
+    defect_terms = [normalize_ar(e["canonical"]) for e in entities if e["type"] in ("DEFECT_TYPE", "TRANSIT_SYSTEM")]
+
+    search_cols = (
+        df_comp["المنطقة_في_عمان"].astype(str) + " " +
+        df_comp["الشارع_أو_المعلم_المحدد"].astype(str) + " " +
+        df_comp["تصنيف_الشكوى"].astype(str) + " " +
+        df_comp["clean_text"].astype(str)
+    ).apply(normalize_ar)
+
+    scores = np.zeros(len(df_comp), dtype=int)
+    for t in loc_terms:
+        scores += search_cols.str.contains(re.escape(t), na=False).astype(int) * 2
+    for t in defect_terms:
+        scores += search_cols.str.contains(re.escape(t), na=False).astype(int)
+
+    matched = df_comp[scores > 0].copy()
+    matched["_score"] = scores[scores > 0]
+    matched = matched.sort_values(by=["_score", "تاريخ_النشر"], ascending=[False, False])
+
+    results = []
+    for _, r in matched.head(top_k).iterrows():
+        results.append({
+            "id": r["رقم_الشكوى"],
+            "title": r["عنوان_الشكوى"],
+            "category": r["تصنيف_الشكوى"],
+            "area": r["المنطقة_في_عمان"],
+            "location_detail": r["الشارع_أو_المعلم_المحدد"],
+            "authority": r["الجهة_المعنية_بالمعالجة"],
+            "date": r["تاريخ_النشر"],
+            "status": r["حالة_معالجة_الشكوى"],
+            "source_url": r["رابط_الخبر_المتحقق_منه"]
+        })
+
+    return {"total_matches": int(len(matched)), "results": results}
+
 DOMAIN_ANCHORS = {
     "citizen_complaints": "شكوى شكاوي حفرة حفر حفرية مناهل منهل انارة زفتة مكب نفايات بلاغ ابلغ انحلت مفتوحة مكسور",
     "traffic_transportation": "الباص السريع brt ازمة سير زحمة تحويلات مرورية حركة السير محطة طريق مسكر حادث",
@@ -164,14 +231,45 @@ def extract_hybrid_features(text):
         feats.extend([f"C{n}:{padded[i:i+n]}" for i in range(len(padded) - n + 1)])
     return feats
 
+# ---------------------------------------------------------
+# 4. المحرك الرئيسي (يدعم MARBERTv2 + TF-IDF Fallback)
+# ---------------------------------------------------------
+def find_marbert_model_dir():
+    base = os.path.dirname(os.path.abspath(__file__))
+    candidates = [
+        os.path.join(base, "models", "marbertv2_intent_best"),
+        os.path.join(os.getcwd(), "Dialect_Analysis", "models", "marbertv2_intent_best"),
+        os.path.join(os.getcwd(), "models", "marbertv2_intent_best"),
+    ]
+    for path in candidates:
+        if os.path.isfile(os.path.join(path, "config.json")) and os.path.isfile(os.path.join(path, "model.safetensors")):
+            return path
+    return None
+
 class FullStackUrbanNLPEngine:
-    def __init__(self):
+    def __init__(self, model_dir=None):
         self.vocab = {}
         self.idf = None
         self.X = None
         self.anchor_vecs = {}
         self.df_ref = None
+        self.intent_clf = None
+        self.model_dir = model_dir or find_marbert_model_dir()
         self.session_state = {"last_cell_id": None, "last_cell_list": [], "last_intent": None, "last_area": None}
+
+        if self.model_dir:
+            try:
+                from transformers import pipeline
+                self.intent_clf = pipeline(
+                    "text-classification",
+                    model=self.model_dir,
+                    tokenizer=self.model_dir
+                )
+                print(f"[INFO] Loaded MARBERTv2 intent model from: {self.model_dir}")
+            except Exception as e:
+                print(f"[WARN] Could not load MARBERTv2 ({e}). Falling back to TF-IDF.")
+        else:
+            print("[WARN] MARBERTv2 model folder not found. Using TF-IDF fallback.")
 
     def fit(self, df_ref):
         self.df_ref = df_ref.reset_index(drop=True)
@@ -236,6 +334,7 @@ class FullStackUrbanNLPEngine:
         pos_tags, iob_tags, dependencies = linguistic_analysis(raw_query, entities)
         coref = self.resolve_coreference(norm_q)
 
+        # حساب domain بالطريقة الهجينة الحالية
         domain_scores = defaultdict(float)
         for idx, sim in enumerate(sims):
             dom = self.df_ref.loc[idx, "domain"]
@@ -264,6 +363,19 @@ class FullStackUrbanNLPEngine:
         best_idx = max(dom_indices, key=lambda i: sims[i]) if dom_indices else int(np.argmax(sims))
         row = self.df_ref.iloc[best_idx]
 
+        # تصنيف الـ intent باستخدام MARBERTv2 + normalize_ar
+        if self.intent_clf is not None:
+            pred = self.intent_clf(normalize_ar(raw_query), truncation=True, max_length=64)[0]
+            pred_intent = pred["label"]
+            intent_conf = round(float(pred["score"]), 4)
+            pred_tool = INTENT_TO_TOOL.get(pred_intent, row["expected_tool"])
+            intent_source = "marbertv2_intent_best"
+        else:
+            pred_intent = row["intent"]
+            intent_conf = None
+            pred_tool = row["expected_tool"]
+            intent_source = "tfidf_fallback"
+
         pred_dialect = self.df_ref.iloc[int(np.argmax(sims))]["dialect_label"]
         if any(w in norm_q for w in ["اديش", "ايش", "بتطلعيلي", "وصفيلي"]):
             pred_dialect = "palestinian"
@@ -272,6 +384,11 @@ class FullStackUrbanNLPEngine:
         if re.search(r"[a-zA-Z]{2,}", raw_query):
             pred_dialect = "code_switch"
 
+        # [NEW] البحث في داتا الشكاوى لما يكون السؤال أو النية مرتبطة بالشكاوى
+        matched_complaints = None
+        if pred_domain == "citizen_complaints" or "complaint" in str(pred_intent).lower():
+            matched_complaints = search_complaints(entities, df_complaints, top_k=3)
+
         for e in entities:
             if e["type"] == "CELL_ID":
                 self.session_state["last_cell_id"] = e["text"]
@@ -279,20 +396,23 @@ class FullStackUrbanNLPEngine:
                 self.session_state["last_area"] = e["canonical"]
         if mock_returned_cells:
             self.session_state["last_cell_list"] = mock_returned_cells
-        self.session_state["last_intent"] = row["intent"]
+        self.session_state["last_intent"] = pred_intent
 
         return {
             "raw_query": raw_query,
             "normalized_query": norm_q,
             "dialect": pred_dialect,
             "domain": pred_domain,
-            "intent": row["intent"],
-            "tool": row["expected_tool"],
+            "intent": pred_intent,
+            "intent_confidence": intent_conf,
+            "intent_source": intent_source,
+            "tool": pred_tool,
             "ner_entities": entities,
             "iob2_tags": iob_tags,
             "pos_tags": pos_tags,
             "dependencies": dependencies,
-            "coreference_resolved": coref
+            "coreference_resolved": coref,
+            "matched_complaints": matched_complaints  # [NEW]
         }
 
 engine = FullStackUrbanNLPEngine().fit(df)
