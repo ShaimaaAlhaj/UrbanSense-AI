@@ -244,3 +244,26 @@ To bridge the **Urban Domain Gap** identified in `Dataset_Quality_Report.md`, th
 - `urban_nlp_qa.py` & `populate_urban_annotations.py` — Automated span alignment and JSON validation scripts.
 - `urban_dialect_nlp_engine.py` — Full-stack Pure NLP engine (Classifier + IOB2 NER + POS + Dependency + Coreference).
 - `urban_full_linguistic_analysis.json`, `urban_nlp_predictions.csv` & `nlp_evaluation_report.json` — Executed linguistic annotations and cross-validation metrics.
+
+
+
+---
+
+## Phase 4.1: QA Revision, Leakage Remediation & MARBERTv2 Subword Alignment (`N = 291`)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Revised%20Pilot-291%20Queries-2563EB?style=flat-square" alt="Revised Pilot">
+  <img src="https://img.shields.io/badge/IOB2%20NER%20Tokens-1%2C771%20Tokens-7C3AED?style=flat-square" alt="NER Tokens">
+  <img src="https://img.shields.io/badge/MARBERTv2%20Alignment-100%25%20(346%2F346)-059669?style=flat-square" alt="MARBERTv2 Alignment">
+  <img src="https://img.shields.io/badge/Integrity%20Checks-14%2F14%20PASS%20(0%20Errors)-0D9488?style=flat-square" alt="Integrity Checks">
+  <img src="https://img.shields.io/badge/Taxonomy-19%20Intents%20%7C%2015%20Entities-D97706?style=flat-square" alt="Taxonomy">
+</p>
+
+Following the initial 50-record pilot, the urban dialect dataset was expanded and audited in `Phase4_QA_Revision` to **291 leakage-safe records** (`1,771` CoNLL/IOB2 tokens) spanning **19 urban intents** and **15 spatial/domain entity types**, with strict separation between implemented backend tools and planned research capabilities.
+
+```mermaid
+flowchart LR
+    Raw["Expanded Urban Queries<br/>(291 Leakage-Safe Records)"] --> Val["Schema & Integrity Audit<br/>(14 Automated QA Checks)"]
+    Val --> Subword["UBC-NLP/MARBERTv2<br/>Subword Alignment (T6)"]
+    Subword --> Blind["Dual-Annotator Blind Review<br/>(Reviewer 1 & Reviewer 2)"]
+    Blind --> Export["Adjudication & Export<br/>(Cohen's κ & Approved Splits)"]
