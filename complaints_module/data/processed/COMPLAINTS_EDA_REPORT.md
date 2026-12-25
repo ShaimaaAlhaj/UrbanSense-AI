@@ -131,35 +131,13 @@ Analyzing resolution rates across individual categories highlights municipal res
 
 ---
 
-## 4. Municipal Safety-Driven Priority Profiling (FHWA & GAM Standards)
+## 4. NLP & Machine Learning Suitability
 
-To replace arbitrary weights with rigorous civil engineering criteria, complaint priority is evaluated using the **FHWA Roadway Safety & Maintenance Priority Guidelines** and the **Greater Amman Municipality (GAM) Maintenance Department Emergency Criteria**:
-
-```mermaid
-pie title Amman Road Complaints by Safety Priority Tier
-    "Tier 2: High Disruption & Vehicle Damage" : 233
-    "Tier 3: Medium Flow Degradation" : 225
-    "Tier 4: Standard Cyclic Maintenance" : 82
-    "Tier 1: Critical Life Safety Hazard" : 60
-```
-
-| Priority Tier | Safety Risk Level | Score | Count | Share (%) | Primary Municipal Criteria & Road Hazards |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **Tier 1: Critical** | **1** | **1.00** | **60** | **10.0%** | **Immediate Life-Safety Hazard:** Underpass flooding/drowning, structural road collapse, open manholes, multi-leg intersection signal blackout. |
-| **Tier 2: High** | **2** | **0.75** | **233** | **38.8%** | **Vehicle Damage & Severe Disruption:** Sharp deep potholes breaking vehicle rims/suspension, unpaved utility trench cuts, severe arterial gridlock. |
-| **Tier 3: Medium** | **3** | **0.50** | **225** | **37.5%** | **Functional Degradation & Flow Impedance:** Surface asphalt wear, moderate potholes, non-compliant speed bumps, recurring peak queue delays. |
-| **Tier 4: Standard** | **4** | **0.25** | **82** | **13.7%** | **Routine Scheduled Cyclic Maintenance:** Curb stones, sidewalk tiles, local residential lighting, median repainting without safety risks. |
-
----
-
-## 5. NLP & Machine Learning Suitability
-
-With **600 standardized, verified Arabic complaint texts** preprocessed into **37 analytical features**, this dataset is ideally configured for:
-1. **Multi-Class Topic Classification:** Classifying citizen text into road categories using MARBERT, AraBERT, and CAMeL-BERT (`Category_ID`).
-2. **Safety Priority Tier Prediction:** Training multi-class models to automatically triage incoming citizen reports into Tiers 1–4 (`Priority_Tier`).
-3. **Spatial Named Entity Recognition (NER):** Extracting fine-grained spatial entities (districts, street names, intersections, tunnels, roundabouts).
-4. **Resolution Forecasting:** Predicting likelihood and timeframe of municipal remediation based on severity and category.
-5. **Digital Twin Hotspot Weighting:** Feeding geo-located complaint density into the UrbanSense-AI spatial heat/stress layer via `Latitude` and `Longitude`.
+With **600 standardized, verified Arabic complaint texts**, this dataset is ideally configured for:
+1. **Multi-Class Topic Classification:** Classifying citizen text into road categories using MARBERT, AraBERT, and CAMeL-BERT.
+2. **Named Entity Recognition (NER):** Extracting fine-grained spatial entities (districts, street names, intersections, tunnels, roundabouts).
+3. **Resolution Forecasting:** Predicting likelihood and timeframe of municipal remediation based on severity and category.
+4. **Digital Twin Hotspot Weighting:** Feeding geo-located complaint density into the UrbanSense-AI spatial heat/stress layer.
 
 ---
 

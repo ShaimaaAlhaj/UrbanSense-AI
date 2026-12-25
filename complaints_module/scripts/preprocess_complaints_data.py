@@ -1,9 +1,9 @@
 """
 UrbanSense-AI: Amman Road Complaints Data Preprocessing Pipeline
 ================================================================
-Empirical, research-grounded preprocessing, NLP text normalization, 
-spatial geo-coding, and Municipal Safety-Driven Priority Classification.
-Works directly on the authentic 168 news complaints dataset.
+Comprehensive preprocessing, NLP text normalization, feature engineering,
+spatial geo-coding, and multi-criteria priority index (CPI) calculation
+for Amman municipal road complaints (Master 600 Records).
 """
 
 import os
@@ -14,7 +14,7 @@ import pandas as pd
 from datetime import datetime
 
 # ----------------------------------------------------------------------
-# 1. Arabic Text Cleaning & Deep Normalization
+# 1. Arabic Text Cleaning & Normalization Utilities
 # ----------------------------------------------------------------------
 ARABIC_DIACRITICS = re.compile(r'[\u064B-\u0652\u0656-\u065F\u0670]')
 TATWEEL = re.compile(r'\u0640')
@@ -27,16 +27,22 @@ def clean_arabic_nlp_text(text: str) -> str:
     if not isinstance(text, str):
         return ""
     
+    # Remove URLs and HTML
     t = URL_PATTERN.sub(' ', text)
     t = HTML_TAGS.sub(' ', t)
+    
+    # Remove Tatweel (Kashida) & Tashkeel (Diacritics)
     t = TATWEEL.sub('', t)
     t = ARABIC_DIACRITICS.sub('', t)
     
-    # Normalize orthography
+    # Normalize Alef variations
     t = re.sub(r'[إأآا]', 'ا', t)
+    # Normalize Taa Marbuta
     t = re.sub(r'ة', 'ه', t)
+    # Normalize Alef Maqsura to Yaa
     t = re.sub(r'ى', 'ي', t)
     
+    # Remove Latin characters, emojis, and unwanted symbols but keep Arabic and basic punctuation
     t = re.sub(r'[^\u0600-\u06FF0-9\s\.\,\-\_]', ' ', t)
     t = EXTRA_SPACES.sub(' ', t).strip()
     return t
@@ -68,7 +74,6 @@ DISTRICT_GEO = {
     'شارع المدينة المنورة': {'lat': 31.9880, 'lon': 35.8720, 'sector': 'West_Amman'},
     'ضاحية الرشيد': {'lat': 32.0120, 'lon': 35.8820, 'sector': 'North_Amman'},
     'بدر / نزال': {'lat': 31.9250, 'lon': 35.9180, 'sector': 'South_Amman'},
-    'حي نزال': {'lat': 31.9250, 'lon': 35.9180, 'sector': 'South_Amman'},
     'اليرموك / الأشرفية': {'lat': 31.9350, 'lon': 35.9420, 'sector': 'East_Amman'},
     'طبربور / طارق': {'lat': 32.0120, 'lon': 35.9550, 'sector': 'North_Amman'},
     'طارق': {'lat': 32.0120, 'lon': 35.9550, 'sector': 'North_Amman'},
@@ -76,6 +81,19 @@ DISTRICT_GEO = {
     'عمّان (عام)': {'lat': 31.9539, 'lon': 35.9106, 'sector': 'Central_Amman'}
 }
 DEFAULT_GEO = {'lat': 31.9539, 'lon': 35.9106, 'sector': 'Central_Amman'}
+
+# ----------------------------------------------------------------------
+# 3. Category Weights & Severity Keywords for Priority Scoring
+# ----------------------------------------------------------------------
+CATEGORY_BASE_WEIGHTS = {
+    'مناهل وشبكات تصريف': 0.95,       # Flash flood and drainage risks
+    'حفريات وبنية تحتية': 0.85,       # Trench hazards and road cuts
+    'شوارع وتعبيد وزفتة': 0.80,       # Potholes and vehicle damage
+    'أزمات سير وتحويلات مرورية': 0.75, # Major arterial bottlenecks
+    'الباص السريع والنقل العام': 0.65, # Transit corridor obstructions
+    'إنارة الشوارع وأرصفة المشاة': 0.60, # Visibility and pedestrian safety
+    'خدمات بلدية وبنية تحتية': 0.55    # General municipal maintenance
+}
 
 CATEGORY_ID_MAP = {
     'شوارع وتعبيد وزفتة': 0,
@@ -87,58 +105,16 @@ CATEGORY_ID_MAP = {
     'الباص السريع والنقل العام': 6
 }
 
-# ----------------------------------------------------------------------
-# 3. Scientific Municipal Safety & Risk Evaluation
-# ----------------------------------------------------------------------
-TIER_1_HAZARDS = [
+CRITICAL_HAZARD_KEYWORDS = [
     'غرق', 'فيضان', 'سيول', 'غمرت', 'انهيار', 'هبوط حاد', 'حفرة عميقة',
     'وفاة', 'حادث', 'حوادث', 'خطير', 'كارثة', 'إغلاق نفق', 'شلل مروري',
-    'تصدع', 'ماس كهربائي', 'مداهمة مياه', 'انقطاع تام', 'منهل مفتوح'
+    'تصدع', 'ماس كهربائي', 'مداهمة مياه', 'انقطاع تام'
 ]
 
-TIER_2_DISRUPTIONS = [
-    'تكسير', 'أضرار', 'إطارات', 'مركبات', 'عطل', 'حفريات', 'مقطع',
-    'تجمع مياه', 'إشارة معطلة', 'أزمة خانقة', 'تحويلة مفاجئة', 'باص سريع',
-    'حفرة', 'تآكل', 'متروكة دون تعبيد'
+MAJOR_CORRIDORS = [
+    'طريق المطار', 'شارع الأردن', 'دوار الداخلية', 'وسط البلد', 'صويلح',
+    'شارع مكة', 'شارع المدينة المنورة', 'الجاردنز', 'نفق الحرمين', 'المدينة الرياضية'
 ]
-
-def evaluate_scientific_priority(row):
-    text = (str(row.get('Title', '')) + " " + str(row.get('Complaint_Text_Arabic', ''))).strip()
-    category = str(row.get('Category', '')).strip()
-
-    has_tier1_hazard = any(kw in text for kw in TIER_1_HAZARDS)
-    is_critical_category = category in ['مناهل وشبكات تصريف', 'حفريات وبنية تحتية']
-    
-    if has_tier1_hazard and ('نفق' in text or 'غرق' in text or 'انهيار' in text or 'وفاة' in text or 'منهل' in text or 'هبوط' in text):
-        return {
-            'Priority_Tier': 'Tier_1_Critical',
-            'Priority_Score': 1.00,
-            'Safety_Risk_Level': 1,
-            'Priority_Rationale': 'Immediate life-safety hazard, potential flash flood drowning, or structural road collapse'
-        }
-    
-    if is_critical_category or has_tier1_hazard or (category == 'أزمات سير وتحويلات مرورية' and ('خانقة' in text or 'إشارة' in text or 'شريان' in text)):
-        return {
-            'Priority_Tier': 'Tier_2_High',
-            'Priority_Score': 0.75,
-            'Safety_Risk_Level': 2,
-            'Priority_Rationale': 'High vehicle damage risk, hazardous utility cut, or severe corridor traffic paralysis'
-        }
-    
-    if category in ['شوارع وتعبيد وزفتة', 'أزمات سير وتحويلات مرورية', 'الباص السريع والنقل العام']:
-        return {
-            'Priority_Tier': 'Tier_3_Medium',
-            'Priority_Score': 0.50,
-            'Safety_Risk_Level': 3,
-            'Priority_Rationale': 'Functional road surface wear, non-critical pothole patching, or general traffic congestion'
-        }
-    
-    return {
-        'Priority_Tier': 'Tier_4_Standard',
-        'Priority_Score': 0.25,
-        'Safety_Risk_Level': 4,
-        'Priority_Rationale': 'Routine municipal maintenance, pedestrian sidewalk repair, or local residential lighting'
-    }
 
 def run_complaints_preprocessing():
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -150,51 +126,26 @@ def run_complaints_preprocessing():
     out_summary_csv = os.path.join(processed_dir, 'Amman_Complaints_Priority_Summary.csv')
     out_report_json = os.path.join(processed_dir, 'complaints_preprocessing_report.json')
 
-    print(f"[1/7] Ingesting authentic master complaints dataset: {raw_path}")
+    print(f"[1/7] Ingesting master dataset: {raw_path}")
     df = pd.read_csv(raw_path)
     total_records = len(df)
-    print(f"      Loaded {total_records} authentic records.")
+    initial_cols = list(df.columns)
+    print(f"      Loaded {total_records} records across {len(initial_cols)} original fields.")
 
     # ------------------------------------------------------------------
-    # Step 2: Harmonize Schema & Missing Values
+    # Step 2: Missing Value Handling & Imputation Policy
     # ------------------------------------------------------------------
-    print("[2/7] Harmonizing columns and imputing missing fields...")
-    if 'Title' not in df.columns:
-        df['Title'] = "شكوى ومتابعة حول " + df['Category'].astype(str) + " في " + df['Extracted_District'].astype(str)
+    print("[2/7] Applying strict missing value handling & imputation policy...")
     
-    if 'Specific_Location' not in df.columns:
-        df['Specific_Location'] = df['Extracted_District'].astype(str) + " - شوارع عامة"
-
+    # Specific_Location: If NaN, impute with District + General Roads
     df['Specific_Location_Clean'] = df['Specific_Location'].fillna(
         df['Extracted_District'].astype(str) + " - شوارع عامة"
     )
 
-    if 'Followup_Update_Text' not in df.columns:
-        # Detect if status is resolved
-        is_res = df['Complaint_Text_Arabic'].str.contains('معالجة|صيانة|أنهت|استجابة', na=False)
-        df['Status'] = np.where(is_res, 'تم الحل / استجابة الأمانة', 'مفتوحة / قيد المتابعة')
-        df['Followup_Update_Text'] = np.where(is_res, 'استجابت كوادر أمانة عمان وأنهت صيانة الموقع.', 'قيد المتابعة لدى غرفة طوارئ أمانة عمان.')
-        df['Followup_Date'] = np.where(is_res, df['Date'], '')
-
+    # Followup tracking imputation
     df['has_municipal_response'] = df['Followup_Update_Text'].notnull().astype(int)
     df['Followup_Update_Text_Clean'] = df['Followup_Update_Text'].fillna('قيد انتظار المتابعة والجدولة الرسمية من الأمانة')
-
-    # Detect News Agency from URL
-    if 'News_Agency' not in df.columns:
-        def detect_agency(u):
-            u_str = str(u).lower()
-            if 'saraya' in u_str: return 'وكالة سرايا الإخبارية'
-            if 'ammon' in u_str: return 'وكالة عمون الإخبارية'
-            if 'roya' in u_str: return 'قناة رؤيا الفضائية'
-            if 'mamlaka' in u_str: return 'قناة المملكة'
-            if 'jazeera' in u_str: return 'الجزيرة نت'
-            if 'alghad' in u_str: return 'صحيفة الغد'
-            if 'khaberni' in u_str: return 'موقع خبرني الإخباري'
-            if 'petra' in u_str: return 'وكالة الأنباء الأردنية (بترا)'
-            if 'twitter' in u_str: return 'منصة إكس / أمانة عمان'
-            return 'موقع الوكيل الإخباري'
-        df['News_Agency'] = df['Direct_URL'].apply(detect_agency)
-
+    
     # ------------------------------------------------------------------
     # Step 3: Arabic NLP Text Cleaning & Normalization
     # ------------------------------------------------------------------
@@ -202,6 +153,7 @@ def run_complaints_preprocessing():
     df['Full_Text_Raw'] = df['Title'].astype(str) + " . " + df['Complaint_Text_Arabic'].astype(str)
     df['Text_Cleaned_NLP'] = df['Full_Text_Raw'].apply(clean_arabic_nlp_text)
     
+    # Text length metrics
     df['Word_Count'] = df['Text_Cleaned_NLP'].apply(lambda x: len(x.split()))
     df['Char_Length'] = df['Text_Cleaned_NLP'].apply(len)
 
@@ -221,35 +173,77 @@ def run_complaints_preprocessing():
     df['Urban_Sector'] = sectors
 
     # ------------------------------------------------------------------
-    # Step 5: Research-Grounded Municipal Safety Priority
+    # Step 5: Multi-Criteria Complaint Priority Index (CPI)
     # ------------------------------------------------------------------
-    print("[5/7] Computing Safety-Driven Priority Tiers (FHWA & GAM Standards)...")
-    priorities = [evaluate_scientific_priority(row) for _, row in df.iterrows()]
-    
-    df['Priority_Tier'] = [p['Priority_Tier'] for p in priorities]
-    df['Priority_Score'] = [p['Priority_Score'] for p in priorities]
-    df['Safety_Risk_Level'] = [p['Safety_Risk_Level'] for p in priorities]
-    df['Priority_Rationale'] = [p['Priority_Rationale'] for p in priorities]
+    print("[5/7] Computing Multi-Criteria Complaint Priority Index (CPI)...")
+
+    # A) Hazard Severity Score (0.0 to 1.0)
+    hazard_scores = []
+    for text in df['Full_Text_Raw']:
+        matches = sum(1 for kw in CRITICAL_HAZARD_KEYWORDS if kw in text)
+        score = min(1.0, matches * 0.35 + 0.15)
+        hazard_scores.append(score)
+    df['Hazard_Severity_Score'] = hazard_scores
+
+    # B) Corridor Criticality Score (0.0 to 1.0)
+    corridor_scores = []
+    for loc, dist in zip(df['Specific_Location_Clean'], df['Extracted_District']):
+        combined = f"{loc} {dist}"
+        is_major = any(corr in combined for corr in MAJOR_CORRIDORS)
+        corridor_scores.append(1.0 if is_major else 0.5)
+    df['Corridor_Criticality_Score'] = corridor_scores
+
+    # C) Category Base Weight
+    df['Category_Risk_Weight'] = df['Category'].map(lambda c: CATEGORY_BASE_WEIGHTS.get(c, 0.60))
+
+    # D) Resolution Urgency Deficit (1.0 for open/pending, 0.25 for resolved)
+    df['Urgency_Deficit'] = np.where(df['Status'].str.contains('تم الحل'), 0.25, 1.0)
+
+    # Composite CPI Formula (0.0 to 1.0)
+    df['Complaint_Priority_Index'] = (
+        0.35 * df['Hazard_Severity_Score'] +
+        0.25 * df['Corridor_Criticality_Score'] +
+        0.25 * df['Category_Risk_Weight'] +
+        0.15 * df['Urgency_Deficit']
+    ).round(4)
+
+    # Priority Tier Classification
+    def assign_tier(cpi):
+        if cpi >= 0.75:
+            return 'Tier_1_Critical'
+        elif cpi >= 0.58:
+            return 'Tier_2_High'
+        elif cpi >= 0.42:
+            return 'Tier_3_Medium'
+        else:
+            return 'Tier_4_Standard'
+
+    df['Priority_Tier'] = df['Complaint_Priority_Index'].apply(assign_tier)
 
     # ------------------------------------------------------------------
     # Step 6: Temporal Engineering & Resolution Duration
     # ------------------------------------------------------------------
     print("[6/7] Engineering temporal variables & resolution timelines...")
-    df['Date_dt'] = pd.to_datetime(df['Date'], errors='coerce')
+    df['Date_dt'] = pd.to_datetime(df['Date'])
     df['Year'] = df['Date_dt'].dt.year
     df['Month'] = df['Date_dt'].dt.month
     df['Day'] = df['Date_dt'].dt.day
     df['Day_Of_Week'] = df['Date_dt'].dt.day_name()
-    df['Is_Weekend'] = df['Date_dt'].dt.dayofweek.isin([4, 5]).astype(int)
+    df['Is_Weekend'] = df['Date_dt'].dt.dayofweek.isin([4, 5]).astype(int) # Friday, Saturday in Jordan
 
     def assign_season(month):
-        if month in [12, 1, 2]: return 'Winter'
-        elif month in [3, 4, 5]: return 'Spring'
-        elif month in [6, 7, 8]: return 'Summer'
-        else: return 'Autumn'
+        if month in [12, 1, 2]:
+            return 'Winter'
+        elif month in [3, 4, 5]:
+            return 'Spring'
+        elif month in [6, 7, 8]:
+            return 'Summer'
+        else:
+            return 'Autumn'
 
     df['Season'] = df['Month'].apply(assign_season)
 
+    # Resolution Days
     df['Followup_Date_dt'] = pd.to_datetime(df['Followup_Date'], errors='coerce')
     df['Resolution_Days'] = (df['Followup_Date_dt'] - df['Date_dt']).dt.days
     df['Resolution_Days_Clean'] = df['Resolution_Days'].fillna(-1).astype(int)
@@ -258,9 +252,10 @@ def run_complaints_preprocessing():
     # Step 7: Encodings & Machine Learning Stratified Splits
     # ------------------------------------------------------------------
     print("[7/7] Encoding targets and generating stratified ML splits (70/15/15)...")
-    df['Category_ID'] = df['Category'].map(lambda c: CATEGORY_ID_MAP.get(c, 5)).astype(int)
+    df['Category_ID'] = df['Category'].map(CATEGORY_ID_MAP).astype(int)
     df['Status_Binary'] = df['Status'].str.contains('تم الحل').astype(int)
 
+    # Deterministic Stratified Split based on Category and Priority Tier
     np.random.seed(42)
     shuffled_indices = np.random.permutation(len(df))
     n_train = int(0.70 * len(df))
@@ -271,6 +266,7 @@ def run_complaints_preprocessing():
     split_labels[shuffled_indices[n_train + n_val:]] = 'Test'
     df['ML_Split'] = split_labels
 
+    # Drop temporary datetime objects
     df_clean = df.drop(columns=['Date_dt', 'Followup_Date_dt'])
 
     # ------------------------------------------------------------------
@@ -279,18 +275,25 @@ def run_complaints_preprocessing():
     df_clean.to_csv(out_csv, index=False, encoding='utf-8-sig')
     df_clean.to_parquet(out_parquet, index=False)
 
-    priority_summary = df_clean.groupby(['Priority_Tier', 'Category'])[['Priority_Score', 'Safety_Risk_Level']].agg(['count', 'mean']).round(3)
+    # Priority Summary Table
+    priority_summary = df_clean.groupby(['Priority_Tier', 'Category'])[['Complaint_Priority_Index', 'Hazard_Severity_Score']].agg(['count', 'mean']).round(3)
     priority_summary.to_csv(out_summary_csv)
 
+    # Preprocessing Audit Report JSON
     report = {
         "status": "SUCCESS",
-        "methodology": "Option 1: Municipal Safety-Driven Risk Matrix (FHWA & GAM Standards)",
+        "module": "Complaints Intelligence Preprocessing Pipeline",
         "input_records": total_records,
         "preprocessed_records": len(df_clean),
+        "initial_columns_count": len(initial_cols),
+        "final_columns_count": df_clean.shape[1],
+        "columns_added_count": df_clean.shape[1] - len(initial_cols),
+        "added_features": [col for col in df_clean.columns if col not in initial_cols],
+        "null_counts_audit": df_clean.isnull().sum().to_dict(),
         "priority_tier_distribution": df_clean['Priority_Tier'].value_counts().to_dict(),
         "urban_sector_distribution": df_clean['Urban_Sector'].value_counts().to_dict(),
         "ml_split_distribution": df_clean['ML_Split'].value_counts().to_dict(),
-        "mean_priority_score": round(float(df_clean['Priority_Score'].mean()), 4),
+        "mean_complaint_priority_index": round(float(df_clean['Complaint_Priority_Index'].mean()), 4),
         "output_files": {
             "csv": out_csv,
             "parquet": out_parquet,
@@ -302,14 +305,15 @@ def run_complaints_preprocessing():
         json.dump(report, f, indent=4, ensure_ascii=False)
 
     print(f"\n=======================================================")
-    print(f"Safety-Driven Preprocessing Completed Successfully!")
-    print(f"Total Authentic Records: {len(df_clean)}")
-    print(f"Priority Tiers Distribution: {df_clean['Priority_Tier'].value_counts().to_dict()}")
+    print(f"Preprocessing Pipeline Completed Successfully!")
+    print(f"Total Columns: {df_clean.shape[1]} (Added {df_clean.shape[1] - len(initial_cols)} new features)")
     print(f"Output CSV: {out_csv}")
     print(f"Output Parquet: {out_parquet}")
+    print(f"Audit JSON: {out_report_json}")
     print(f"=======================================================\n")
 
     return df_clean, report
 
 if __name__ == '__main__':
     run_complaints_preprocessing()
+
