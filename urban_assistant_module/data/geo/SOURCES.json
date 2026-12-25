@@ -1,0 +1,107 @@
+{
+ "created_utc": "2026-12-18T13:14:34+00:00",
+ "purpose": "Link the 41,524-cell heat grid to human-readable Amman place names. Reference only; not integrated into the assistant.",
+ "sources": [
+  {
+   "id": "osm_boundaries",
+   "title": "OpenStreetMap administrative boundaries and place polygons, Amman bbox 31.70-32.20N / 35.60-36.35E",
+   "endpoint": "https://overpass-api.de/api/interpreter",
+   "retrieved_utc": "2026-12-18T13:14:34+00:00",
+   "license": "Open Database License (ODbL) 1.0 - attribution + share-alike",
+   "reusable": true,
+   "crs": "EPSG:4326 (stored), joined in EPSG:32636",
+   "contents": {
+    "admin_level_4_governorate": 7,
+    "admin_level_5_lawa": 23,
+    "admin_level_6_qada_nahiya": 37,
+    "admin_level_8_municipality": 1,
+    "place_polygons": 8
+   },
+   "file": "osm_boundaries_amman_v1.geojson"
+  },
+  {
+   "id": "gam_gis_plots",
+   "title": "Greater Amman Municipality GIS - SDE.PLOTS (cadastral parcels) DISTRICT_NAME / ZONING_NAME_A",
+   "endpoint": "https://www.ammancitygis.gov.jo/arcgis/rest/services/PRINT_LANDUSE_Service/MapServer/0",
+   "server": "ArcGIS 11.1, capabilities Map,Query,Data; 333,786 parcels; native CRS EPSG:28191",
+   "license": "© 2024 Greater Amman Municipality - GIS Department. All rights reserved. No open-data licence published.",
+   "reusable": false,
+   "acquired": "distinct NAME LISTS ONLY (22 districts, 186 neighbourhood names). No geometry and no bulk extract was taken.",
+   "note": "This is the ONLY authoritative source of GAM's 22 districts and its neighbourhood names. Using its polygons requires written permission from GAM.",
+   "files": [
+    "raw/gam_districts_distinct.json",
+    "raw/gam_district_neighbourhood_pairs.json",
+    "raw/gam_plots_layer_metadata.json"
+   ]
+  },
+  {
+   "id": "gam_boundary_existing",
+   "title": "GAM_boundary_WGS84 (already in the project)",
+   "origin": "UN-Habitat Amman Urban Profile (220411), PDF p.70-71 Fig.14; vectorised and affine-georeferenced to OSM main roads",
+   "license": "derived from a UN-Habitat figure; working approximation, not an official boundary",
+   "reusable": "internal use; self-described as 'working'"
+  }
+ ],
+ "outputs": [
+  {
+   "file": "cell_geographic_mapping_osm_v1.csv",
+   "rows": 42712,
+   "cells": 41524,
+   "matched": 41524,
+   "unmatched": 0,
+   "cells_split_across_districts": 1178,
+   "method": "polygon_intersection_area_weighted_epsg32636",
+   "validation": {
+    "polygon_overlaps_km2": 0.0,
+    "internal_gaps": 0,
+    "per_cell_overlap_fraction_sum": "1.0000 for all 41,524 cells"
+   }
+  },
+  {
+   "file": "amman_gazetteer_v1.csv",
+   "rows": 640
+  },
+  {
+   "file": "osm_boundaries_amman_v1.geojson",
+   "features": 76
+  },
+  {
+   "file": "cell_geographic_mapping_v2.csv",
+   "supersedes": "cell_geographic_mapping_osm_v1.csv",
+   "rows": 42711,
+   "cells": 41524,
+   "matched": 41524,
+   "unmatched": 0,
+   "cells_split_across_boundaries": 1177,
+   "cells_over_three_boundaries": 10,
+   "method": "actual_cell_polygon_intersection_area_weighted_epsg32636",
+   "change": "v1 intersected reconstructed 100 m squares; v2 intersects the ACTUAL cell polygons from baseline_lst.geojson. Primary district changed for 2 cells (0.005%). v2 is authoritative.",
+   "validation": {
+    "per_cell_overlap_fraction_sum": "0.999999-1.000000, 0 cells off by >1e-4",
+    "cell_area_m2": "min 9911.1 / mean 10000.0 / max 10090.5",
+    "total_area_km2": 415.24
+   },
+   "built": "2026-12-18"
+  },
+  {
+   "file": "amman_gazetteer_v2.csv",
+   "supersedes": "amman_gazetteer_v1.csv",
+   "change": "OSM place nodes re-fetched with 'out;' instead of 'out tags;' so every point carries longitude/latitude (344 of 640 rows). Names and licensing unchanged.",
+   "rows": 640,
+   "rows_with_coordinates": 344,
+   "built": "2026-12-18",
+   "use": "point-based, explicitly labelled radius analysis for names that have no verified boundary polygon; never used to produce a neighbourhood average."
+  }
+ ],
+ "not_available": {
+  "gam_22_district_polygons": "authoritative source found (GAM GIS) but all rights reserved",
+  "neighbourhood_polygons": "only 6 named neighbourhood polygons exist in OSM for all of Amman",
+  "east_west_amman": "no official or documented boundary found; the division is social/economic in the literature, never a legal line"
+ },
+ "constraints_honoured": [
+  "original cell_id preserved; no source dataset modified",
+  "no cell assigned by nearest place name - every assignment is a real polygon intersection",
+  "one-to-many intersections kept as separate rows for area-weighted aggregation",
+  "no East/West division invented"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "phase": "8B v2 refined urban greening scenario (patched: corrected support, threshold sensitivity, non-monotonic diagnostic)",
+  "model_file": "final_xgboost_model.json",
+  "model_md5": "65fcc5a474ebe36c4e80fe76555c32ff",
+  "predictor_order": [
+    "ndvi",
+    "ndbi",
+    "elevation_m",
+    "slope_deg",
+    "built_up_fraction",
+    "tree_fraction",
+    "bare_fraction",
+    "aspect_sin",
+    "aspect_cos",
+    "albedo",
+    "built_up_wc2021",
+    "building_height_ghsl2018"
+  ],
+  "eligibility_rules": {
+    "hot20_threshold_C": 47.150579988936784,
+    "urban_min_built_wc": 0.25,
+    "max_built_wc": 0.9,
+    "max_bare_fraction": 0.5,
+    "max_slope_deg": 15.0,
+    "max_existing_tree_fraction": 0.1
+  },
+  "eligibility_label": "Potential urban greening candidates — preliminary open-data screening",
+  "scenarios": {
+    "G1": {
+      "tree_fraction_increment_pp": 3.0,
+      "constraint": "tree ≤ 1 − built_up_wc2021; never decrease; ≤ 1",
+      "ndvi_rule": "ΔNDVI = 0.31165 × Δtree (weighted fit to binned medians in comparable urban cells)",
+      "variables_changed": [
+        "ndvi",
+        "tree_fraction"
+      ]
+    },
+    "G2": {
+      "tree_fraction_increment_pp": 6.0,
+      "constraint": "tree ≤ 1 − built_up_wc2021; never decrease; ≤ 1",
+      "ndvi_rule": "ΔNDVI = 0.31165 × Δtree (weighted fit to binned medians in comparable urban cells)",
+      "variables_changed": [
+        "ndvi",
+        "tree_fraction"
+      ]
+    }
+  },
+  "unchanged_variables": [
+    "ndbi",
+    "elevation_m",
+    "slope_deg",
+    "built_up_fraction",
+    "bare_fraction",
+    "aspect_sin",
+    "aspect_cos",
+    "albedo",
+    "built_up_wc2021",
+    "building_height_ghsl2018"
+  ],
+  "residual_trend": "fixed (baseline-only)",
+  "support_diagnostic": {
+    "method_v2_corrected": "mean distance to 10 nearest reference cells in standardized 12-predictor space (no LST, no coordinates); query k+1 and drop the neighbour equal to the cell's own baseline observation",
+    "reference_population_G1_G2": "comparable_urban_cells_LOO (built_wc >= 0.25 rules B-C)",
+    "n_reference_cells": 12593,
+    "calibration": "leave-one-out within reference population (same exclusion rule)",
+    "low_threshold_P95": 1.7811075801117997,
+    "very_low_threshold_P99": 2.2552615664509266,
+    "C3_reference": "all_baseline_cells_LOO",
+    "C3_thresholds": [
+      1.6435589972922506,
+      2.115126810443919
+    ],
+    "v1_previous_method": "all cells, own observation not excluded (superseded)",
+    "v1_thresholds": [
+      1.6435589972922506,
+      2.115126810443919
+    ],
+    "scaling": "unchanged from v1 (mean/SD of all baseline cells)",
+    "conditional_check": "tree_fraction > P95 of tree within same built_up_wc2021 decile"
+  },
+  "eligibility_threshold_sensitivity": [
+    0.2,
+    0.25,
+    0.3
+  ],
+  "main_urban_min_built_wc": 0.25,
+  "nonmonotonic_flag": "warning_nonmonotonic_G2_lt_G1 = eligible & Cooling_G2 < Cooling_G1 - 1e-6 (flag only)",
+  "sensitivity_variants": [
+    "G1_tree_only_NDVI_fixed",
+    "G1_NDVI_slope_x0.5",
+    "G1_NDVI_slope_x1.5",
+    "G1_bare_reduced",
+    "G2_tree_only_NDVI_fixed"
+  ],
+  "disclaimer": "Empirical ML what-if: model-predicted LST response to changed predictors within the observed data domain. NOT a causal or guaranteed real-world cooling. Candidate cells are a preliminary open-data screening, not proof of land availability."
+}

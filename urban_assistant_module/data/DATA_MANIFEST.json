@@ -1,0 +1,1756 @@
+{
+ "data/geo/SOURCES.json": {
+  "bytes": 4697,
+  "sha256": "8f42bf5edc23993603e9b216f6966ac5d4cd6cc706f4675f32121ce187f5529c"
+ },
+ "data/geo/amman_gazetteer_v2.csv": {
+  "bytes": 89115,
+  "sha256": "8d72d90527c6a82f7ff5eb4a9c0493ff26bd8b9b5de510e59278a671a1609692"
+ },
+ "data/geo/cell_geographic_mapping_v2.csv": {
+  "bytes": 12902287,
+  "sha256": "8acd1d6b60dc305f03c3c01e8ab363e0535704d22b2df28a7824bb516cc7ec8c"
+ },
+ "data/geo/osm_boundaries_amman_v1.geojson": {
+  "bytes": 837232,
+  "sha256": "09c979ef8c3c8060c4e1660f710e28fe3054d2c5362ddd7f496845b0e2a79962"
+ },
+ "data/heat/Cell_to_Area_Lookup.csv": {
+  "bytes": 4612151,
+  "sha256": "56fb78a45012ce2cf4c32f87ec3e794b30edc16d9b734c6dd869d9e2270d681d"
+ },
+ "data/heat/Image_Points_500.geojson": {
+  "bytes": 186934,
+  "sha256": "1ed1cdffedcb7aa7b6aea701bd344b10f78884e36884a342d64eb874bb38d300"
+ },
+ "data/heat/Integrated_Dataset_Data_Dictionary.md": {
+  "bytes": 6637,
+  "sha256": "a87ba4c0b96ee13e262fffcc7fbcc635a96f7ef2f603cbfb6114a5502db8b41b"
+ },
+ "data/heat/Integrated_Heat_HPI_Image_Dataset_2026.csv": {
+  "bytes": 18316831,
+  "sha256": "b28ab7d2e056f3a4ea929b07683ed2c42658f36d2da9977b2e6fdeb325b80688"
+ },
+ "data/heat/MapReady_Cells_LST_HPI.csv": {
+  "bytes": 3830084,
+  "sha256": "1ab6256d94349a67316f9658e7166c09cc8fe9493fb4c0dd7de8710a4ec89877"
+ },
+ "data/heat/heat_retrieval.py": {
+  "bytes": 20745,
+  "sha256": "7414895e84eff39150384ddc1a416d740da36fde2131e913dd23880a5a65c46a"
+ },
+ "data/imagery/RGB_Standardized_500_2026/UrbanSense_Sentinel2_500_RGB_Standardized.zip": {
+  "bytes": 17235673,
+  "sha256": "6f811b98d70e704061761db23aa152ada1a454773e5cacc396c6c34e7a83f827"
+ },
+ "data/imagery/Targeted_Imagery_2026/Unified_Operational_Image_Index.csv": {
+  "bytes": 303813,
+  "sha256": "70242cb5e429b35e453879f54635354cddd21bd7a0308f9e9138e77d7c409026"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_100189_6band.npz": {
+  "bytes": 15799,
+  "sha256": "85a8cee7db6bbbd81dc9709d233dc5f044c2a265848387d9c727131f7a8d7cf8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_100241_6band.npz": {
+  "bytes": 15853,
+  "sha256": "5c16b24fd5e5db77120a8a481b1216ee49a8b02a2a6e2c598554b78d3aa8ae8a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_101189_6band.npz": {
+  "bytes": 16067,
+  "sha256": "0a3456e4dee1795ba3ab4310007a29511bdbd2d7f56b432d248282a395e1353b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_101231_6band.npz": {
+  "bytes": 16410,
+  "sha256": "6491baa19f1b629c5294f5860c170764263bf23bc33240001a8f640258651cb7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_102189_6band.npz": {
+  "bytes": 16800,
+  "sha256": "9e7ca7736559ec7e1c3674e8b3c3b401387bebfe552b70d0a73b34a4d63c9552"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_102216_6band.npz": {
+  "bytes": 17471,
+  "sha256": "925c60e59ad0491aaa3d65b5a80d4aafecf89294d971bd498dc8ad44880a94ed"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_102224_6band.npz": {
+  "bytes": 17447,
+  "sha256": "5d55fa76fd31648dae28d42bd8f46e236312fe3261ca230c0e38594d2b2dabfb"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_103127_6band.npz": {
+  "bytes": 17374,
+  "sha256": "f4eccf609748a25ef6cb4b5ee6d540fa165117a4636fc2a126507fc64a5f0107"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_103233_6band.npz": {
+  "bytes": 16742,
+  "sha256": "45e596b035ebc47ea87f649522233d863b05d54758a9cb431d3225937809994b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_104237_6band.npz": {
+  "bytes": 17017,
+  "sha256": "6c8a206af026b193e963555017f4bba2d00877733c86d58ffa612c7d94203e70"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_106127_6band.npz": {
+  "bytes": 17399,
+  "sha256": "52db51a9520c7770b3808c44f2e85ce3daaa013a7632471656c7c2d7ea1378d8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_106128_6band.npz": {
+  "bytes": 17488,
+  "sha256": "93bbf88a884e15fafd03c1401be1a3a2b1ec257dfd6acbd42e302d647d81117c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_106184_6band.npz": {
+  "bytes": 16680,
+  "sha256": "06d2a76514b14a7f2899f79b39f53d09cc0bb546a84d065d9ea0b6f4892302dd"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_107128_6band.npz": {
+  "bytes": 17507,
+  "sha256": "bd7e84da6590ad212c732ac3b23e6e980c029d48bc5ac282000f04b754b3d34c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_107185_6band.npz": {
+  "bytes": 16800,
+  "sha256": "711af2038d771f4d438929ff5f108c99fb3800d98d1ffe778a3d689551b1a303"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_111177_6band.npz": {
+  "bytes": 16275,
+  "sha256": "9f47d7d81b2cf828bc9d6c9dcd68a2c96ec501e7c94495c32e3998ec5e1cfd63"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_111184_6band.npz": {
+  "bytes": 16747,
+  "sha256": "47f694be88166827c8378dee23ef44a13880731f6f5d94841f8b0bec6dbaced7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_112170_6band.npz": {
+  "bytes": 16396,
+  "sha256": "435106c223e2f35d71d532e2b636bde02b40470650c8e615e4d22e6fa079d4b3"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_112184_6band.npz": {
+  "bytes": 16600,
+  "sha256": "71947f9af65f2691890a4a36b29704a0cc12dab8e51bb8b749f4f4f0d72eb0c4"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_113189_6band.npz": {
+  "bytes": 16878,
+  "sha256": "6c206652b69a8b59c36a1a2567833782187851a3ab20f1f145d9aaa87b3191ec"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_123156_6band.npz": {
+  "bytes": 16930,
+  "sha256": "9db772340356fa4cc582a9935863cd4f32f3382e6cdcccd7810cdd0d411d80ee"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_124155_6band.npz": {
+  "bytes": 17213,
+  "sha256": "6056b43abe674647845d181a5dcba51a1b6e2c7d5489d18e2d961768c1669369"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_126157_6band.npz": {
+  "bytes": 16640,
+  "sha256": "d06a22e0bee992f47a7eec5ea7dc89ea4de8fd74c39305f8f7ec6a6c728238de"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_126158_6band.npz": {
+  "bytes": 16998,
+  "sha256": "5661cadfb89c404b5b947083d6f0a09019ca7a737b7ee4dc28b34ca5d9cf1336"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_129183_6band.npz": {
+  "bytes": 16885,
+  "sha256": "ed89ed5691b6351611087157cf48ef1536a2e2d79db750e069132bb5781d4d40"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_129184_6band.npz": {
+  "bytes": 17029,
+  "sha256": "606167dde0eedb915e784c10d9ddf2354a206f65d8ded80cde336750ca63a59f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_163153_6band.npz": {
+  "bytes": 16638,
+  "sha256": "08a05fa1e5a4770d0a26f444c6b5884b39b7d8d456268156cbe1e5943813a245"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_185265_6band.npz": {
+  "bytes": 15599,
+  "sha256": "53e9d3d867dbbb30421d6ea764d197f1f901d05b290ae3331638eac426eec218"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_186264_6band.npz": {
+  "bytes": 15819,
+  "sha256": "83a3ffab1bb786e8c1ba0e89e722e9f3859bf462027740b36bf792ab157ff3e1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_186265_6band.npz": {
+  "bytes": 16038,
+  "sha256": "9241cf01b3528d6dc858aea05c0ef677f2cab4fbfa08f30ce57470ca8e3ed21a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_190207_6band.npz": {
+  "bytes": 16836,
+  "sha256": "b8faddcffb4df28d6f4d0688b92086a59bc8550c50a04ca55827f9d44c46c31e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_191207_6band.npz": {
+  "bytes": 16805,
+  "sha256": "59dcaf731ee839c64613ddfd365f2bc9148ff60a1f580d20cceddfc08d94534a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_192219_6band.npz": {
+  "bytes": 15341,
+  "sha256": "a75e81bca4acca227e1c794bdcc5122d31e33749a5d3ec9d0816a78e521c3ead"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_193219_6band.npz": {
+  "bytes": 14969,
+  "sha256": "da4e90e59576a44bf2dd6119f98ee1c5ee93abbcb04d5ddc3aea961c804fbb22"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_193220_6band.npz": {
+  "bytes": 14669,
+  "sha256": "7525ec339196270b2ec1cefe89f77be5960b11601a41880e092360187363bb0a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_193221_6band.npz": {
+  "bytes": 15095,
+  "sha256": "741fb990f38be377c4d64e3897e2c663234dfcecd4b9a2e34ce662f99feb54ae"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_193259_6band.npz": {
+  "bytes": 14884,
+  "sha256": "424fd0ff032638f443032ba13cff3d942f93e789549f3e537139a39c6711eb52"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_193260_6band.npz": {
+  "bytes": 14631,
+  "sha256": "decf8ef8b66bcf52ba7dc18b4a0e86a21a8d3d0602c32b2a2b8096c9adae20de"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_194219_6band.npz": {
+  "bytes": 14886,
+  "sha256": "b1ea2a80730e560c29652ac9f73fde5331ee4728fd5698fb9813ef8119a7a6bf"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_194220_6band.npz": {
+  "bytes": 14720,
+  "sha256": "4d452fb13debc84eb9206b997c1165c8f6b0a2afe06ad7fadc3abe71574627a7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_194227_6band.npz": {
+  "bytes": 14550,
+  "sha256": "6c5f3a4e301c88a92b943dc84c8d04c32cf09f5a7ec3849d12766bb56a8a0889"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_194259_6band.npz": {
+  "bytes": 14394,
+  "sha256": "ff462b8eafb615f53594f449512350b9850fb7cf07548e51b4714b77e3616712"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_194260_6band.npz": {
+  "bytes": 14279,
+  "sha256": "e9b43673470dfec8b85b50552ae2afa757a2d3f0f9e36e77895d2935427fe40c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_194261_6band.npz": {
+  "bytes": 14441,
+  "sha256": "676cade9963eda314ec3227ebeefbfdf0c8fb51455708948585ced6f13f306f5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_195219_6band.npz": {
+  "bytes": 15387,
+  "sha256": "0c9f5dea8a31e11f175ed9db0024c55ba1011d409201f99eb01a5be8ac6a3807"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_195227_6band.npz": {
+  "bytes": 14646,
+  "sha256": "4f837f11a78d4ac00a9109275069da69e04c086bd222751bda6c52bc0bbad19d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_195258_6band.npz": {
+  "bytes": 14118,
+  "sha256": "a2e7f23e53e5af2e8b09b12556a588bcaffd040adb96ad71ac201deab15cdeaa"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_195259_6band.npz": {
+  "bytes": 14211,
+  "sha256": "750e6d795b40005c04aef2bbdffbb76f04df54352d85404262d295b19c3d4a78"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_196258_6band.npz": {
+  "bytes": 13473,
+  "sha256": "2be93ed3b6cbe389ae57fd1b005f7af22726a6063585a5676de44717ef07a62d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_196259_6band.npz": {
+  "bytes": 13524,
+  "sha256": "afc188c3b6469698c1ebdba7a2bba0e54fcd5e72325042c78f9f8b1891185e6d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197248_6band.npz": {
+  "bytes": 14619,
+  "sha256": "8262c6969a182aebc7af37db7d634ded53647539553d996325833b660e7992c9"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197249_6band.npz": {
+  "bytes": 14402,
+  "sha256": "336b548f84ac5631ac06a6eee542c56653e13cecd2e013328ff64ad3f5123a2b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197250_6band.npz": {
+  "bytes": 14113,
+  "sha256": "7db84be3dcecc400b17f26b7aa818896b5dbd4dc18515ebd6a6cdf016b2d2cfb"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197251_6band.npz": {
+  "bytes": 14347,
+  "sha256": "ba92df3508363f9b27bc0e60b94b587f85616918939b9ed60b8ad8fd0fe9cc7f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197257_6band.npz": {
+  "bytes": 13304,
+  "sha256": "f7a70f7d49b527de9915ee8d4ac6a72c8ac731bd5c0464f54f66b49d8c249be2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197258_6band.npz": {
+  "bytes": 13369,
+  "sha256": "e6ad33e9d1ada3b2a5469db24795952e302845d3c7941c0a3a4f351613abc070"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197259_6band.npz": {
+  "bytes": 13385,
+  "sha256": "73cd3c42e826108f05c0f4092207e59002fe071e04b7c34c2a40bd58138ee698"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_197260_6band.npz": {
+  "bytes": 14159,
+  "sha256": "3cba02ff20774ae8fe84de940a2e65b1a35aee7098925eb332f1ee6642343ff6"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_198248_6band.npz": {
+  "bytes": 14880,
+  "sha256": "f0c700dd5dbcea13a42c2717965aa1c50171091c8e17fb432ebb33796d794c37"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_198249_6band.npz": {
+  "bytes": 14589,
+  "sha256": "512e83d484b9dfe8c50fc7d56b07d52e42de6b4ab33233efd8291ffee45dc489"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_198258_6band.npz": {
+  "bytes": 13929,
+  "sha256": "fb3c7cc0685adf1516a2dca9182c6bca15550728b108c2a408b525d9d1e79c52"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_198259_6band.npz": {
+  "bytes": 13984,
+  "sha256": "9acb03e4191ed072e996f668395654ddb2cd2c384f5870d577222ac2bcb89c4a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_198260_6band.npz": {
+  "bytes": 14789,
+  "sha256": "7c81b730a98899d1e03f8f3650aa3105d06bad5db44be63a4449690b85036dc1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_199248_6band.npz": {
+  "bytes": 14474,
+  "sha256": "3dfc8c8aaac8c4134dfa02aaac781823d7cabeb3a018d6fe35be5312834ddb8c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_199249_6band.npz": {
+  "bytes": 13890,
+  "sha256": "226fdfd545418735b3ec04a49627b23edc15975b1899ae4410771fa0a45886dd"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_199258_6band.npz": {
+  "bytes": 14292,
+  "sha256": "2e8084c4b216398e4982687f6a43d1064cb9ae888138f3362d2c00e936b8f8d1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_199259_6band.npz": {
+  "bytes": 14317,
+  "sha256": "41a858ba218ccc8ca4beff2d2802f0eec1a2f12052d9cfb5dd6602df63b58bb5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_200248_6band.npz": {
+  "bytes": 14688,
+  "sha256": "6e0e5c105253823629881eff2ec8e260adda41eb7a411433bd268a1c384dd101"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_200249_6band.npz": {
+  "bytes": 14101,
+  "sha256": "8a3b8e52e760050bc3ae30a052492a692cfdd145a734d7639c105f1e1f72a318"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_202261_6band.npz": {
+  "bytes": 16556,
+  "sha256": "065d5d935b0528b77774ce1675fab168c322d254260a9ab762f198d005efad77"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_203244_6band.npz": {
+  "bytes": 15370,
+  "sha256": "01cd8ac2887f7751382c7218f652cd17077c5437d716cc1302f2964c34134443"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_203262_6band.npz": {
+  "bytes": 15717,
+  "sha256": "f441bea0c09273ac7d04cd8712a699f57b77aca227c1046ca3861fa20431e25d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_204247_6band.npz": {
+  "bytes": 15581,
+  "sha256": "31824bf0aff6df93fef0aea0825f8205b759495fc64dc21c001ea5140041408c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_205262_6band.npz": {
+  "bytes": 15620,
+  "sha256": "839bfd47e2020d98c013745cbcb51151ab2c6773712e1b2eae99e38126318876"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_205263_6band.npz": {
+  "bytes": 15868,
+  "sha256": "2561511a2c61e7458605d5edc7b7ca6444e93fa72d052b6b60064e7150b29cbf"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_213248_6band.npz": {
+  "bytes": 14456,
+  "sha256": "5b3b9cb4224656e8ff96acf43c42ec1f9d437129c882fd89778451867bc5f0d2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_214248_6band.npz": {
+  "bytes": 15112,
+  "sha256": "452a03967239410464dfe670580beb68933952af0dc67dd70f60ecf41f7846b4"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_214249_6band.npz": {
+  "bytes": 15262,
+  "sha256": "b8670f6af378c6bb1a9853a85ec8fbc0c339a8980930f99f74f5264d29e4fd95"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_215244_6band.npz": {
+  "bytes": 15975,
+  "sha256": "1712d39c1e582ef117f80b9c7c79dc01150f16ac8445a38fccb3b569df6664ce"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_227185_6band.npz": {
+  "bytes": 17696,
+  "sha256": "fd78be80a43508da7456386fc65e30233195ad88c2c05c70f4477b246f282930"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_264160_6band.npz": {
+  "bytes": 16630,
+  "sha256": "5d104dbc575ec9d184a664375bb90cc9fabc663a01a68050df1ad102995ccd71"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_265160_6band.npz": {
+  "bytes": 16693,
+  "sha256": "43bc9f739a255a27911b474772c1c78bc4f063a113c69be12109f1f7e72bd4f8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_266160_6band.npz": {
+  "bytes": 16558,
+  "sha256": "a3244803ace5abb7266c4402b78c3cd561fecfc2e6fc663c5612d2fb0164eba7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_61218_6band.npz": {
+  "bytes": 17531,
+  "sha256": "839354d94770d71d23704d65a5b254ce4403bfbf03524674c513ed5637da0884"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_64281_6band.npz": {
+  "bytes": 15967,
+  "sha256": "a4ceb0cfe4e5e2e508511b88857f8933b12fbc0234c5dd8640861bc6d04b97ab"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_65281_6band.npz": {
+  "bytes": 15485,
+  "sha256": "331442691566d1fbc1247b751a30f7a434b2345a14b0d9ba64b029fa723c8f34"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_67185_6band.npz": {
+  "bytes": 16387,
+  "sha256": "478d1d8f65d366f8c255ec8e0724364ceb2d8996177a2d9022df43e3ccb180e8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_68184_6band.npz": {
+  "bytes": 16279,
+  "sha256": "5f648823ecd7f0a131ba1dd55865863b621f7fb08349a7e22917c63913ed0d4c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_68185_6band.npz": {
+  "bytes": 16255,
+  "sha256": "99d8c60d9797bb9c5b20be53dc34cbf07b8cd57bfab9b12ae4b46f75099849d7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_69207_6band.npz": {
+  "bytes": 17226,
+  "sha256": "1bf7465bfb55669e9a70f9c1f29215418d8d22c1112322e1cf2e066e2530e78c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_70197_6band.npz": {
+  "bytes": 16735,
+  "sha256": "008e3b224e4ec8d8ab32f978c978cd7cfea935575ee649dab54697cb330ef712"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_70198_6band.npz": {
+  "bytes": 16962,
+  "sha256": "95306557089c45be69098e1ec516ce32ecb15ee923ff05711fb0bbcc53e2432f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_70207_6band.npz": {
+  "bytes": 17000,
+  "sha256": "0b70ae252d5763177e47d6f1d906a3e2055039a665b8c7d68e6e77152aab4800"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_71197_6band.npz": {
+  "bytes": 16702,
+  "sha256": "5ef86c9a41f6b826fee7b722fd50d3aaa76f5ac15fa3d5bc3316f42b1f1ff74a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_71198_6band.npz": {
+  "bytes": 16655,
+  "sha256": "e5e3d450cdb5ab9d1b2c651968f13df7b62eef74f0e7ce3344ca1bd22778fa1d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_73259_6band.npz": {
+  "bytes": 15765,
+  "sha256": "c6744e94bbd8f030785ca93af1a3c21981ee5a7423d587e62882fda3dcdc1628"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_73260_6band.npz": {
+  "bytes": 15724,
+  "sha256": "74d851e95d7b5e5174eceaf6ccbf4e9e33a6a9b46c5230bf2533bcec2fce7698"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_73261_6band.npz": {
+  "bytes": 16048,
+  "sha256": "aaa5b1c8a2c52f1f656870add0afab56cc26627d9c32861e4b1b6b6a58aaede7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_73262_6band.npz": {
+  "bytes": 15937,
+  "sha256": "3b2c0669b97a018c09aa5388b05c56bc817769b8c46183413d291366f00a114e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_74260_6band.npz": {
+  "bytes": 16685,
+  "sha256": "3c3ae599fab1a582d818086ad35129f496031216abd96413c3cc67eeff0c787f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_74261_6band.npz": {
+  "bytes": 16790,
+  "sha256": "8aa299b9b5a443adc601851d912e63a9e13538de4a4ad6b567466dfd875ae8c8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_75196_6band.npz": {
+  "bytes": 16262,
+  "sha256": "bcf02509155c7b18fa661e44d037df080cba651201db48fa59163c82f6113e14"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_76194_6band.npz": {
+  "bytes": 15101,
+  "sha256": "9783d23504ea10b76e7163f35bf06bb3b10cf5abfb29cf0006be1f29f91e3d96"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_76195_6band.npz": {
+  "bytes": 14755,
+  "sha256": "552398784d522c2a2821441ea333b51373c3e294ec4902a2beb11472b48b2824"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_76196_6band.npz": {
+  "bytes": 15415,
+  "sha256": "70576034a9abf0d33b965ce9bfada69f27f270c7302b92432f7245ecc5445b07"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_76197_6band.npz": {
+  "bytes": 15959,
+  "sha256": "1eafea613c57313b197f51f2f07228e28209ac83de281099dcb4b43fa8712196"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_77169_6band.npz": {
+  "bytes": 16759,
+  "sha256": "be25213467e75429026d75af1f3f86a0dd40ad96855bc756f0f975b5f1950f79"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_84197_6band.npz": {
+  "bytes": 15830,
+  "sha256": "e4d2467ea20008c919a5bef6209a75ae8353926d92fbd8ac7be08d5d94587d8d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_84198_6band.npz": {
+  "bytes": 16182,
+  "sha256": "96c15e152dbd3811c3484f651bf4b59f1143cf8b7a2de7167d88beef940f5dbf"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_85197_6band.npz": {
+  "bytes": 15639,
+  "sha256": "58899c85c1136c57de4954fd52c5480da464d312fb2f95525b07e9f108dcfb13"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_85198_6band.npz": {
+  "bytes": 16151,
+  "sha256": "bde14fcb0dbeffbf05fbd0a23dec3e1dfda92ec9bcb91b5eec65e9c172276804"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_85247_6band.npz": {
+  "bytes": 16236,
+  "sha256": "0c5ca85de17cacaec9dd92e7b0ca23b455a1dac4488bd27833202fae45fb7e82"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_85248_6band.npz": {
+  "bytes": 15719,
+  "sha256": "d127511b9c727467dd44ddd752c03b1a4b2b63ca779a8c48aabeea4c75919906"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_85249_6band.npz": {
+  "bytes": 15706,
+  "sha256": "076c2abfc18ffc1ef4c0f1d0498fe6cede58a88668fe06b51e2410075390053c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86196_6band.npz": {
+  "bytes": 15551,
+  "sha256": "95d9e56d1128db211c4f70cca4139c2a9020d50fed6f107c93f5a8095190f547"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86197_6band.npz": {
+  "bytes": 15621,
+  "sha256": "a4a65724f310b3f9fce188b296fa6df3b8fc1ec6bc17287c15a824eacfd829a4"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86198_6band.npz": {
+  "bytes": 15814,
+  "sha256": "e081688ff080d9991b291f4f9b86a0681b5f307d4d366ebcb889d12eee333006"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86246_6band.npz": {
+  "bytes": 15993,
+  "sha256": "7dc2e1a46a951615b5bc25e45725caa12d20effe9ada35d71fd92d1b95b85fde"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86247_6band.npz": {
+  "bytes": 16315,
+  "sha256": "a448707f7a1662ea5a05ef4e0afb394766bcda90d94647bb3b4fc734d637b7e5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86248_6band.npz": {
+  "bytes": 15960,
+  "sha256": "ff45bcde184bd70239269e4130cdc73e2fa04a3c27fcbe7649a3d119f8aa3f0c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86249_6band.npz": {
+  "bytes": 15895,
+  "sha256": "6ce89d3c3e9e7abe807baa833b4c4dd7384749964b27b24fd413819e5ee46fa8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86250_6band.npz": {
+  "bytes": 15862,
+  "sha256": "91ea35b846a0a5d77ba14fe23ad9344dc0bd421da60f1657170b192a117e02bd"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_86255_6band.npz": {
+  "bytes": 15529,
+  "sha256": "5e58c502c4b991a647f97646f3d948e89560c985c4172a67c4366b3e1c56ecda"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87197_6band.npz": {
+  "bytes": 15697,
+  "sha256": "78f3f04c477289833c77f088174683391ed344b05e0b8cdfad074ea37f9df778"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87198_6band.npz": {
+  "bytes": 15621,
+  "sha256": "dbfe529f7266605214d0345b0a99153b31edf96ac838046814b9bd9b8b86b6a8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87224_6band.npz": {
+  "bytes": 16354,
+  "sha256": "6d42e57c2599aa0dce26f65ea254f7ece0f16c32fabf6125a2f0e969dd723c5b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87225_6band.npz": {
+  "bytes": 16489,
+  "sha256": "42f5426ddf088aa2f2367e7e65aec1c7e847667519abdc3472921484cb85a9b5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87242_6band.npz": {
+  "bytes": 16659,
+  "sha256": "e9b3abddec8a797e47662ad56c752d8a97b454d0263f6e08be8a88158aa6d1ee"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87243_6band.npz": {
+  "bytes": 16351,
+  "sha256": "29addb477c6e4421f28b12d4491cf186ef113f588fbe6b381ffec03cf7935d7a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87247_6band.npz": {
+  "bytes": 15858,
+  "sha256": "5a1e326d24fec36d2c66c72c00ecac4cc806eeb6709b9c09ac07a94eeb98a5f7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87248_6band.npz": {
+  "bytes": 15780,
+  "sha256": "b88b09bd52616ca0d04fe6e523adf01ba88484881b95c806aa4e5f1493704cd0"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87249_6band.npz": {
+  "bytes": 15674,
+  "sha256": "ae2db992bf8413fce78ae98f3a86193cfb9749b3ec1b434339355d9d7e918468"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_87250_6band.npz": {
+  "bytes": 16081,
+  "sha256": "e6dbcc1cd43e54e8eb82cab388c0de7c7388afdb061bc88c9fd1759ae2157050"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88225_6band.npz": {
+  "bytes": 16213,
+  "sha256": "eb3ede0e630092b6cb96d9d56e346a2092388dca1e973952c9d38ff998f9f4f5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88239_6band.npz": {
+  "bytes": 16157,
+  "sha256": "c3311542c605479111021c3977c2fc5a390cbee8a69f60deb6cb5d499a4c54df"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88242_6band.npz": {
+  "bytes": 16643,
+  "sha256": "6bd7c8a69ee32eac6b95946354adfd169e6ccdf9b12b52d9dbbfb14373ba49ea"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88243_6band.npz": {
+  "bytes": 15972,
+  "sha256": "3711ede238a102cd808b3e322608647f9aa7cc817eadd73170b495639823e8fd"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88246_6band.npz": {
+  "bytes": 15436,
+  "sha256": "f5fa9827b3aeb92524df7d923da0bf77e76f4f7201c30fee0508b15a643e91ea"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88247_6band.npz": {
+  "bytes": 15805,
+  "sha256": "751e4f40e810eb40a70f689094fc9d414408beb9ff83e7a44e6a35bc1febed0f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88248_6band.npz": {
+  "bytes": 15928,
+  "sha256": "077c05a0e7f0a475c55ced1a19f0952c1b1b3c90718876843036b783c8dfbd30"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88249_6band.npz": {
+  "bytes": 15797,
+  "sha256": "6c3bdd968be1a3788189fdc684354389ddf9d16045fdf6ea2b873690a59892c3"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_88250_6band.npz": {
+  "bytes": 15953,
+  "sha256": "bfe76b6586421f830feb54dd2d6a91d05f36b58a6099d2cbf0e548e15fede8bc"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_89229_6band.npz": {
+  "bytes": 16992,
+  "sha256": "b5f715af285244dccb4ac647c3e304ec3d741bf6ff6bf9ca8f099f012c7c9dc3"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_89243_6band.npz": {
+  "bytes": 16437,
+  "sha256": "6c2e91463ad6a6c69a389916eab649cd66e968f38965e6fae6756676213b0579"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_89246_6band.npz": {
+  "bytes": 15368,
+  "sha256": "c1940d25903d9b9d0ea6b265a27be54e6e3613012bbf1af01714cc07425cf3ee"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_89247_6band.npz": {
+  "bytes": 15714,
+  "sha256": "ef95c83cb387aa32c47423e71f5bb25a764a1526a0fdcf2bccaad78dfea89e77"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_89248_6band.npz": {
+  "bytes": 16037,
+  "sha256": "33423f08c5dba801c0e26e6e41b29d98f342dc78bf3d1a1319a15395f9e047e7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_90227_6band.npz": {
+  "bytes": 16445,
+  "sha256": "ecb72fb013c60fe7c7d80f4c15aee96a7be7727629df62d764c3089c0045bd4d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_90228_6band.npz": {
+  "bytes": 16457,
+  "sha256": "013c625c8996d30dd3a68587fcc0dafcd6483b6662df4dbb720c64f50ec12a0d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_90243_6band.npz": {
+  "bytes": 16838,
+  "sha256": "227492df1a27da680aee334ea7b86ec1082e57fb35cf98a2b23b48843921e7c8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_90246_6band.npz": {
+  "bytes": 15685,
+  "sha256": "0be16860657e1d44e78e10ddff1121b4f36bb02bff370a6ca2268ba95c476280"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_90247_6band.npz": {
+  "bytes": 16169,
+  "sha256": "e605aa1d85c98d78c8ce40751ecba9f53aa81de4b61b37899e04356438ae85e0"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_90248_6band.npz": {
+  "bytes": 16169,
+  "sha256": "a0319397309afb42ec203b81ecf124fc6b1925e041529d5965345285271ef906"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_91222_6band.npz": {
+  "bytes": 17403,
+  "sha256": "63741e46498bef70938c2435420ed68f5d0a7f8613711da46b1b770e7a968b8d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_91232_6band.npz": {
+  "bytes": 16586,
+  "sha256": "b0314fe0484dd0b6911348dbb330c03ac97c75c6e84547fba144be38d9086f75"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_91233_6band.npz": {
+  "bytes": 16353,
+  "sha256": "ecab229063b9162634bc8d7b0e2c74db624f670da5db9f69e6767d75746f4b6b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_91243_6band.npz": {
+  "bytes": 17037,
+  "sha256": "e24ad15b28e47179097925397f0d649b37e53a39cd496af7670c8fde7caecf53"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_91248_6band.npz": {
+  "bytes": 16476,
+  "sha256": "007e516e46d4f449be57b0b952fd7fac8325fa39b70d09d9fcfc0e9ace1d3dfa"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_92221_6band.npz": {
+  "bytes": 17364,
+  "sha256": "7c7fc43f5946c7ebb47503aa4e0d08b2213cc68b491340a785d71932e58db30c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_92232_6band.npz": {
+  "bytes": 16518,
+  "sha256": "de13e41652f961ec02adf6a033032f85f8b4f6582ef730439d13559dd5e4766b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_92237_6band.npz": {
+  "bytes": 16132,
+  "sha256": "a21948baa81b18ffae72f9a6ac4a1c6c23c5d8091ab7793ebc6323290ff0c514"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_92243_6band.npz": {
+  "bytes": 17148,
+  "sha256": "c4ca36e768611fcca94784d377b6997ab138084d61adfd2c4f2c74a3c1d8dbf3"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_94222_6band.npz": {
+  "bytes": 17969,
+  "sha256": "2948e9b318d6c82330ef0328265728628303c7a39d8e0ce2c9ef7b0989adb10a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_94235_6band.npz": {
+  "bytes": 16320,
+  "sha256": "91253a68888bff8a7082941bbddbc3a2a1ed93ddf3e0a823c225d8ff9fea85fa"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_94251_6band.npz": {
+  "bytes": 17042,
+  "sha256": "0b8208d35ec400f4b49d5cb999f754baa6b2df19549908ed5825c3b3e1f7d139"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_94252_6band.npz": {
+  "bytes": 16637,
+  "sha256": "bd94522a8f58102f87513b9628e81b994821e22de1c1e6d1dba303dac7f9f72a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_95220_6band.npz": {
+  "bytes": 17466,
+  "sha256": "cc883e21f46fcc53305d913435314b856dd8a95846d3bffd573b59596d61892c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_95221_6band.npz": {
+  "bytes": 17547,
+  "sha256": "7dd78f3e65a853cea1edba3c1673c942f39e6d7595145d23211b3e204d417461"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_95222_6band.npz": {
+  "bytes": 17913,
+  "sha256": "3610c1036f7e4a81261ba290fe2b0d05ca8d20e316ebd65bab084e4c7856d1b2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_95251_6band.npz": {
+  "bytes": 16976,
+  "sha256": "72afa50573d858fee140b75df00288fe72e361d083f321e6ce8b43493624a3b8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_95252_6band.npz": {
+  "bytes": 16384,
+  "sha256": "d0edd0c88036790429ae0173d8fa0aeffefc52e256523fb7f69c0628456938ed"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_96190_6band.npz": {
+  "bytes": 16855,
+  "sha256": "8ed349c1ff2a9bce7bbee983a762cfef0936d8e7ca30945b18ecc49887ad3f6b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_96221_6band.npz": {
+  "bytes": 17401,
+  "sha256": "ded1f4a86764af9dad9047a5a1145a938199693828b2087db5fea13a695f8352"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_96233_6band.npz": {
+  "bytes": 16638,
+  "sha256": "20ebeb693994edb6057beb4627da236ae251fbd4cb3cbeef96b8b6a04913a622"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_97190_6band.npz": {
+  "bytes": 16614,
+  "sha256": "b9ba212a24ce8f28c969a5170f72655d6720a6dc9a30a238a8863876460d88d7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_97236_6band.npz": {
+  "bytes": 16379,
+  "sha256": "a18467a748013e732bd03db5840af4cdcca4f10a6188b3909717a89ab21886b7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_98168_6band.npz": {
+  "bytes": 16978,
+  "sha256": "13e28a8c14ac88c7b2f3a2cec90517ea48daf609baacfe3aa2e76fc5f11aaad7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_98189_6band.npz": {
+  "bytes": 16181,
+  "sha256": "50a3442c517998d2bc4129bdb92060c1f5e6ff5a0686b2766f2b25b3abee848c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_98190_6band.npz": {
+  "bytes": 16652,
+  "sha256": "257132c3af83b03dac8344b3189d0def9ed7f7067afb4aec0f5f99a601286f01"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_98240_6band.npz": {
+  "bytes": 15894,
+  "sha256": "c023e499eaad32ffd0c8d266ab2f033642b524e0a9510883a0b923e42e257839"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_99188_6band.npz": {
+  "bytes": 15809,
+  "sha256": "c173efdd3f4a5766dd6087e433557a073b71f3587763a0d69e36740f3aaedbcf"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_99189_6band.npz": {
+  "bytes": 15854,
+  "sha256": "3d11b1d4c5b4119d42a3247dbb519bfdf15a73bc7e0d47f659401b6e82742d22"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_99190_6band.npz": {
+  "bytes": 16641,
+  "sha256": "f01207e673c79636adcddec6ec8e9e30527907c865ca24b03d31ea9398c71576"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_99240_6band.npz": {
+  "bytes": 15770,
+  "sha256": "5f84df027763b0fe0ef3127c0429828017f4939f5e77b6a92f8c940d1a6e7580"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/multispectral_6band_32x32/cell_99241_6band.npz": {
+  "bytes": 15526,
+  "sha256": "b834174c2705e36cae3add2d026948a4a28c49787ca5c1271fcb72875a2f777d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_100189_RGB.png": {
+  "bytes": 25281,
+  "sha256": "1aaf3534163b167c6dfde17b3bea3d29ccb7eab69af057b4b6a48573d12b50f6"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_100241_RGB.png": {
+  "bytes": 26232,
+  "sha256": "eb93b969ed51cb6957a6099cd618b85b425fd721145e7f78edaeb75480e54de6"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_101189_RGB.png": {
+  "bytes": 26291,
+  "sha256": "c7631f48c5d8727929f0b796abf0701585d6a8e0dac537155e7c0e09c20031a9"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_101231_RGB.png": {
+  "bytes": 33939,
+  "sha256": "1c698e744dbec2dbb61e1d05d6c39fccb9bb1ed2f9e4fbacfcc9651cdbfd1c56"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_102189_RGB.png": {
+  "bytes": 29431,
+  "sha256": "aed0c03986fb4e8f2ce19853281d7a57991e5a516502ca1c817dc60472756040"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_102216_RGB.png": {
+  "bytes": 36740,
+  "sha256": "1c64aba07a093eadd1af9aa783622d71a827cd571e314f00688f7d36b08e1f14"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_102224_RGB.png": {
+  "bytes": 25659,
+  "sha256": "aa6f249865ee8e794d74b85c3edb73126aaae6aed0fdcfb3b2b73eaeb41e0390"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_103127_RGB.png": {
+  "bytes": 30013,
+  "sha256": "4433e81142624ca4b0f70688ec61a2f781c5670d7ad7b24170481c20fd5f5162"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_103233_RGB.png": {
+  "bytes": 31140,
+  "sha256": "1c55bccab3719dd3509d045bf90b2ead3eec848adaccaf146ed29ae7efacc6c0"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_104237_RGB.png": {
+  "bytes": 36151,
+  "sha256": "a6767ff9ab7d4708364ce4308589776143f10ea055b7fc02b7eb0c70506e9482"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_106127_RGB.png": {
+  "bytes": 29692,
+  "sha256": "372fa61d68d7398f52227eb0496c4ea698942b34b06763c0a7c924f7b1c30216"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_106128_RGB.png": {
+  "bytes": 29992,
+  "sha256": "f0908b5f8a4c6aaff9863570f0d8f278b4e29fb7c4833aaa30e78dfcc92ba3fc"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_106184_RGB.png": {
+  "bytes": 26789,
+  "sha256": "398ffd69439fa6d2a89a00519d9c57e5c1ba1f3989dd3456a87609fcb57a8596"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_107128_RGB.png": {
+  "bytes": 29981,
+  "sha256": "6041f4c755d963ef95bd345d932300871365eff3749d55354f39898798317828"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_107185_RGB.png": {
+  "bytes": 28685,
+  "sha256": "a2eb7aa8d23189d8417c13e003bd1b9c3518bfa0ca2dc49b21f9183df9772db8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_111177_RGB.png": {
+  "bytes": 38647,
+  "sha256": "58251002e72b0aeee95a8146559ab12880b4d88291e6c54d1d0cd904a4c1d754"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_111184_RGB.png": {
+  "bytes": 29191,
+  "sha256": "f949d73978ce4c62bbfa49f185ca2bc793334c726cb13f8e3d617c0470b7c748"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_112170_RGB.png": {
+  "bytes": 37832,
+  "sha256": "38979aa74298baffad147ff9ecb80ff912536f20c934d36e3a30c6a705f3a81d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_112184_RGB.png": {
+  "bytes": 32422,
+  "sha256": "e055f6c70eba7eb67f85469d5544d2a851954c71bc1783c5e2cf363f93353f81"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_113189_RGB.png": {
+  "bytes": 34104,
+  "sha256": "2a28a972a38d0c54cdf2ca485f67ba082b30bfb8dd469edf7ab2460674af6c16"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_123156_RGB.png": {
+  "bytes": 28408,
+  "sha256": "7efa29e9a409489949211b0cc843392b216cb9895d883e8d792bb97530023a91"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_124155_RGB.png": {
+  "bytes": 29307,
+  "sha256": "a2c1cad117d62c2e87b254c0940cc33e5994cb61506f1c2ee5222a64a32a408e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_126157_RGB.png": {
+  "bytes": 23747,
+  "sha256": "ee034cf9e254aacaecce488540b457a690d0f28146f83414f07c9813fac1cb1e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_126158_RGB.png": {
+  "bytes": 22442,
+  "sha256": "878e8cfaca0a8b861f65c40bddb09c02c8424dc985c3d33d476b8e9ee1004b8d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_129183_RGB.png": {
+  "bytes": 38191,
+  "sha256": "74ea4d2a0db34ceb68546bbfa4eb398f2e9b8ff7e545b63e86890f3a43789755"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_129184_RGB.png": {
+  "bytes": 36916,
+  "sha256": "22ddc3fdaf6c95823467b5bdc9d4e7bcec5d2d18864cc6766559cc5dcea6a860"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_163153_RGB.png": {
+  "bytes": 41123,
+  "sha256": "8c9919bc13a02e637db2d41a76aaddaa8be8011ae8c5140d85bc70e030543e0d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_185265_RGB.png": {
+  "bytes": 22421,
+  "sha256": "f9128209a7d26d28610f49af60ce1467383ab11858ed6e04dbb04085ea6ff3f1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_186264_RGB.png": {
+  "bytes": 21117,
+  "sha256": "b5ec0195632acbd596b6d5e5cab71c607cee8b8eda785a854da850a44b543a16"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_186265_RGB.png": {
+  "bytes": 24216,
+  "sha256": "f853c663a62ad424d4b965523549a64724a17bb6cb2ab3e8d76320c880cd45e8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_190207_RGB.png": {
+  "bytes": 33215,
+  "sha256": "609ddf61d956cb81ea5a5faeac50922965aeb606821dffd71c9becff4e13497d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_191207_RGB.png": {
+  "bytes": 28248,
+  "sha256": "46cbb055e791fe31bbac31ea575fbc4507135598a07b4d7787e3cf4cc3d3904a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_192219_RGB.png": {
+  "bytes": 19371,
+  "sha256": "40f2fc437f3b4b91e581b0a0fe20b76113c6f7b93174b6b3e628988c7405925b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_193219_RGB.png": {
+  "bytes": 15803,
+  "sha256": "30373846a1ee1c09416144f96e33c27b2b03ffb91bd515d9286b75558f25cb9d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_193220_RGB.png": {
+  "bytes": 14067,
+  "sha256": "b83e8a1c2f6564f33fbab457548ae2562a2049b0fcd9bbff6e6362b9371be261"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_193221_RGB.png": {
+  "bytes": 13105,
+  "sha256": "adb0cfbf0746604dbee04047ad60d6474f2079229cf8726310f64781fb7910b6"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_193259_RGB.png": {
+  "bytes": 22948,
+  "sha256": "840e712de596da799d1bccfd9c40719b67b67f680336d2dc7d14c4dd3b4002c0"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_193260_RGB.png": {
+  "bytes": 22279,
+  "sha256": "d6eef52e2b2e7610b33ea5ff1fc88ddc0bc720c942e0ee2c9e8a4f2e6f14907d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_194219_RGB.png": {
+  "bytes": 16134,
+  "sha256": "107987624429b59e8862b7b9e28b09a1393ec1f1d0da60e0ef2e7f3d0e18e29c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_194220_RGB.png": {
+  "bytes": 15946,
+  "sha256": "1f670a1dd009ad5ad593a12d77cce9ca096cdec996cc342b8f83bc16d837c901"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_194227_RGB.png": {
+  "bytes": 18474,
+  "sha256": "2e4afbf0b483ba1bfa586a560f035080d3370dd38c9fef3ab12a01e7849a9495"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_194259_RGB.png": {
+  "bytes": 18396,
+  "sha256": "ced06366e9031877525dcb34f37111d37a195b66a8d3933320ed2e796107382b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_194260_RGB.png": {
+  "bytes": 17481,
+  "sha256": "824c7d90a4e3a5649ef8abf5f3d25429248b8809603c023ce9bfac76315429b2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_194261_RGB.png": {
+  "bytes": 18565,
+  "sha256": "3e08f7c7b467123c8db99feb44924788bb60a142b65811bf2ee05146ed9d3ff4"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_195219_RGB.png": {
+  "bytes": 15993,
+  "sha256": "18bee00994217e67ff9a09d5c729f86eb79956599b335e57cfb0c7035280c1ee"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_195227_RGB.png": {
+  "bytes": 20086,
+  "sha256": "f50eb8c4691ff759ddea17bb07b519d74e8a50c3d834d819991bd5d7d9afd3d2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_195258_RGB.png": {
+  "bytes": 16818,
+  "sha256": "d9d79769860c6ebc6b16e3eb6ecf62b441ddc95a23fc545fd344d7af4c90d9e8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_195259_RGB.png": {
+  "bytes": 15739,
+  "sha256": "8d5cf07862ee7c82bf15728b10bda67d9d81076c493b7b50415779c7f8f298fb"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_196258_RGB.png": {
+  "bytes": 12083,
+  "sha256": "962a5f9c90e1b6fcc483d73cee89e62a85a6cd9070b2032d34982e3247fd4308"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_196259_RGB.png": {
+  "bytes": 11666,
+  "sha256": "ae12c7273ede4e8c0288bffad719e32b0499328b29ee80ae62caa76a91921b38"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197248_RGB.png": {
+  "bytes": 17304,
+  "sha256": "8f870a93ac641ee031c7b95216407ecd2ad6bed39ff63b5fa5c6a0e2176d1c0e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197249_RGB.png": {
+  "bytes": 16007,
+  "sha256": "73ee6b2ab0b062ac25df76416c49267081bc314b303ccf40248d0989c0021045"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197250_RGB.png": {
+  "bytes": 13311,
+  "sha256": "3a364fd5936f0955778dec118cb2be4ec8fa17409c3cf756c05555d11c832018"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197251_RGB.png": {
+  "bytes": 16140,
+  "sha256": "ed194baa688acccbb3eb1587aa9e7e58655b523565d051a0c26bd679a7d75bac"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197257_RGB.png": {
+  "bytes": 9960,
+  "sha256": "c23373255c522fba05d28a5e7e507a73d78437d7bd9deebba4198930185db239"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197258_RGB.png": {
+  "bytes": 9774,
+  "sha256": "a4d1e67fb3fa65afccb09dc114e0f1e8d9180cde3d1e2878f579de8b7681447a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197259_RGB.png": {
+  "bytes": 8828,
+  "sha256": "45bbb2f4438f8fb21432c6c25f834687bd979f30d11cbd4ea5ab80fae081e796"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_197260_RGB.png": {
+  "bytes": 11151,
+  "sha256": "2c15fcbb3118ce9a11c128565d28d3fde0d85205ba673449e51729fb668ba711"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_198248_RGB.png": {
+  "bytes": 19594,
+  "sha256": "3f60d2202cf2f66b3910e22c9015b353c0962c4a53e51c3619a2e0ad6b355e41"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_198249_RGB.png": {
+  "bytes": 19311,
+  "sha256": "421aa6e344485076f758e85b9459e751a71be42c2d1ac930112f7819ba8698ad"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_198258_RGB.png": {
+  "bytes": 11332,
+  "sha256": "45a91bd306b77f11a64e2356d326de2f2105443a7df8aa561e6463e587e4c208"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_198259_RGB.png": {
+  "bytes": 10175,
+  "sha256": "2129fab846ac131d615a4cc7e50cde1b66cd90be7e70d84c2a062f2e08df0351"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_198260_RGB.png": {
+  "bytes": 15070,
+  "sha256": "8a80332ca639a0d1eb4249fd4c71ba3e5dbde922a57887281726112271ecbe26"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_199248_RGB.png": {
+  "bytes": 18072,
+  "sha256": "71b48710531a2547126f0a9b65654f55d7c36978d263c464125a32fffb3f3053"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_199249_RGB.png": {
+  "bytes": 17025,
+  "sha256": "8fdb5dcd42a75e341e481d37d00dbadaa259f945651d9ab1502ee327baf940a7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_199258_RGB.png": {
+  "bytes": 15324,
+  "sha256": "c5bdc0142647322966a4a69ec6f2adfd21149c76b84914cfbaa38c56c3fe6ad1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_199259_RGB.png": {
+  "bytes": 15496,
+  "sha256": "a3f8d2c1743b50b1c30c353468544f7b597f4b4774894c357c814f8085e6919d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_200248_RGB.png": {
+  "bytes": 19224,
+  "sha256": "7a35d79b513089e518b80c9d2054071adbb789a82bacf6081fe730d09f2d868c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_200249_RGB.png": {
+  "bytes": 18493,
+  "sha256": "df41bbc658af183902aa8e1178d51bdb62c2b5eb65fffe072d4465129f2a663a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_202261_RGB.png": {
+  "bytes": 28777,
+  "sha256": "47906801d8de501cc67304b8f21bc65329ef35eb13b7cc61b303c4f5633e377c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_203244_RGB.png": {
+  "bytes": 23388,
+  "sha256": "d837fe0d6e7227b661798e3a1202b2c266b0b3d22aeb7ce06bfa15b91becb20f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_203262_RGB.png": {
+  "bytes": 23620,
+  "sha256": "40c0a8a28c3ad22839105d276c36b9a1613c22395ecb2c7e1b500c02f56fd395"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_204247_RGB.png": {
+  "bytes": 25144,
+  "sha256": "d53157ab51e304e305766fae3eb18aa476d071d75f5b9c9b8ed31899f7796a02"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_205262_RGB.png": {
+  "bytes": 18305,
+  "sha256": "643fee911bba308e8d9ea3025de4c8d40fe6d7361070bc3ada974d7a1480f02d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_205263_RGB.png": {
+  "bytes": 20373,
+  "sha256": "314263830d4cff6727d9507b868da6bd7513be0b9f16fa569af6328921bc3e63"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_213248_RGB.png": {
+  "bytes": 17361,
+  "sha256": "4450d5d6802413ae18e6a7c8286e8a1f49de28f9096cff0141615f49ba27a9c2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_214248_RGB.png": {
+  "bytes": 15855,
+  "sha256": "29ab88495d124f09a08f95aa66284050f3720924e908822ee29e748e48808b03"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_214249_RGB.png": {
+  "bytes": 17531,
+  "sha256": "e9bca0e2c41f568b9661b2bd70761d8fbd58cd677ab3a8e739d48ced734fa950"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_215244_RGB.png": {
+  "bytes": 29892,
+  "sha256": "68afaab0a7fd1adccb0e2bc77df892a2ba11ffbf3db4a3878a9f7f0686491f7e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_227185_RGB.png": {
+  "bytes": 28564,
+  "sha256": "e0a9eda156d7018492dc1db090238e5420aa40636e2476af59e10db87d48aaa0"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_264160_RGB.png": {
+  "bytes": 16406,
+  "sha256": "6e2b62f3eeb771a4dcc4505619a8f32830cd02e19c70d00385d7819c656c19cd"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_265160_RGB.png": {
+  "bytes": 16150,
+  "sha256": "ed6de3f38780c4d90235290b2e8f28c03f6c6c92f83bc3493a02585f569cf256"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_266160_RGB.png": {
+  "bytes": 17379,
+  "sha256": "7bc1943803b206f04ebfa260dc2c67b926176aab91db60f7db622cf3e849cbd3"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_61218_RGB.png": {
+  "bytes": 35201,
+  "sha256": "93272e78cbd985b4f6e987c90024bd8f88c8f603f9284f20c66de244a7bc896c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_64281_RGB.png": {
+  "bytes": 31207,
+  "sha256": "fec8b8725259a8b068306a925a1cbdbc9ede8b1362b23cedd12755cf75f5dda1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_65281_RGB.png": {
+  "bytes": 28557,
+  "sha256": "13cfa2d94b382d476a2fb047a32d3b117e3042a5e9767f813036ce08665d6dc4"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_67185_RGB.png": {
+  "bytes": 20210,
+  "sha256": "96a8ed4421b193023e2263777d073623b1128bcf4a99102e100a035c8716fed1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_68184_RGB.png": {
+  "bytes": 21678,
+  "sha256": "1c7eb79142062875238afc82bc54d43d3c95894fba2bd5f8921592e44ea14c5b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_68185_RGB.png": {
+  "bytes": 19378,
+  "sha256": "0182ab15a8ab8577e700e6003d7e97dbaad73b95d4db35d92d36734d82a3dc6d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_69207_RGB.png": {
+  "bytes": 17558,
+  "sha256": "8ce57c16b75ffeac34591eb26be42a72b8f9a5240ee307bd8d7ff65dca2ea852"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_70197_RGB.png": {
+  "bytes": 20134,
+  "sha256": "da6638e59b8b35014580f462e6f659ae09c8cda77ff4b176868097567c097143"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_70198_RGB.png": {
+  "bytes": 18459,
+  "sha256": "908acfd687ce2d854a246a356d8596f9a73380553e05176807f0b44deabfd209"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_70207_RGB.png": {
+  "bytes": 15226,
+  "sha256": "06dc839f00c2b540f2b17bbdbbf8e2871d4f7390f6c17ebc4c832eb2adf2fd01"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_71197_RGB.png": {
+  "bytes": 21732,
+  "sha256": "fe96a2c651a4a0db36c5e31ca9555e3dfd2e324f61811e5c0deaa793356e586f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_71198_RGB.png": {
+  "bytes": 20526,
+  "sha256": "a84f405559a987087c9be31fde846cab463df9f4bb8597b021af5008b1758327"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_73259_RGB.png": {
+  "bytes": 22691,
+  "sha256": "79d531627b753a52f438eda40d348eb442fd68d7954f7e0b7719c8babaf40a63"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_73260_RGB.png": {
+  "bytes": 21724,
+  "sha256": "8b60ee69cf53e9b7bef31ddc32befb823c0ecc4afe3c0f1a4d7e88e7644c3530"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_73261_RGB.png": {
+  "bytes": 21093,
+  "sha256": "335a7930b4abb3d1c183025e97e1867055098dfba6192dfedb1eee2fa889e079"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_73262_RGB.png": {
+  "bytes": 21574,
+  "sha256": "3cd23acc5135ce8f801eec9d9460a27ef6ecba7441cbfe1e7759f98b5d8d9c28"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_74260_RGB.png": {
+  "bytes": 26497,
+  "sha256": "713a7e8c434cea47414adcdd0eeea35d1bd8e3760aeef9ab860617ac942e336e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_74261_RGB.png": {
+  "bytes": 22997,
+  "sha256": "087da5d2be0be01d04b44af135e45205eacda8b5dd9e9243d53df86243510edf"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_75196_RGB.png": {
+  "bytes": 19647,
+  "sha256": "c1a8ddd45f0fceda851dfef11b185b0fc178e40f1a28f4ccb767bf86fe4e3913"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_76194_RGB.png": {
+  "bytes": 15983,
+  "sha256": "4a0ab9386810d216575ef9f77dbbbc62a2e3b8649eda59af263e7453fbfe404e"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_76195_RGB.png": {
+  "bytes": 13109,
+  "sha256": "dea63cbdb135216a0e57d2a443525332d63e1711e7ea8afb94f8da747fea7358"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_76196_RGB.png": {
+  "bytes": 13990,
+  "sha256": "c1e81bd4c8d4583051949fa5e6cf19f1a91fc6d1cb3c1070eec4a19ce97539eb"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_76197_RGB.png": {
+  "bytes": 18205,
+  "sha256": "ac230148f37646d62910d6994aa36315814f00757efcd9356a2db38fee52eddc"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_77169_RGB.png": {
+  "bytes": 33632,
+  "sha256": "c7f0df90639b7dd820d81eb6fe3474534b21be0bbed4b5c7afdecfd3e82ca522"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_84197_RGB.png": {
+  "bytes": 20540,
+  "sha256": "afdf759ef495ec5d6786c809a6898275941926bfe781114449dbf1bc0811896a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_84198_RGB.png": {
+  "bytes": 17712,
+  "sha256": "81cbec839bb8634adcb03728766519472f89e0c4620256fc3232deedfcb0a1e3"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_85197_RGB.png": {
+  "bytes": 20634,
+  "sha256": "55d8bc5a97bfb4b37683ae6ebd6e7589aa954ba8645da42d4e186c96c03bc8d1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_85198_RGB.png": {
+  "bytes": 17256,
+  "sha256": "1ba4d4f2f96b0f43b3ec0507f7fdf423a8b596623343de0994bb4929b23eadf6"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_85247_RGB.png": {
+  "bytes": 30422,
+  "sha256": "132fcfdd87d5254c9961611095f641e87f5ccbe73344021d9e4c2b3301993e73"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_85248_RGB.png": {
+  "bytes": 27346,
+  "sha256": "ff4efb83691c14a25b247ceee85d2283fe0240516c355495721b2bae555cb167"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_85249_RGB.png": {
+  "bytes": 26079,
+  "sha256": "d6c27b2417888bef2aa1e5a2d912cfb39856bdb0efab16fa7932e16511e3706f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86196_RGB.png": {
+  "bytes": 27277,
+  "sha256": "3b5f3a4d8cc6c2ae6d83b035da55fd778386cfa202427505d18a0e7c7167b390"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86197_RGB.png": {
+  "bytes": 22226,
+  "sha256": "b71254a816e3bef9e088c43da0cde863fd73a358857297ff960350173c4bace8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86198_RGB.png": {
+  "bytes": 18542,
+  "sha256": "d08caa73f407670bc37b92ba178520fa974231827c0eeb9b02609fe1eae2def3"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86246_RGB.png": {
+  "bytes": 31069,
+  "sha256": "b3f4a39923edbc0aacc0413be4fb397d3baba3ac8faa4586bf461ec8d0cdf4bf"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86247_RGB.png": {
+  "bytes": 28319,
+  "sha256": "bca84c3247e06cb5e1cf08a15b3ea0cd1f8e92d38a78c054a4239e65e9e2096a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86248_RGB.png": {
+  "bytes": 26594,
+  "sha256": "35e857effe1ea5121e4db651efa1cd9bffb71ec8ebc842cf0730a89ed9756deb"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86249_RGB.png": {
+  "bytes": 24966,
+  "sha256": "8c3de0b71ad451c43b12401e1543afdbecefc453d29ec0bcdcf41d8ccece34db"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86250_RGB.png": {
+  "bytes": 24774,
+  "sha256": "d1e9c09db24ca42f917f2cfbe37d0df01e863214693298bfa57e3b0197ac28ee"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_86255_RGB.png": {
+  "bytes": 26680,
+  "sha256": "3ac6770ac86664c2a9083e134464997dd641dd7bd6a01ab765206be8f5ac071f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87197_RGB.png": {
+  "bytes": 25545,
+  "sha256": "faa3477552e25623bc4ea9d9f237df2d5f199f27bb7872b46d2eafeefba3c88d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87198_RGB.png": {
+  "bytes": 21736,
+  "sha256": "c5b9a7f8bc62c9dd964876589c92005ddc8f5cfdbd7479cef610f522afe2f65d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87224_RGB.png": {
+  "bytes": 32931,
+  "sha256": "9e30bbb75c4f0d219deafcf6100f523dd007498561851a2371056e43c087daf1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87225_RGB.png": {
+  "bytes": 30688,
+  "sha256": "b71c07f1a15cb7e1a219c863ded55b321b07f92f01def47b5f508dce7e734c83"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87242_RGB.png": {
+  "bytes": 31359,
+  "sha256": "6f8d3b78144079aa01ac256201d2f8911cd376431b28f6ccbb0a39d189dea0dd"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87243_RGB.png": {
+  "bytes": 28423,
+  "sha256": "c2e7882e98cc63bb27ae709510000035c0b97d1f1066c1622ef7da90b3444bf8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87247_RGB.png": {
+  "bytes": 26546,
+  "sha256": "0d2b52e8de6d771fa66f400c44adf495befa94d0e86ec7fd1d81c32292200ba9"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87248_RGB.png": {
+  "bytes": 26405,
+  "sha256": "647aa56a7008663a642abce8b91a54a0c21e78081d2075f23a82ca689a11b658"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87249_RGB.png": {
+  "bytes": 24958,
+  "sha256": "92a592264c6a9ffedec55fdbecda712b54c0393f532592c35f33bef3cfa04d19"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_87250_RGB.png": {
+  "bytes": 26307,
+  "sha256": "24b2f7961aaa0232438bccca9dbe08062ff47309a80b1295875fbb1341bd2644"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88225_RGB.png": {
+  "bytes": 31838,
+  "sha256": "dc95b14b5ca51269f87ca0fb9f6f791f816aeab5e51eb5f9aa66af49048a9078"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88239_RGB.png": {
+  "bytes": 27805,
+  "sha256": "b24f21578ee12eec51530f98e8d9f170e5ad868e505ed7697833fd51e9f6fb14"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88242_RGB.png": {
+  "bytes": 25442,
+  "sha256": "ed2f9a975dbeb3a844e8aa8577fd5544d764b1d3130729a1bb5b5cc642145ed5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88243_RGB.png": {
+  "bytes": 22633,
+  "sha256": "8be3fdaea3e1439e5f4a4e4aa01801b0bf0b1d9d01699362c236b27266f1d817"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88246_RGB.png": {
+  "bytes": 26469,
+  "sha256": "545f9d016509ff9c00b340af24ba245f9bc32dd4c9682a7a3e89362ebbce580d"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88247_RGB.png": {
+  "bytes": 27249,
+  "sha256": "61fea3599a621edcfda50be2af7e07d1e6b3fadfa017ada76522b560e28045f8"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88248_RGB.png": {
+  "bytes": 28303,
+  "sha256": "4259d3c3ee3faf295e5c55a1b2b6d22346f407b2b9bf334c3a5c9358c7da7365"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88249_RGB.png": {
+  "bytes": 26927,
+  "sha256": "6a2045acdc4bd5908c86367bef591428484e47e11a31250177ecfdd839fa322a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_88250_RGB.png": {
+  "bytes": 27458,
+  "sha256": "010dbdb4199b7e4ae2036e3aef7d492de1d72a49714a93f68e871aee446785ef"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_89229_RGB.png": {
+  "bytes": 39334,
+  "sha256": "f1a74da2bba6c51e60c4188aaa0a0f3dd02d79aa653e89ddcb124e9dab734ec5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_89243_RGB.png": {
+  "bytes": 17503,
+  "sha256": "da9a2104fa6da97321d70b3d125e9efb32b3732adb41e73c4eeabbf6e84ec381"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_89246_RGB.png": {
+  "bytes": 24787,
+  "sha256": "ecccba14556072a9beb5d62591da9a9c8d6d2c4194ad672580c1b2b386b38f36"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_89247_RGB.png": {
+  "bytes": 26815,
+  "sha256": "9e23453001ba22904763104f8380cab106985415821c18c2f0c64c9a5c0b07e2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_89248_RGB.png": {
+  "bytes": 28558,
+  "sha256": "b8bb02f65ab63f92b4735c61ed3f82519ca34f475afd875aec8dff3fe05d2e15"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_90227_RGB.png": {
+  "bytes": 35393,
+  "sha256": "38ff592862b25420210dec3b7bb213baf5ce1878efe9bf8e4d4905602cedf060"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_90228_RGB.png": {
+  "bytes": 35869,
+  "sha256": "4aa5aff1d85167be43215ae48fc8515cb5765fd4451a6e920e216c61e447710c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_90243_RGB.png": {
+  "bytes": 17050,
+  "sha256": "f9b04497c758c5cf8750e739cfd6d0112efbb37b314d7b34199c0a96f51e9015"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_90246_RGB.png": {
+  "bytes": 23110,
+  "sha256": "c3cecff813389ad62eef09022406e9543d3ff0aeb5f4e68b4bded01ac741bdad"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_90247_RGB.png": {
+  "bytes": 26408,
+  "sha256": "6d89aadc81b3ac62cafcef050ba9e67a81f7a2af919863afefa7cfeda77a775b"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_90248_RGB.png": {
+  "bytes": 27620,
+  "sha256": "091e12d04a4fda9ea51c21092e53aadd3fda26b6226c2bfa0f405c4a6b4f7945"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_91222_RGB.png": {
+  "bytes": 37493,
+  "sha256": "85004b341a875d146d55f01cff5d4c54fa3d771a43661e5e5d2bfbcb5d9cdc8a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_91232_RGB.png": {
+  "bytes": 36458,
+  "sha256": "cedea7742a5e7b2dddd84c7e045a1b651e2420e05245e4125e345ffbed38a045"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_91233_RGB.png": {
+  "bytes": 32430,
+  "sha256": "ea58047926cd85b944152f1f1899eff3ebd8236a0a2bd25f21f5b0a00b593f57"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_91243_RGB.png": {
+  "bytes": 19248,
+  "sha256": "3f9d41fb43ffd5c47bf2925a69d546086deaa24b0214010fab13e8a0bc56e9b1"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_91248_RGB.png": {
+  "bytes": 26926,
+  "sha256": "f34fe5ac781ff433c99a263e196a39dd9ab3b30c3a1aa609618681cc66ee858c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_92221_RGB.png": {
+  "bytes": 35346,
+  "sha256": "61345f6ecaaa9715054643a906bf89a3f04197c264575a34b911bd7c80fb2ece"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_92232_RGB.png": {
+  "bytes": 37172,
+  "sha256": "1a264748384fcf6ca66b47b2fa21eb816f94f8cff92adf7cc2254bd3fd2eb234"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_92237_RGB.png": {
+  "bytes": 36262,
+  "sha256": "3019db546d8755fa63f9042d41f5a290fb3d5b15d642708f93bedea4fdd7e9f4"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_92243_RGB.png": {
+  "bytes": 26477,
+  "sha256": "8d2d709d1de80caa36cc08a0e718759d3760ea4b1100b0cd9b1bcfe5d548774c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_94222_RGB.png": {
+  "bytes": 35348,
+  "sha256": "129740c5711f3026fb865c5e2554450395079ab6ad03d135d40c61ade2b7c912"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_94235_RGB.png": {
+  "bytes": 35069,
+  "sha256": "9d9092291b53046c30e5114e94140e80e5458df06a5bb8d0fcf98e256770b140"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_94251_RGB.png": {
+  "bytes": 27171,
+  "sha256": "ce48a1bd80e45dff3dbefe04272982a59d3ed6a9bf91f0419507bfe869a3feee"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_94252_RGB.png": {
+  "bytes": 29107,
+  "sha256": "f4798153d1de8e0b26c2a0981d5a7f7df1608ea9a20c122ad4287bac506d639f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_95220_RGB.png": {
+  "bytes": 35512,
+  "sha256": "343e2e21d4aa7bc472745ec128b80dea4b6d2e1e9544cd865fb22cc961199822"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_95221_RGB.png": {
+  "bytes": 35854,
+  "sha256": "690cf0193aa55ff21259b2e5a09f2739ee0d786ea3d16af476c1ae2ab73198dc"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_95222_RGB.png": {
+  "bytes": 35658,
+  "sha256": "1ce74a875b4c97ec31891230dfa842345a92652c50ca4591db4befac87f97dbe"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_95251_RGB.png": {
+  "bytes": 25273,
+  "sha256": "5f2ebd33fb9f2cd9830b19ccbee7531e9e1144ea8b686733035817713f59102a"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_95252_RGB.png": {
+  "bytes": 25948,
+  "sha256": "79913005e1751ef174cd45cf89386dacfc3d189a6d5d7595bdc3145cd55ddbb2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_96190_RGB.png": {
+  "bytes": 28644,
+  "sha256": "8f038eb5950aec0427507c1ceed8325b64ec750cd04f0b666005edec72ba5312"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_96221_RGB.png": {
+  "bytes": 36032,
+  "sha256": "39cfce7eba1af871e55d486a1bbea647fac8dfb7a58fc927e487a4acd7c215dd"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_96233_RGB.png": {
+  "bytes": 33414,
+  "sha256": "1b7dd8742a9fc3391bbc33d3b0034f3031c7117f2431ec7a3f1a96c31d3dfd14"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_97190_RGB.png": {
+  "bytes": 23678,
+  "sha256": "b48391cb29ed6f36feb8a68381ef7e4767efe9fddfb1da9cfe477eb092cc52b7"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_97236_RGB.png": {
+  "bytes": 35903,
+  "sha256": "19bf50ca5c4ac793bbe111d28c8a3fb5cc0274efb9836b4692f483d276c424f5"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_98168_RGB.png": {
+  "bytes": 31551,
+  "sha256": "0da7752f13130659f483ffdb584a34a776f76693b2679ef2abaf127fc3a25c89"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_98189_RGB.png": {
+  "bytes": 26007,
+  "sha256": "f01fd65b616d84408be3b558908830be1ddcc6e15f68e73c34db7fa17a88f77f"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_98190_RGB.png": {
+  "bytes": 20269,
+  "sha256": "7922583eaa6c805a8f24ddeee84193468d7534f20093174206b5be57f65f297c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_98240_RGB.png": {
+  "bytes": 26347,
+  "sha256": "0ada59d071a3bf9d68990fd1adc990c5abf1d33b2970e8e3252e9a35ed3c6498"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_99188_RGB.png": {
+  "bytes": 29722,
+  "sha256": "a6a9973affc1c132466d5ab684d1e485c4c5b9f4af8853bef77479076ff7b37c"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_99189_RGB.png": {
+  "bytes": 24677,
+  "sha256": "9254c904265dc7bbdb8278ffa020f1b3092d04a9b2387d03489669a8975f26e2"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_99190_RGB.png": {
+  "bytes": 19447,
+  "sha256": "8a524243c329497c7cb0c78396e1fb5e3eb8e636ec80dc9a1635a719fccb9730"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_99240_RGB.png": {
+  "bytes": 25723,
+  "sha256": "e097bcf14a659a446a1fb5c804a65f69517e89ce5239415800d2668d11b901f4"
+ },
+ "data/imagery/Targeted_Imagery_2026/operational_patches/rgb_224x224/cell_99241_RGB.png": {
+  "bytes": 26757,
+  "sha256": "a03b04fc017ac0d17e4cda35a2f3bf3327600cdf6bcc96e997f8b9fef8f0f058"
+ },
+ "data/imagery/pilot_package/dynamic_world/DynamicWorld_Pilot10.csv": {
+  "bytes": 6714,
+  "sha256": "5c77a6322a19cec00c0cd4e712fca9907463c7c2e0af23738dfb3609a541558a"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_104028_6band.npz": {
+  "bytes": 14874,
+  "sha256": "e8f871dcffba6299530c60920a218cc08448922c85226311f9041fe49b06bfdc"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_106020_6band.npz": {
+  "bytes": 15608,
+  "sha256": "cd6bc15b90defb43c6469278f6f228be9142284985c680c895da2780c18ab537"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_107260_6band.npz": {
+  "bytes": 16592,
+  "sha256": "638f4686cf9fd935e7a98194074e75e37ab397be26f93f6e68b8dcd438be7651"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_143189_6band.npz": {
+  "bytes": 16187,
+  "sha256": "6d31968ef56b9b6b1c7ba3506c5d08ec70ad2d27e0789ecdcea21705365db064"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_160268_6band.npz": {
+  "bytes": 16736,
+  "sha256": "7077bae654dfc599e5dd6cf520fbfe1afb9cc9504c4fef8b8d370b7aca9fe6b4"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_256170_6band.npz": {
+  "bytes": 17922,
+  "sha256": "ce5dc4a3e5d0461600b974dd400e9f62168cda062199373bcae739d2c296efb7"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_48088_6band.npz": {
+  "bytes": 17147,
+  "sha256": "508826ae905c12286c8189b283e562f5be33b0b4551ae7e38af8f8996c8d2c3e"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_63289_6band.npz": {
+  "bytes": 16672,
+  "sha256": "881ecdac02097765b481e235188f71fcd3bddaedcfbd5d6e6d40f0fa80031e05"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_76251_6band.npz": {
+  "bytes": 16679,
+  "sha256": "3b927aea95cc4cff1ca459b217fd7abde52044a7ea28d9414218911af467d5b4"
+ },
+ "data/imagery/pilot_package/multispectral_6band_32x32/cell_99018_6band.npz": {
+  "bytes": 15804,
+  "sha256": "ada7904a4279539583c3a7c4547072a3c6ba5f4b0aefcd407c343ccd815b592f"
+ },
+ "data/large/Amman_Sentinel2_6Bands_2025_v2.tif": {
+  "bytes": 97019154,
+  "sha256": "9ae20d204ae8aab4ac2e181cdd153ef94e6ab6057da58f0fa14ce315f31b8637",
+  "in_git": false
+ },
+ "data/large/DynamicWorld_Amman_CityWide.tif": {
+  "bytes": 513984759,
+  "sha256": "75d72c95e879480488d2a9e2c16c094eda6e0bda025f93e2179b400fa8fc8172",
+  "in_git": false
+ },
+ "heat_engine/backend/app.py": {
+  "bytes": 16610,
+  "sha256": "50effe2b149656c9a21f24942907982ea13eb7cbb952b16866ff1f611852a144"
+ },
+ "heat_engine/backend/engine.py": {
+  "bytes": 155551,
+  "sha256": "a3c4f654b75ead5e74a6a964c26be1fa85bf7591c714497eda509c7b22be03cb"
+ },
+ "heat_engine/backend_inputs/data/Final_Baseline_LST_Predictions.csv": {
+  "bytes": 5315547,
+  "sha256": "448fff0f8b0d6a231ba3b534a7317a1c21923dc9388c8667a96bf6eb79ffc3c0"
+ },
+ "heat_engine/backend_inputs/data/Phase4_Extended_Dataset.csv": {
+  "bytes": 12959895,
+  "sha256": "68bfac7222249cdcc2ef767b8ec0d1e09e6b27acfa052b4f1101621c24e8e467"
+ },
+ "heat_engine/backend_inputs/model/Final_Model_Card.txt": {
+  "bytes": 2301,
+  "sha256": "d4c8a6e934259a013e5cb84b87f83fe2282f7498d4a35547dcf4136814086b44"
+ },
+ "heat_engine/backend_inputs/model/Final_Model_Metadata.json": {
+  "bytes": 2796,
+  "sha256": "fa36c797a696ef45108c6b1e1899e17bc845f808d238c01d9b8301359c9b2a88"
+ },
+ "heat_engine/backend_inputs/model/Final_Predictor_Order.txt": {
+  "bytes": 148,
+  "sha256": "72d5e618be334b2b5d9a0e1cd262c685b39ceed2c51ba53f290c1779f2d45d3d"
+ },
+ "heat_engine/backend_inputs/model/Final_Residual_Trend_Coefficients.csv": {
+  "bytes": 389,
+  "sha256": "18c3c010bcbc88174c890157d079b4c848f7c1c727a7b7055b7a7013bbd08388"
+ },
+ "heat_engine/backend_inputs/model/final_xgboost_model.json": {
+  "bytes": 3440698,
+  "sha256": "8d40aa129dbfb63a5c8be90bceabced2644a51a085344ba3649100a8df8f2352"
+ },
+ "heat_engine/backend_inputs/scenario_reference/Corrected_Multivariate_Support.csv": {
+  "bytes": 2990,
+  "sha256": "c40e33f901df249effceead899230736377b89746e75ea74070fb45b0c3619b4"
+ },
+ "heat_engine/backend_inputs/scenario_reference/Nonmonotonic_Response_Diagnostics.csv": {
+  "bytes": 2268,
+  "sha256": "ea828291299a1c20e1ad0a4a3ca5c55fd345e3216b332392629d0cb5a445374f"
+ },
+ "heat_engine/backend_inputs/scenario_reference/Refined_Greening_Scenario_Results.csv": {
+  "bytes": 21505465,
+  "sha256": "39d100cd58d300f1df5becda2aa7dd2ddee75fefe9953fcd19d13ae007a4c7c2"
+ },
+ "heat_engine/backend_inputs/scenario_reference/Refined_Greening_Summary.csv": {
+  "bytes": 2680,
+  "sha256": "5f1011554c46b6c4d04fa24def7a9efd523faa9a733fb237b69db47f44a52e4d"
+ },
+ "heat_engine/backend_inputs/scenario_reference/Refined_Scenario_Config.json": {
+  "bytes": 3395,
+  "sha256": "0bee83df2dfd99b2ba3502290ddde70ae0eaf2b1de935522b61636f74f7b6a40"
+ },
+ "heat_engine/backend_inputs/scenario_reference/Urban_Greening_Eligibility.csv": {
+  "bytes": 5845913,
+  "sha256": "658a43e0fea9d8451b5d673b4280d3eea9137eed2f7a0e88932c1d28fad39b37"
+ },
+ "heat_engine/data/pavement_fraction_by_cell.csv": {
+  "bytes": 1398748,
+  "sha256": "32c5f6d7b141dfe6e240c1d0507ea2081582011162e001c6fe40311781e76306"
+ },
+ "heat_engine/data/population_by_cell.csv": {
+  "bytes": 1697287,
+  "sha256": "551275b7c0d956c52cbbcf78cbbe71ff9d33a7f3e9517363e14ef6fdee3e265b"
+ },
+ "heat_engine/data/roof_fraction_by_cell.csv": {
+  "bytes": 2077237,
+  "sha256": "43ff20f81ebb097ee37cc058284a9b5332e7a38c66280dae94d356f28aa49802"
+ },
+ "heat_engine/dist/assets/baseline_lst.geojson": {
+  "bytes": 12164776,
+  "sha256": "d78996a5e1b68c6c8231d4bb86da0096af1a2775ca81bb8dd62d0a332d66908f"
+ },
+ "models/cnn/run_metadata_20261217_170718.json": {
+  "bytes": 3380,
+  "sha256": "6a65941e085a3690c27f2a55a978f95817f562436712f0551a2b5ac976e78db7"
+ },
+ "models/cnn/test_confusion_six_band.csv": {
+  "bytes": 84,
+  "sha256": "49de2dccb7d3cfe58a89276f55fa602accf394e7d405f2ac69cac1b1113ba3bc"
+ },
+ "models/cnn/test_metrics.csv": {
+  "bytes": 312,
+  "sha256": "1ea569a90462fa1c61ddf6b7341173ec34e8906ffbe96a4b17a9e7ca72c47be7"
+ },
+ "models/cnn/urbansense_cnn_six_band_20261217_170718.pt": {
+  "bytes": 1179121,
+  "sha256": "9a578fd81637960d1fe611ae08a4813df5c4b9294a81019fc87911084f822dae"
+ },
+ "models/cnn/validation_metrics.csv": {
+  "bytes": 302,
+  "sha256": "065d94e6c3c17a98929cfe412ac2c4770b0caa75df6d0a1b7f34b5d6ab9f2e68"
+ },
+ "traffic_model/Sumo_Latest_Update/api_validation_report.json": {
+  "bytes": 1459,
+  "sha256": "6e16cd28af5619a326b0e0766e56254d00ed79426ef4ef64335de234d891adb9"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary.json": {
+  "bytes": 510,
+  "sha256": "8277e2204822edd25e950583aad1565ca38c3c8af89ab9aae0ccb3e968433aaf"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary_accident.json": {
+  "bytes": 509,
+  "sha256": "f1cd052925834e2463b9cf027edf2794543854ff6ade8122bcdbb59a65c737ea"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary_brt_priority.json": {
+  "bytes": 716,
+  "sha256": "06c23676a7889a59593addf1ec9b8d545539b937dabbeba6c1d8a3120cbe527e"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary_closure.json": {
+  "bytes": 364,
+  "sha256": "561ff80848a2e078c54d5ea6f38dbc0171be37a2e0fa597811fc5d424313fc1e"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary_divergence.json": {
+  "bytes": 334,
+  "sha256": "263ab0d61e85216e0d80fa8064cc98a1228a05a90feb8987e13359a05e0f940a"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary_fire.json": {
+  "bytes": 430,
+  "sha256": "1ccce3aec8030e0205e75dc4eb928d5116078fd5aa55d6e13d671bda2962d203"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary_flood.json": {
+  "bytes": 427,
+  "sha256": "7ba0f900d32f82712b13425a3e37712af3052382e2d260cbeb63f408a5a4bf08"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_summary_future_demand.json": {
+  "bytes": 385,
+  "sha256": "f8ee07eec2492f5bbe9bfdd707f72446c1475aa920dc785a40df4327780e8ef8"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry.csv": {
+  "bytes": 1082,
+  "sha256": "08793408a3a1d37800f21ff270e4702821d659cec0d9cb3d23cfcda9999f6d79"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry_accident.csv": {
+  "bytes": 2655,
+  "sha256": "6f1b8f7bae34dd67934dd68922bceacde82fc9289b508ed67bdce3eb3bb5541e"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry_brt_priority.csv": {
+  "bytes": 3242,
+  "sha256": "eb90c085aa5e18af2bb0262628231564112558822c2341f3f65e92e5fe1dedf4"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry_closure.csv": {
+  "bytes": 2607,
+  "sha256": "1566f50790088428b9b80388a129ee701bf1b5381fc829fbb4981ddbc7794b73"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry_divergence.csv": {
+  "bytes": 775,
+  "sha256": "8c8ecee35abf1391c570eb895fbcb3f4118186554560b7c0d1e3e6459f66f8e1"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry_fire.csv": {
+  "bytes": 2627,
+  "sha256": "cd86c21447c625c7b14f96b32d3eba4f9ddb80aab0309ca0eff87e6c7d831910"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry_flood.csv": {
+  "bytes": 2656,
+  "sha256": "591ec0b27b008bb60e4989da03c0254e842e0242784bcd8843aa1da5110f289e"
+ },
+ "traffic_model/Sumo_Latest_Update/traffic_telemetry_future_demand.csv": {
+  "bytes": 2369,
+  "sha256": "b3ac59e0a99834d75cb819e3b503df167772fc817b63b2869f24bbac88a569d6"
+ },
+ "traffic_model/traffic_summary.json": {
+  "bytes": 510,
+  "sha256": "8277e2204822edd25e950583aad1565ca38c3c8af89ab9aae0ccb3e968433aaf"
+ },
+ "traffic_model/traffic_telemetry.csv": {
+  "bytes": 1082,
+  "sha256": "08793408a3a1d37800f21ff270e4702821d659cec0d9cb3d23cfcda9999f6d79"
+ }
+}

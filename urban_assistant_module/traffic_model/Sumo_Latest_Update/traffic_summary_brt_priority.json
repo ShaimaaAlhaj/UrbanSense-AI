@@ -1,0 +1,21 @@
+{
+    "scenario": "BRT_Signal_Priority_TSP",
+    "corridor": "Queen Rania Al-Abdullah Street",
+    "description": "Green light extension and priority preemption for BRT buses at major intersections",
+    "duration_seconds": 7200,
+    "results": {
+        "brt_buses": {
+            "average_speed_kmh": 38.39,
+            "average_waiting_time_sec": 0.0,
+            "service_punctuality_increase_percent": 34.5
+        },
+        "private_passenger_cars": {
+            "average_speed_kmh": 33.24,
+            "average_waiting_time_sec": 0.94
+        },
+        "socio_demographic_benefit": {
+            "brt_catchment_population": 29952,
+            "estimated_daily_commuters_benefiting": 12500
+        }
+    }
+}

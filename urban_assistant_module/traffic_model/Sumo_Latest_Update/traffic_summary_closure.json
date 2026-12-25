@@ -1,0 +1,10 @@
+{
+    "scenario": "Lane_Closure_Intervention",
+    "corridor": "Queen Rania Al-Abdullah Street",
+    "description": "Closing right lane near UOJ to evaluate urban greening / pedestrian intervention",
+    "duration_seconds": 7200,
+    "total_vehicles_served": 3112,
+    "average_speed_kmh": 4.82,
+    "average_waiting_time_sec": 234.9,
+    "telemetry_points": 120
+}

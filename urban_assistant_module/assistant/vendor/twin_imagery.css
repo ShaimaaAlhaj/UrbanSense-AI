@@ -1,0 +1,51 @@
+/* Phase 11C - chat imagery cards + the enlarged viewer. Twin palette, RTL. */
+.uimg-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.uimg{flex:1 1 230px;max-width:300px;border:1px solid rgba(30,107,92,.18);border-radius:14px;
+  overflow:hidden;background:#fff;box-shadow:0 3px 12px rgba(25,34,24,.07)}
+.uimg-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;
+  padding:8px 11px 6px;font-size:13.5px;color:#17372c}
+.uimg-head b{font-weight:650}
+.uimg-id{font-size:10.5px;color:#8a9b90;font-variant-numeric:tabular-nums}
+.uimg-tabs{display:flex;gap:4px;padding:0 9px 7px}
+.uimg-tabs button{flex:1;font:inherit;font-size:11.5px;padding:4px 6px;border-radius:999px;
+  cursor:pointer;border:1px solid rgba(30,107,92,.22);background:#fff;color:#1E6B5C}
+.uimg-tabs button.on{background:#1E6B5C;color:#fff;border-color:#1E6B5C}
+.uimg-body{position:relative;background:#eef3ee}
+.uimg-map{height:168px;width:100%}
+.uimg-sci img{display:block;width:100%;height:168px;object-fit:cover;image-rendering:pixelated}
+.uimg-scinote{padding:6px 9px;font-size:10.5px;line-height:1.6;color:#5d7266;background:#F6FBF4}
+.uimg-off{padding:22px 12px;text-align:center;font-size:11.5px;color:#6b7d70;line-height:1.7}
+.uimg-foot{display:flex;flex-direction:column;gap:6px;padding:7px 10px 9px;background:#F6FBF4;
+  border-top:1px solid rgba(30,107,92,.10)}
+.uimg-meta{font-size:10px;line-height:1.55;color:#5d7266}
+.uimg-acts{display:flex;gap:6px}
+.uimg-acts button{font:inherit;font-size:11.5px;padding:4px 11px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(30,107,92,.25);background:#fff;color:#1E6B5C}
+.uimg-acts button:hover{background:#E3F5E7}
+.uimg-more{margin-top:7px;font-size:11.5px;color:#6b7d70}
+
+.uimg-ov{position:fixed;inset:0;z-index:4000;background:rgba(12,22,18,.82);
+  display:flex;flex-direction:column;padding:26px;gap:12px;direction:rtl}
+.uimg-ov-bar{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;color:#fff}
+.uimg-ov-bar b{font-size:19px}
+.uimg-ov-sub{font-size:12.5px;color:#cfe6d7;font-variant-numeric:tabular-nums}
+.uimg-ov-acts{margin-inline-start:auto;display:flex;gap:8px}
+.uimg-ov-acts button{font:inherit;font-size:13px;padding:6px 15px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff}
+.uimg-ov-acts button:hover{background:rgba(255,255,255,.22)}
+.uimg-ov-body{flex:1;display:grid;grid-template-columns:1fr;gap:12px;min-height:0}
+.uimg-ov-body.two{grid-template-columns:1fr 1fr}
+.uimg-ov-pane{position:relative;background:#0e1a15;border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;min-height:0}
+.uimg-ov-tag{padding:7px 12px;font-size:12px;color:#dff0e4;background:rgba(30,107,92,.75)}
+.uimg-ov-map{flex:1;min-height:0}
+.uimg-ov-pane img{flex:1;min-height:0;width:100%;object-fit:contain;image-rendering:pixelated;
+  background:#0b1410}
+.uimg-ov-foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:11.5px;color:#bcd4c3}
+[data-theme=dark] .uimg{background:#16241e;border-color:rgba(255,255,255,.12)}
+[data-theme=dark] .uimg-head{color:#e7f3ea}
+[data-theme=dark] .uimg-foot,[data-theme=dark] .uimg-scinote{background:#132019;color:#bcd4c3}
+[data-theme=dark] .uimg-acts button,[data-theme=dark] .uimg-tabs button{background:#1b2c24;color:#cfe6d7}
+.uimg-warn{margin:0 10px 7px;padding:5px 10px;border-radius:9px;font-size:11px;
+  background:#FFF4E0;color:#8A4B10;border:1px solid rgba(138,75,16,.25)}

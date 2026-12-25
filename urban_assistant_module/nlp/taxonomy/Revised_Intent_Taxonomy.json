@@ -1,0 +1,420 @@
+{
+  "schema": "urban_intent_taxonomy",
+  "version": "1.1.0-phase4.1",
+  "generated": "2026-12-05",
+  "grounding": "Derived from the corrected pilot (read-only backend inspection of heat_retrieval.py signatures: get_lst_by_cell, get_hpi_by_cell, get_image_by_cell, top_lst_cells, hpi_ranking(eligible_only), lst_by_area, compare_areas, compare_regions_bbox, verified_admin_areas). Backend NOT modified.",
+  "design_note_intent_vs_runtime": "USER INTENT is separated from RUNTIME STATUS and BACKEND CAPABILITY (audit item 4). 'handle_unavailable_data' is NOT an intent: an out-of-grid cell keeps its real intent (e.g. get_cell_hpi) with runtime_status=NO_DATA; an unverified neighbourhood keeps get_area_average_temperature with runtime_status=NOT_SUPPORTED. Only genuinely out-of-domain asks (weather/population) are intent=out_of_scope.",
+  "fields_per_intent": [
+    "intent",
+    "canonical_uppercase_id",
+    "label_ar",
+    "backend_action(observed)",
+    "backend_capability(observed)",
+    "runtime_statuses(observed)",
+    "required_entities(observed)"
+  ],
+  "runtime_status_legend": {
+    "OK": "backend can answer now",
+    "NO_DATA": "valid request, data absent (e.g. cell outside the 41,524-cell grid)",
+    "NOT_SUPPORTED": "valid intent, resource not verified (e.g. neighbourhood has no polygon)",
+    "PARTIAL_CLIENT_SIDE": "answerable only by composing >1 backend call (e.g. compare two cells = two get_lst_by_cell)",
+    "NOT_IMPLEMENTED": "module planned, not built",
+    "UNSUPPORTED_INTERVENTION": "intervention outside the model's canopy (G1/G2) design",
+    "OUT_OF_SCOPE": "outside this historical-LST system"
+  },
+  "capability_legend": {
+    "supported": "executable today",
+    "partial": "limited (GAM-only area, client-side compose, static explainer)",
+    "planned": "not implemented; never shown as working"
+  },
+  "three_axis_capability_legend": {
+    "note": "Added 2026-12-05 for the HTTP-API integration phase. Separates research-model provenance from assistant availability; see Capability_Registry.json and Heat_Scenario_API_Contract.md.",
+    "research_model_status": {
+      "implemented": "built & validated in the Amman heat-modeling research project (G1/G2 engine, XGBoost LST, HPI, Sentinel-2 retrieval)",
+      "not_implemented": "no research artifact exists (complaints/traffic/vision)",
+      "not_applicable": "pure dialog control, not a research capability"
+    },
+    "assistant_integration_status": {
+      "integrated": "wired into the assistant backend and callable now",
+      "pending": "research model exists; HTTP bridge to the heat API not built yet",
+      "planned": "roadmap module, no research model and no bridge"
+    },
+    "assistant_runtime_capability": {
+      "available": "assistant can answer today",
+      "currently_unavailable": "assistant cannot answer yet (pending or planned)"
+    }
+  },
+  "intents": [
+    {
+      "intent": "analyze_uploaded_image",
+      "canonical_uppercase_id": "ANALYZE_IMAGE",
+      "label_ar": "تحليل/وصف صورة (مُخطَّط)",
+      "domain": "image_captioning_visual",
+      "backend_action": "planned:vision.caption",
+      "backend_capability": "planned",
+      "runtime_statuses_observed": {
+        "NOT_IMPLEMENTED": 23
+      },
+      "research_model_status": "not_implemented",
+      "assistant_integration_status": "planned",
+      "assistant_runtime_capability": "currently_unavailable",
+      "required_entities_observed": {
+        "image_reference": 23,
+        "cell_id": 2,
+        "landmark": 1
+      },
+      "n_records": 23
+    },
+    {
+      "intent": "classify_complaint_category",
+      "canonical_uppercase_id": "CLASSIFY_COMPLAINT",
+      "label_ar": "تصنيف فئة شكوى (مُخطَّط)",
+      "domain": "citizen_complaints",
+      "backend_action": "planned:complaints.classify",
+      "backend_capability": "planned",
+      "runtime_statuses_observed": {
+        "NOT_IMPLEMENTED": 20
+      },
+      "research_model_status": "not_implemented",
+      "assistant_integration_status": "planned",
+      "assistant_runtime_capability": "currently_unavailable",
+      "required_entities_observed": {
+        "complaint_category": 19
+      },
+      "n_records": 20
+    },
+    {
+      "intent": "compare_locations",
+      "canonical_uppercase_id": "COMPARE_LOCATIONS",
+      "label_ar": "مقارنة موقعين/خليتين",
+      "domain": "urban_heat_lst",
+      "backend_action": "heat_retrieval.get_lst_by_cell(x2)",
+      "backend_capability": "partial",
+      "runtime_statuses_observed": {
+        "PARTIAL_CLIENT_SIDE": 3,
+        "NOT_SUPPORTED": 2
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "cell_id": 6,
+        "neighborhood": 2,
+        "area": 1,
+        "time_reference": 1
+      },
+      "n_records": 5
+    },
+    {
+      "intent": "compare_scenarios",
+      "canonical_uppercase_id": "COMPARE_SCENARIOS",
+      "label_ar": "مقارنة سيناريوهات (مُخطَّط)",
+      "domain": "heat_mitigation_scenarios",
+      "backend_action": "planned:mitigation.compare_scenarios",
+      "backend_capability": "planned",
+      "runtime_statuses_observed": {
+        "NOT_IMPLEMENTED": 7
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "pending",
+      "assistant_runtime_capability": "currently_unavailable",
+      "required_entities_observed": {
+        "intervention_type": 10,
+        "scenario_id": 2,
+        "cell_id": 1,
+        "percentage_point_change": 2
+      },
+      "n_records": 7
+    },
+    {
+      "intent": "explain_hpi",
+      "canonical_uppercase_id": "EXPLAIN_HEAT_PRIORITY",
+      "label_ar": "شرح مؤشر الأولوية",
+      "domain": "heat_priority_index",
+      "backend_action": "answer_formatter:HPI_CAVEAT_AR",
+      "backend_capability": "partial",
+      "runtime_statuses_observed": {
+        "OK": 8
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "heat_priority_indicator": 8,
+        "temperature_metric": 1
+      },
+      "n_records": 8
+    },
+    {
+      "intent": "follow_up_question",
+      "canonical_uppercase_id": "FOLLOW_UP_QUESTION",
+      "label_ar": "سؤال متابعة سياقي (مُخطَّط)",
+      "domain": "multi_turn_conversations",
+      "backend_action": "none",
+      "backend_capability": "planned",
+      "runtime_statuses_observed": {
+        "NOT_IMPLEMENTED": 20
+      },
+      "research_model_status": "not_implemented",
+      "assistant_integration_status": "planned",
+      "assistant_runtime_capability": "currently_unavailable",
+      "required_entities_observed": {
+        "cell_id": 1,
+        "count": 1
+      },
+      "n_records": 20
+    },
+    {
+      "intent": "get_area_average_temperature",
+      "canonical_uppercase_id": "GET_AREA_TEMPERATURE",
+      "label_ar": "متوسط حرارة منطقة",
+      "domain": "urban_heat_lst",
+      "backend_action": "heat_retrieval.lst_by_area",
+      "backend_capability": "partial",
+      "runtime_statuses_observed": {
+        "OK": 6,
+        "NOT_SUPPORTED": 3
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "area": 6,
+        "neighborhood": 3,
+        "temperature_metric": 1
+      },
+      "n_records": 9
+    },
+    {
+      "intent": "get_cell_hpi",
+      "canonical_uppercase_id": "GET_HEAT_PRIORITY",
+      "label_ar": "HPI لخلية محددة",
+      "domain": "heat_priority_index",
+      "backend_action": "heat_retrieval.get_hpi_by_cell",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 16,
+        "NO_DATA": 1
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "cell_id": 17
+      },
+      "n_records": 17
+    },
+    {
+      "intent": "get_cell_temperature",
+      "canonical_uppercase_id": "GET_CELL_TEMPERATURE",
+      "label_ar": "حرارة خلية محددة",
+      "domain": "urban_heat_lst",
+      "backend_action": "heat_retrieval.get_lst_by_cell",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 27,
+        "NO_DATA": 1
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "cell_id": 28
+      },
+      "n_records": 28
+    },
+    {
+      "intent": "get_complaints_by_location",
+      "canonical_uppercase_id": "GET_COMPLAINTS_BY_LOCATION",
+      "label_ar": "شكاوى حسب الموقع (مُخطَّط)",
+      "domain": "citizen_complaints",
+      "backend_action": "planned:complaints.by_location",
+      "backend_capability": "planned",
+      "runtime_statuses_observed": {
+        "NOT_IMPLEMENTED": 19
+      },
+      "research_model_status": "not_implemented",
+      "assistant_integration_status": "planned",
+      "assistant_runtime_capability": "currently_unavailable",
+      "required_entities_observed": {
+        "neighborhood": 18,
+        "time_reference": 10,
+        "landmark": 1
+      },
+      "n_records": 19
+    },
+    {
+      "intent": "get_traffic_status",
+      "canonical_uppercase_id": "GET_TRAFFIC_INFORMATION",
+      "label_ar": "حالة المرور (مُخطَّط)",
+      "domain": "traffic_transportation",
+      "backend_action": "planned:traffic.status",
+      "backend_capability": "planned",
+      "runtime_statuses_observed": {
+        "NOT_IMPLEMENTED": 32
+      },
+      "research_model_status": "not_implemented",
+      "assistant_integration_status": "planned",
+      "assistant_runtime_capability": "currently_unavailable",
+      "required_entities_observed": {
+        "street": 30,
+        "traffic_indicator": 26,
+        "time_reference": 16,
+        "landmark": 2
+      },
+      "n_records": 32
+    },
+    {
+      "intent": "lookup_satellite_image",
+      "canonical_uppercase_id": "LOOKUP_SATELLITE_IMAGE",
+      "label_ar": "جلب صورة فضائية لخلية",
+      "domain": "image_captioning_visual",
+      "backend_action": "heat_retrieval.get_image_by_cell",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 9
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "cell_id": 9,
+        "image_reference": 9
+      },
+      "n_records": 9
+    },
+    {
+      "intent": "out_of_scope",
+      "canonical_uppercase_id": "UNSUPPORTED_REQUEST",
+      "label_ar": "خارج النطاق",
+      "domain": "ambiguous_unsupported",
+      "backend_action": "none",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OUT_OF_SCOPE": 8
+      },
+      "research_model_status": "not_applicable",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "temperature_metric": 1,
+        "time_reference": 3
+      },
+      "n_records": 8
+    },
+    {
+      "intent": "rank_hottest_cells",
+      "canonical_uppercase_id": "RANK_HOTTEST_CELLS",
+      "label_ar": "ترتيب أعلى الخلايا حرارة",
+      "domain": "urban_heat_lst",
+      "backend_action": "heat_retrieval.top_lst_cells",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 19
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "count": 19
+      },
+      "n_records": 19
+    },
+    {
+      "intent": "rank_hpi_cells",
+      "canonical_uppercase_id": "RANK_HPI_CELLS",
+      "label_ar": "ترتيب أعلى الخلايا أولوية",
+      "domain": "heat_priority_index",
+      "backend_action": "heat_retrieval.hpi_ranking",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 11
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "count": 11
+      },
+      "n_records": 11
+    },
+    {
+      "intent": "request_clarification",
+      "canonical_uppercase_id": "REQUEST_CLARIFICATION",
+      "label_ar": "طلب توضيح",
+      "domain": "ambiguous_unsupported",
+      "backend_action": "query_router:CLARIFICATION_REQUIRED",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 6
+      },
+      "research_model_status": "not_applicable",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "area": 1
+      },
+      "n_records": 6
+    },
+    {
+      "intent": "run_vegetation_scenario",
+      "canonical_uppercase_id": "RUN_INTERVENTION_SCENARIO",
+      "label_ar": "تشغيل سيناريو تدخّل (مُخطَّط)",
+      "domain": "heat_mitigation_scenarios",
+      "backend_action": "planned:mitigation.run_scenario",
+      "backend_capability": "planned",
+      "runtime_statuses_observed": {
+        "NOT_IMPLEMENTED": 16,
+        "UNSUPPORTED_INTERVENTION": 14
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "pending",
+      "assistant_runtime_capability": "currently_unavailable",
+      "required_entities_observed": {
+        "intervention_type": 30,
+        "cell_id": 8,
+        "percentage_change": 5,
+        "scenario_id": 2,
+        "percentage_point_change": 2
+      },
+      "n_records": 30
+    },
+    {
+      "intent": "show_layer_on_map",
+      "canonical_uppercase_id": "SELECT_MAP_LAYER",
+      "label_ar": "عرض طبقة على الخريطة",
+      "domain": "gis_map_interaction",
+      "backend_action": "query_router:map_action=show_layer",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 8
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "map_layer": 8
+      },
+      "n_records": 8
+    },
+    {
+      "intent": "show_locations_on_map",
+      "canonical_uppercase_id": "SHOW_ON_MAP",
+      "label_ar": "عرض مواقع على الخريطة",
+      "domain": "gis_map_interaction",
+      "backend_action": "query_router:map_action=show_cells",
+      "backend_capability": "supported",
+      "runtime_statuses_observed": {
+        "OK": 12
+      },
+      "research_model_status": "implemented",
+      "assistant_integration_status": "integrated",
+      "assistant_runtime_capability": "available",
+      "required_entities_observed": {
+        "cell_id": 6
+      },
+      "n_records": 12
+    }
+  ],
+  "n_intents": 19
+}

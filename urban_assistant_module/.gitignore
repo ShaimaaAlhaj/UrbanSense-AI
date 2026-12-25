@@ -1,0 +1,43 @@
+# ---- secrets: never commit ----
+.env
+.env.*
+!.env.example
+!web_app/frontend/.env.development
+*.key
+*.pem
+secrets.*
+credentials*.json
+service_account*.json
+
+# ---- large files, shared separately (see data/README.md) ----
+data/large/*
+!data/large/README.md
+nlp/service/model/
+
+# ---- made on each computer ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+web_app/frontend/dist/
+var/
+logs/
+*.log
+assistant/backend/derived/
+heat_engine/backend/reproduce_check_report.txt
+tests/evaluation/validation/production_*.json
+*.db
+*.sqlite3
+.pytest_cache/
+
+# ---- backups and editors ----
+*.bak
+*.backup*
+_backup*/
+_snapshot*/
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

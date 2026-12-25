@@ -1,0 +1,26 @@
+# robots.txt for Amman Urban Digital Twin (TwinAI)
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://amman-digital-twin.jo/sitemap.xml
+
+# LLM & AI Agents
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+

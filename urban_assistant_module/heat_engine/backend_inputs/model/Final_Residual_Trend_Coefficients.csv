@@ -1,0 +1,2 @@
+intercept,beta_x,beta_y,beta_x_C_per_km,beta_y_C_per_km,R2_on_OOF_residuals,n_residuals,residual_source,coordinate_crs,formula
+-41.33871575999789,5.936713234419206e-05,-1.3326424516222508e-06,0.05936713234419206,-0.0013326424516222509,0.09122154014426065,41524,spatial OOF (fixed fold_2km),"UTM zone 36N (EPSG:32636), metres",residual_trend_c = intercept + beta_x * x_utm + beta_y * y_utm

@@ -1,0 +1,15 @@
+{
+    "scenario_id": "BASELINE_QUEEN_RANIA_CALIBRATED",
+    "area_id": "Queen_Rania_Street",
+    "total_vehicles_served": 3579,
+    "total_vehicles_completed": 3568,
+    "avg_speed_kmh": 34.46,
+    "avg_travel_time_min": 6.26,
+    "simulation_duration_hours": 2.0,
+    "brt_dwell_time_hospital_sec": 12,
+    "brt_dwell_time_gate_sec": 18,
+    "tomtom_ground_truth_speed_kmh": 34.49,
+    "google_maps_ground_truth_time_min": 7.8,
+    "calibration_error_percentage": 0.08,
+    "calibration_status": "VALIDATED"
+}

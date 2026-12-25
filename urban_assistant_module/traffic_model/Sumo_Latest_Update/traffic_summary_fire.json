@@ -1,0 +1,11 @@
+{
+    "scenario": "Urban_Emergency_Fire_Evacuation",
+    "corridor": "Queen Rania Al-Abdullah Street",
+    "description": "Major commercial fire near university hospital with lane cordon and dedicated emergency corridor",
+    "duration_seconds": 7200,
+    "total_vehicles_served": 3525,
+    "average_speed_kmh": 33.36,
+    "average_waiting_time_sec": 0.92,
+    "evacuation_population_at_risk": 14976,
+    "telemetry_points": 120
+}

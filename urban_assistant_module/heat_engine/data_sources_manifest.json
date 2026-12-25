@@ -1,0 +1,427 @@
+{
+  "manifest_version": "1.0",
+  "generated": "2026-10-25",
+  "project": "Amman Urban Heat Digital Twin -- cool-roof scenario audit",
+  "note": "Human-readable version with full narrative context is DATA_SOURCES.md. 'unknown' means verified-absent, not unchecked.",
+  "sources": [
+    {
+      "id": "microsoft_building_footprints",
+      "type": "dataset",
+      "title": "Global ML Building Footprints",
+      "publisher": "Microsoft",
+      "landing_page": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "dataset_index_url": "https://bfppub.blob.core.windows.net/$web/2026-08-13/dataset-links.csv",
+      "version": "index dated 2026-08-13; source imagery 2014-2024",
+      "access_date": "2026-10-23",
+      "licence": "CDLA Permissive 2.0",
+      "attribution_required": true,
+      "redistribution_permitted": true,
+      "original_crs": "EPSG:4326",
+      "original_resolution": "vector building polygons (not raster)",
+      "coverage_evidence": "Jordan explicitly listed as RegionName in official dataset-links.csv; 4 quadkey tiles identified covering Amman study-area bbox (lon 35.7739-36.0834, lat 31.8107-32.0766)",
+      "tiles": [
+        {
+          "quadkey": "122112232",
+          "url": "https://bfppub.z5.web.core.windows.net/2026-08-13/global-buildings.geojsonl/RegionName=Jordan/quadkey=122112232/part-00179-110f5303-ff85-4c71-a2bf-c6070024fec8.c000.csv.gz",
+          "listed_size": "20.2MB",
+          "local_path": "raw_data/ms_buildings/122112232.csv.gz",
+          "sha256": "f40b0853833e4a41f2bd8277451ea9e53e186b82dce301617da8ef8048cc7350",
+          "download_status": "complete, gzip-verified"
+        },
+        {
+          "quadkey": "122112233",
+          "url": "https://bfppub.z5.web.core.windows.net/2026-08-13/global-buildings.geojsonl/RegionName=Jordan/quadkey=122112233/part-00085-110f5303-ff85-4c71-a2bf-c6070024fec8.c000.csv.gz",
+          "listed_size": "36.4MB",
+          "local_path": "raw_data/ms_buildings/122112233.csv.gz",
+          "sha256": "019fa40472b86abebe488ba256ccc241d697ce8353a32411402271997310b0ec",
+          "download_status": "INCOMPLETE -- repeated attempts (resumed and fresh) failed to fully download this ~36MB file in this sandboxed environment; excluded from the roof-fraction pipeline run, not substituted or interpolated. sha256 intentionally null -- a hash of a partial file would misleadingly imply verifiability.",
+          "download_status_2026_10_25": "downloaded cleanly on first attempt this session; gzip-valid; size matches server Content-Length (38191759 bytes) exactly"
+        },
+        {
+          "quadkey": "122130010",
+          "url": "https://bfppub.z5.web.core.windows.net/2026-08-13/global-buildings.geojsonl/RegionName=Jordan/quadkey=122130010/part-00028-110f5303-ff85-4c71-a2bf-c6070024fec8.c000.csv.gz",
+          "listed_size": "9.1MB",
+          "local_path": "raw_data/ms_buildings/122130010.csv.gz",
+          "sha256": "c413d18a8a0abc50439feba07506c828b5452cc328594c3ba9f7bc191e9779c0",
+          "download_status": "complete, gzip-verified"
+        },
+        {
+          "quadkey": "122130011",
+          "url": "https://bfppub.z5.web.core.windows.net/2026-08-13/global-buildings.geojsonl/RegionName=Jordan/quadkey=122130011/part-00044-110f5303-ff85-4c71-a2bf-c6070024fec8.c000.csv.gz",
+          "listed_size": "15.2MB",
+          "local_path": "raw_data/ms_buildings/122130011.csv.gz",
+          "sha256": "374aa6f07feed6bfeb4893148461f1a5c046743eab13b3b828fc1de40e6eb328",
+          "download_status": "complete, gzip-verified"
+        }
+      ],
+      "processing_script": "scripts/build_roof_fraction.py",
+      "pipeline_run_result": {
+        "revised": "2026-10-24: union-based per-cell area + full-geometry coverage classification (see DATA_SOURCES.md)",
+        "tiles_used": [
+          "122112232",
+          "122130010",
+          "122130011"
+        ],
+        "tile_122112233_status": "attempted repeatedly (sequential, chunked 4MB/2MB/1MB, resumed) across 12+ attempts; never completed without mid-stream corruption in this sandbox",
+        "n_buildings_loaded": 498547,
+        "n_geometry_repairs": 12,
+        "n_exact_duplicates_removed": 0,
+        "overlap_correction_m2": 8027,
+        "overlap_correction_pct_of_naive_total": 0.019,
+        "n_cells_with_overlap_requiring_union_fix": 4762,
+        "coverage_full": 25158,
+        "coverage_partial": 249,
+        "coverage_none": 16117,
+        "n_cells_intersecting_missing_tile": 16369,
+        "reproduced_miscoverage_bug_count": 92,
+        "reproduced_miscoverage_bug_note": "a prior review separately reported 122 cells under a closely related but not bit-identical centroid-vs-geometry methodology; both are non-zero instances of the same bug class, now fixed structurally",
+        "empirical_roof_share_of_builtup": {
+          "n_cells": 17697,
+          "p10": 0.098,
+          "median": 0.268,
+          "mean": 0.264,
+          "p90": 0.411,
+          "note": "recomputed on corrected pipeline; consistent with pre-correction 0.263 median"
+        },
+        "engine_integration": "backend/engine.py: standard mode uses ONLY full-coverage measured cells (no fallback); exploratory mode fills partial/no-coverage cells with the disclosed 0.35 literature fallback, flagging used_fallback per cell and reporting n_modified_cells_using_fallback in scenario_meta"
+      },
+      "derived_outputs": [
+        {
+          "path": "data/roof_fraction_by_cell.csv",
+          "sha256": "43ff20f81ebb097ee37cc058284a9b5332e7a38c66280dae94d356f28aa49802",
+          "regenerated": "2026-10-25 (full 4-tile coverage)"
+        },
+        {
+          "path": "data/empirical_roof_share_check.csv",
+          "sha256": "019d6cc9fbbcf36084e9e8384255e1d4861e6357e3f5e66bbbd485630061597b",
+          "regenerated": "2026-10-25 (full 4-tile coverage)"
+        },
+        {
+          "path": "data/roof_fraction_build_report.txt"
+        }
+      ],
+      "limitations": [
+        "ML-detected footprints, not a cadastral/survey dataset",
+        "detection vintage 2014-2024, not contemporaneous with ESA WorldCover 2021 or the LST imagery",
+        "orthophoto foreshortening means footprint area approximates but is not identical to true roof plan area for sloped/complex roofs",
+        "height and confidence fields observed as -1.0 (not available) for sampled Jordan tile content"
+      ],
+      "citation": "Microsoft. Global ML Building Footprints [data set]. https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "pipeline_run_result_2026_10_25_full_coverage": {
+        "summary": "4th tile (122112233) downloaded successfully this session after 12+ failed attempts in prior sessions; full re-run of scripts/build_roof_fraction.py on all 4/4 tiles.",
+        "tiles_used": [
+          "122112232",
+          "122112233",
+          "122130010",
+          "122130011"
+        ],
+        "n_buildings_loaded": 900209,
+        "n_geometry_repairs": 27,
+        "n_exact_duplicates_removed": 0,
+        "overlap_correction_m2": 14250,
+        "overlap_correction_pct_of_naive_total": 0.02,
+        "n_cells_with_overlap_requiring_union_fix": 8286,
+        "coverage_full": 41524,
+        "coverage_partial": 0,
+        "coverage_none": 0,
+        "data_coverage_status_counts": {
+          "has_buildings": 34696,
+          "zero_detected": 6828
+        },
+        "empirical_roof_share_of_builtup": {
+          "n_cells": 29674,
+          "p10": 0.109,
+          "median": 0.284,
+          "mean": 0.277,
+          "p90": 0.423,
+          "note": "recomputed on full 4-tile coverage; consistent with the prior 3-tile estimate (median 0.268), confirming the coverage fix changed completeness, not the headline finding"
+        },
+        "live_api_effect": {
+          "endpoint": "GET /api/policy, re-verified 2026-10-25",
+          "n_coolroof_full_coverage_citywide": 41524,
+          "n_eligible_citywide_standard_mode": 31986,
+          "n_eligible_citywide_exploratory_mode": 31986,
+          "note": "standard and exploratory eligible counts are now identical because no cell lacks coverage for the fallback to fill"
+        },
+        "superseded_fields_note": "This supersedes pipeline_run_result (2026-10-24, 3-tile) above, which is kept for history/traceability."
+      }
+    },
+    {
+      "id": "phase4a_albedo_archive",
+      "type": "project_archive",
+      "title": "Phase 4A outputs (predictor engineering, incl. albedo)",
+      "publisher": "project author (supplied directly by user, 2026-10-24)",
+      "local_archive_path": "raw_data/phase4a_outputs_archive/phase4a_outputs.zip",
+      "archive_sha256": "12040e640336cc2f803ea9f1fedf2f3e756fd4f2091fb6895602c1fba50a43ba",
+      "access_date": "2026-10-24",
+      "contents_note": "17 files, outputs only (no extraction script/notebook/GEE code present) -- confirmed by direct zip listing before extraction",
+      "key_files": {
+        "Phase4_New_Predictor_Metadata.csv": "5c7072a1fe1eaf187d8ea67a516fced62a0ba6355f5ca3b221f4ad4d15793e9b",
+        "GEE_Extraction_Raw.csv": "8fe6523b70915c1cb99a177a03e92174b14b67af5bc0bc2c2ef6da95a0fd46d9",
+        "Phase4_Extended_Dataset.csv": "68bfac7222249cdcc2ef767b8ec0d1e09e6b27acfa052b4f1101621c24e8e467",
+        "Landsat_Sampling_Diagnostics.csv": "0056832237149cf6ce14c3d0d28bc6d20970ca1c39c52e2fc16e2f4cfd4eb110",
+        "New_Predictor_Contribution.csv": "b095bdcac8bede364fa335a49c5146395cb536dc6d30667623ea92866c3833fc"
+      },
+      "independent_verification_performed": [
+        "GEE_Extraction_Raw.csv albedo column vs archive Phase4_Extended_Dataset.csv albedo column: max abs diff = 0.0 across 41524 cells",
+        "archive Phase4_Extended_Dataset.csv albedo vs deployed backend_inputs/data/Phase4_Extended_Dataset.csv albedo: max abs diff = 0.0 across 41524 cells"
+      ],
+      "metadata_claim_verbatim": "albedo,Landsat 8/9 C2 L2 SR (USGS) via GEE,JJA 2021-2025,30 m,\"Liang (2001) shortwave: 0.356*B2 + 0.130*B4 + 0.373*B5 + 0.085*B6 + 0.072*B7 - 0.0018 (SR reflectance); per-pixel median; 100 m cell mean of 20 m sub-samples\",unitless (0-1)",
+      "current_status_2026_10_25": "CURRENT STATUS (2026-10-25): the albedo predictor is Landsat 8/9 Collection 2 Level 2 SURFACE reflectance (official USGS scale 0.0000275 / offset -0.2 applied before the formula), JJA 2021-2025 per-pixel median, through Liang (2001) Equation 11's shortwave coefficients -- CODE-CONFIRMED (not just metadata-asserted) by reading Amman_Heat_Twin_GitHub/notebooks/04_physical_predictors_and_data_diagnostics.ipynb (SHA-256 5838d8a9724a65af4f288f60b4f5845953a1bf3b22cf6efee48d21bf5ea1d2b6) directly -- see extraction_code_found_2026_10_25 below. Applying Eq.11 to surface reflectance is CONSISTENT with Liang (2001)'s own stated design (verified against the primary source's own text); the earlier 2026-10-24 claim of a TOA/SR mismatch was checked against that primary source and found WRONG -- see methodological_finding_SUPERSEDED_2026_10_24 (kept only for traceability, not a current finding) and methodological_finding_CORRECTED_2026_10_24 (the current, correct account). Two narrower approximations remain genuinely open: directional-reflectance-vs-hemispherical-albedo (Lambertian assumption), and TM/ETM+-to-OLI band-coefficient transfer -- both literature-precedented, neither independently quantified for Amman. No live GEE re-execution (bit-for-bit arithmetic check) was performed or is claimed; reading the notebook's code required no GEE authentication at all (it is a local file), and a live re-run would need free-tier GEE credentials (an access-setup matter, not a permissions denial, since every collection used is a public asset).",
+      "not_resolved": "Magnitude (if any) of the directional-reflectance-vs-hemispherical-albedo approximation for Amman; whether Traversa et al. 2021 (OLI application) used TOA or SR input (MDPI blocked, HTTP 403, in both research sessions); sensor-transfer precision from TM/ETM+ coefficients to OLI bands (reasonable literature-precedented approximation, not independently recalibrated); bit-for-bit re-execution of the GEE query (code is now available -- see extraction_code_found_2026_10_25 -- but requires a GEE account/credentials not available in this session).",
+      "citations": [
+        "Liang, S. (2001). Narrowband to broadband conversions of land surface albedo I: Algorithms. Remote Sensing of Environment, 76(2), 213-238. https://doi.org/10.1016/S0034-4257(00)00205-4",
+        "He, T., Liang, S., Wang, D., Cao, Y., Gao, F., Yu, Y., & Feng, M. (2018). Evaluating land surface albedo estimation from Landsat MSS, TM, ETM+, and OLI data based on the unified direct estimation approach. Remote Sensing of Environment, 204, 181-196. https://doi.org/10.1016/j.rse.2017.10.031",
+        "Traversa, G., Fugazza, D., Senese, A., & Frezzotti, M. (2021). Landsat 8 OLI Broadband Albedo Validation in Antarctica and Greenland. Remote Sensing, 13(4), 799. https://doi.org/10.3390/rs13040799",
+        "Liang, S. (2001) full text (NASA-hosted): https://misr.jpl.nasa.gov/media/documents/ShunlinLiang2000-RSE.pdf -- Equation 11 (p.227), discussion (p.236)"
+      ],
+      "methodological_finding_CORRECTED_2026_10_24": "A prior version of this entry incorrectly claimed Liang (2001) coefficients were calibrated for TOA reflectance. Independently re-verified against the primary source (NASA-hosted full text of Liang 2001, https://misr.jpl.nasa.gov/media/documents/ShunlinLiang2000-RSE.pdf): Equation 11 (printed p.227) is the exact formula Phase 4A implements, and the paper states directly (printed p.226-227 and p.236) that its formulae \"are only suitable for surface spectral albedos\" and that \"satellite TOA narrowband observations need to be converted into surface albedos through the atmospheric correction procedure\" BEFORE use. The TOA-input method (\"direct estimation approach\") is explicitly attributed by He et al. (2018) to a DIFFERENT paper, Liang et al. (1999), not Liang (2001). The prior finding conflated these two distinct, Liang-coauthored methods. CORRECTED CONCLUSION: Phase 4A applying Eq.11 to Landsat Collection 2 Level 2 SURFACE reflectance is CONSISTENT with Liang (2001) own stated design, not a mismatch.",
+      "remaining_genuine_nuance": "Liang (2001), printed p.236 (verbatim): \"Atmospheric correction produces surface spectral reflectance. If the surface is a Lambertian, spectral reflectance is equal to spectral albedo... Otherwise, certain algorithms are needed to generate spectral albedo.\" Equation 11 formally takes narrowband ALBEDO (hemispherical); Landsat SR is DIRECTIONAL reflectance (single view/sun geometry). Equal only under the Lambertian assumption or after an explicit BRDF/angular correction (e.g. MODIS 16-day compositing, cited in the same paragraph as one such method). Phase 4A documented workflow (temporal median SR composite, JJA 2021-2025) does not describe such a correction. This is a real but modest, literature-tolerated approximation -- not quantified for Amman, not invented as a specific bias.",
+      "correction_date": "2026-10-24",
+      "correction_local_text_copy": "raw_data/phase4a_outputs/liang2001_full_text.txt",
+      "extraction_code_found_2026_10_25": {
+        "summary": "CORRECTS this entry's 'contents_note' and 'not_resolved' (2026-10-24 versions), which stated no extraction script/notebook existed anywhere. The website-supplied archive genuinely contains outputs only, but the actual GEE extraction notebook was located in the separate research repository (not searched during the 2026-10-24 session).",
+        "location": "Amman_Heat_Twin_GitHub/notebooks/04_physical_predictors_and_data_diagnostics.ipynb (titled 'Phase 4A' in its own first cell; this repo is the project's data-science/modelling directory, separate from the website repo this manifest describes)",
+        "evidence_it_is_the_source_notebook": "The notebook's own stored execution output (embedded in the .ipynb from a prior run) reads 'GEE extraction done in 154s; columns: [...]', listing exactly the columns present in this project's GEE_Extraction_Raw.csv; EXPECTED_N=41524 and output filenames (GEE_Extraction_Raw.csv, Phase4_Extended_Dataset.csv, Phase4_New_Predictor_Metadata.csv, etc.) match exactly.",
+        "code_confirmed_details": {
+          "collections": "LANDSAT/LC08/C02/T1_L2 merged with LANDSAT/LC09/C02/T1_L2 (Collection 2, Level 2)",
+          "sr_scale_offset": "SR_B2,B4,B5,B6,B7 * 0.0000275 + (-0.2) applied before the albedo formula -- official USGS C2L2 factors, confirms surface (not TOA/DN) reflectance input",
+          "band_mapping": "OLI B2=blue,B4=red,B5=NIR,B6=SWIR1,B7=SWIR2, matching Liang (2001) Eq.11's a1/a3/a4/a5/a7",
+          "qa_masking": "QA_PIXEL bits 0-5 (fill/dilated cloud/cirrus/cloud/shadow/snow) == 0; QA_RADSAT == 0; SR sanity range [0,1]; reconstructed LST sanity range (-20,80) degC",
+          "dates": "JJA (Jun-Aug) 2021-2025, per-pixel temporal median composite",
+          "spatial_aggregation": "20 m sub-grid, 5x5 samples per 100 m cell, mean of unmasked sub-samples (NaN only if all 25 masked) -- approximates an area-weighted mean",
+          "crs_grid_alignment": "EPSG:32636; grid origin/resolution derived from this project's own baseline x_utm/y_utm, cross-checked against longitude/latitude via pyproj (max error <1e-4 deg)",
+          "missing_value_handling": "no imputation; notebook asserts <5% missingness per new predictor and a strict one-to-one merge onto the 41,524-cell baseline"
+        },
+        "imprecision_found": "Phase4_New_Predictor_Metadata.csv calls the GHSL building-height aggregation an 'area-weighted mean', but the code samples GHSL's native 100 m Mollweide raster on a 20 m sub-grid with no explicit .reproject()/.resample('bilinear') call, so GEE's default nearest-neighbour resampling applies. Affects building_height_ghsl2018 only, not albedo.",
+        "still_not_verified": "Live GEE re-execution (bit-for-bit arithmetic check) was not performed -- requires a GEE account/credentials not available in this session. All collections used are public GEE assets, so this is an access/credentials gap, not a private-asset blocker.",
+        "finding_date": "2026-10-25"
+      },
+      "methodological_finding_SUPERSEDED_2026_10_24": "SUPERSEDED -- WRONG, kept only for dated traceability, see methodological_finding_CORRECTED_2026_10_24 for the current, correct understanding. Original (incorrect) text: Liang-family direct-estimation coefficients were calibrated via regression against TOP-OF-ATMOSPHERE reflectance (confirmed by reading He et al. 2018 RSE 204:181-196, co-authored by Liang), but applied here to atmospherically-corrected SURFACE reflectance (Collection 2 Level 2 SR) -- a documented mismatch whose numerical impact on Amman albedo values is NOT established by any artifact in this project."
+    },
+    {
+      "id": "akbari_rose_taha_2003_sacramento",
+      "type": "journal_article",
+      "title": "Analyzing the land cover of an urban environment using high-resolution orthophotos",
+      "authors": [
+        "Hashem Akbari",
+        "Leanna S. Rose",
+        "Haider Taha"
+      ],
+      "venue": "Landscape and Urban Planning",
+      "volume": "63",
+      "issue": "1",
+      "pages": "1-14",
+      "year": 2003,
+      "doi": "10.1016/S0169-2046(02)00165-2",
+      "access_date": "2026-10-23",
+      "access_method": "summary verified via secondary scholarly sources; primary text is paywalled (Elsevier) and was not fetched directly",
+      "role": "primary source for roof/paved/vegetation land-cover shares by land-use type (Sacramento, CA), denominator = total land area",
+      "reported_figures_pct_of_total_land": {
+        "downtown_sacramento": {
+          "roof": 23,
+          "paved": 41,
+          "vegetation": 30
+        },
+        "residential": {
+          "roof": 20,
+          "paved": 28,
+          "vegetation": 36
+        },
+        "industrial": {
+          "roof": "19-23",
+          "paved": "29-44",
+          "vegetation": "8-14"
+        },
+        "office": {
+          "roof": 16,
+          "paved": 49,
+          "vegetation": 21
+        },
+        "commercial": {
+          "roof": "19-20",
+          "paved": "44-68",
+          "vegetation": "5-20"
+        }
+      },
+      "derived_not_source_reported": {
+        "roof_share_of_impervious_pct": {
+          "downtown_sacramento": 35.9,
+          "residential": 41.7,
+          "industrial_low": 30.2,
+          "industrial_high": 44.2,
+          "office": 24.6,
+          "commercial_low": 21.8,
+          "commercial_high": 31.3
+        },
+        "derivation_note": "roof / (roof + paved), computed by this project from the source's own reported figures; NOT a statistic reported directly by the source"
+      },
+      "limitations": [
+        "US city only (Sacramento, CA)",
+        "imagery 1998-2002",
+        "transfer to Amman not validated"
+      ],
+      "citation": "Akbari, H., Rose, L.S., & Taha, H. (2003). Analyzing the land cover of an urban environment using high-resolution orthophotos. Landscape and Urban Planning, 63(1), 1-14. https://doi.org/10.1016/S0169-2046(02)00165-2"
+    },
+    {
+      "id": "rose_akbari_taha_2003_houston",
+      "type": "technical_report",
+      "title": "Characterizing the Fabric of the Urban Environment: A Case Study of Greater Houston, Texas",
+      "authors": [
+        "Leanna S. Rose",
+        "Hashem Akbari",
+        "Haider Taha"
+      ],
+      "publisher": "Lawrence Berkeley National Laboratory",
+      "report_number": "LBNL-51448",
+      "year": 2003,
+      "access_date": "2026-10-23",
+      "access_method": "citation and role verified via the EPA compendium's endnote 1; report text not independently fetched",
+      "role": "underlies the EPA compendium's 20-25% roof-cover-of-land-area figure; same research programme as akbari_rose_taha_2003_sacramento, not an independent corroborating source",
+      "citation": "Rose, L.S., Akbari, H., & Taha, H. (2003). Characterizing the Fabric of the Urban Environment: A Case Study of Greater Houston, Texas. Paper LBNL-51448. Lawrence Berkeley National Laboratory, Berkeley, CA."
+    },
+    {
+      "id": "epa_2008_cool_roofs_compendium",
+      "type": "government_report",
+      "title": "Reducing Urban Heat Islands: Compendium of Strategies -- Cool Roofs",
+      "publisher": "U.S. Environmental Protection Agency",
+      "year": 2008,
+      "url": "https://www.epa.gov/sites/default/files/2017-05/documents/reducing_urban_heat_islands_ch_4.pdf",
+      "landing_page": "https://www.epa.gov/heatislands/heat-island-compendium",
+      "access_date": "2026-10-23",
+      "access_method": "PDF fetched and read directly in full",
+      "licence": "US Government work, public domain",
+      "figures_used": [
+        {
+          "figure": "Figure 1, p.1",
+          "content": "roof cover 20-25% of land area across Salt Lake City (~22%), Sacramento (~20%), Houston (~21%), Chicago (~25%), imagery 1998-2002",
+          "underlying_source": "rose_akbari_taha_2003_houston (same LBNL programme, not independent)"
+        },
+        {
+          "figure": "Section 1.2 + Table 5",
+          "content": "traditional roofing materials: 5-15% solar reflectance; coolest materials: >65%, up to ~85-90% for best products",
+          "used_for": "COOLROOF_PHYSICAL_MAX_REFLECTANCE_INCREASE_PP = 85.0 in backend/engine.py"
+        }
+      ],
+      "citation": "U.S. Environmental Protection Agency. (2008). \"Cool Roofs.\" In: Reducing Urban Heat Islands: Compendium of Strategies. Draft. https://www.epa.gov/heatislands/heat-island-compendium"
+    },
+    {
+      "id": "esa_worldcover_2021_v200",
+      "type": "dataset",
+      "title": "ESA WorldCover 10 m 2021 v200",
+      "authors": [
+        "Zanaga, D.",
+        "Van De Kerchove, R.",
+        "Daems, D.",
+        "De Keersmaecker, W.",
+        "Brockmann, C.",
+        "Kirches, G.",
+        "Wevers, J.",
+        "Cartus, O.",
+        "Santoro, M.",
+        "Fritz, S.",
+        "Lesiv, M.",
+        "Herold, M.",
+        "Tsendbazar, N.E.",
+        "Xu, P.",
+        "Ramoino, F.",
+        "Arino, O."
+      ],
+      "publisher": "European Space Agency",
+      "year": 2022,
+      "doi": "10.5281/zenodo.7254221",
+      "landing_page": "https://worldcover2021.esa.int/",
+      "access_date": "2026-10-23",
+      "licence": "CC BY 4.0",
+      "original_crs": "EPSG:4326 (global grid)",
+      "original_resolution": "10 m",
+      "role": "pre-existing source of the built_up_wc2021 predictor already used throughout this project; re-verified (not re-downloaded) during this audit because it is the denominator COOLROOF_ASSUMED_ROOF_SHARE_OF_BUILTUP is applied to",
+      "open_question": "whether WorldCover's satellite-classified built-up class corresponds closely enough to Akbari et al.'s orthophoto-interpreted impervious-surface category to transfer a roof-share ratio between them -- not verified either way",
+      "citation": "Zanaga, D. et al. (2022). ESA WorldCover 10 m 2021 v200. https://doi.org/10.5281/zenodo.7254221"
+    },
+    {
+      "id": "albedo_predictor_provenance",
+      "type": "undocumented",
+      "status": "resolved_2026_10_25 (was: unknown / not documented)",
+      "what_was_checked": "all files in backend_inputs/ (notebooks, model card, metadata); the Phase 4A notebook that would document this predictor's derivation is not present in this project",
+      "observed_data_characteristics": {
+        "range": [
+          0.1012,
+          0.545
+        ],
+        "median": 0.2411,
+        "mean": 0.2457,
+        "std": 0.0412,
+        "correlation_bare_fraction": 0.577,
+        "correlation_built_up_wc2021": -0.298,
+        "correlation_built_up_fraction": -0.232,
+        "correlation_tree_fraction": -0.326,
+        "correlation_ndbi": 0.406
+      },
+      "interpretation_caveat": "the correlation pattern is consistent with (does not prove) a whole-cell broadband reflectance aggregate rather than a roof-specific measurement",
+      "what_was_checked_SUPERSEDED_NOTE": "The original 'what_was_checked' line below (status as of 2026-10-23) only searched backend_inputs/ in the website repository and concluded the Phase 4A notebook was absent. This was correct for that directory but incomplete: the notebook exists in the separate research repository (Amman_Heat_Twin_GitHub/notebooks/04_physical_predictors_and_data_diagnostics.ipynb). See sources[1].extraction_code_found_2026_10_25 for the full correction and code-level verification."
+    },
+    {
+      "id": "google_open_buildings",
+      "type": "dataset_investigated_not_used",
+      "reason_not_used": "coverage limited to Africa, South Asia, South-East Asia, Latin America and the Caribbean; Jordan/Middle East confirmed outside coverage before any download was attempted",
+      "landing_page": "https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "id": "osm_geofabrik",
+      "type": "dataset_considered_not_pursued",
+      "reason_not_pursued": "Microsoft Global ML Building Footprints was confirmed to cover Amman with an explicit licence before this source was needed; not used as a cross-validation check in this revision for time reasons -- a scope limitation, not a finding of unavailability"
+    },
+    {
+      "id": "worldpop_jordan_population_2020",
+      "type": "dataset",
+      "title": "Global 2000-2020 Constrained Individual countries, UN-adjusted -- Jordan, 2020",
+      "publisher": "WorldPop, University of Southampton",
+      "landing_page": "https://hub.worldpop.org/geodata/summary?id=50001",
+      "download_url": "https://data.worldpop.org/GIS/Population/Global_2000_2020_Constrained/2020/BSGM/JOR/jor_ppp_2020_UNadj_constrained.tif",
+      "version": "2020 (estimate, not a projection)",
+      "access_date": "2026-10-25",
+      "licence": "CC BY 4.0",
+      "original_crs": "EPSG:4326",
+      "original_resolution": "3 arc-seconds (~100 m at equator; ~93 m N-S x ~79 m E-W at Amman's latitude)",
+      "units": "people per pixel (count, not density)",
+      "local_path": "raw_data/population/jor_ppp_2020_UNadj_constrained.tif",
+      "sha256": "74b4bc9269d18832e48114e2b5a4892089b3f474b340e5df4f7bb4b0eb150f94",
+      "file_size_bytes": 1665837,
+      "methodology": "Random-forest dasymetric redistribution (Stevens et al. 2015) of census-derived admin-unit totals, constrained to the Built-Settlement Growth Model extent, UN-adjusted to WPP 2019 Revision 2020 country totals",
+      "verification_performed": [
+        "downloaded file size matches server Content-Length exactly (1665837 bytes)",
+        "whole-of-Jordan valid-pixel sum = 10203139, consistent with Jordan's ~10.2M UN 2020 population estimate"
+      ],
+      "processing_script": "scripts/build_population_by_cell.py",
+      "derived_outputs": [
+        {
+          "path": "data/population_by_cell.csv",
+          "sha256": "491d0037c3da9c6934b3710b4de30ddd7d8f5563cced062d5e4d61d96a6f2354"
+        },
+        {
+          "path": "data/population_build_report.txt"
+        }
+      ],
+      "pipeline_run_result": {
+        "total_population_allocated_to_grid": 3462713.0,
+        "total_population_in_bbox_outside_grid": 1254655.0,
+        "n_cells_with_settled_population_gt_0": 35987,
+        "n_cells_out_of": 41524,
+        "reconciliation_check": "grid + outside-grid vs raw valid-pixel sum, passed at <1e-6 relative tolerance"
+      },
+      "scope_and_limitations": [
+        "SEPARATE exposure-context layer -- never joined into the XGBoost predictor matrix, never used to retrain the model, never used to decide scenario eligibility/applicability",
+        "year 2020 is 1-5 years older than the JJA 2021-2025 LST baseline window -- disclosed temporal mismatch, not corrected for",
+        "modelled dasymetric estimate, not a census enumeration or field survey",
+        "residential/night-time population -- not daytime presence, workplace population, or measured heat exposure",
+        "'unsettled' NODATA pixels encoded as a genuine population of zero (consistent with source semantics), not a filled data gap"
+      ],
+      "alternative_considered_not_used": "GHS-POP (JRC GHSL): 2025/2030 epochs are projections not observations per publisher documentation; 2020 epoch is a genuine estimate but ships as a global tiled mosaic requiring more reprojection/tiling work than WorldPop's ready per-country file -- a reproducibility/complexity judgement call, not a suitability claim against GHS-POP.",
+      "citations": [
+        "WorldPop (www.worldpop.org - School of Geography and Environmental Science, University of Southampton). Jordan 100m Population (2020), constrained individual countries 2020 UN-adjusted.",
+        "Stevens, F.R., Gaughan, A.E., Linard, C., & Tatem, A.J. (2015). Disaggregating Census Data for Population Mapping Using Random Forests with Remotely-Sensed and Ancillary Data. PLOS ONE, 10(2), e0107042. https://doi.org/10.1371/journal.pone.0107042"
+      ]
+    }
+  ]
+}

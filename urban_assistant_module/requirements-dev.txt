@@ -1,0 +1,4 @@
+# Only for running the tests and redrawing the map layers.
+httpx==0.28.1
+matplotlib==3.10.6
+websockets==17.4

@@ -1,0 +1,33 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Amman Urban Digital Twin (TwinAI)",
+    "identifier": "amman-digital-twin.jo"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:amman-twin:traffic-simulation",
+      "displayName": "SUMO Microscopic Traffic Simulator",
+      "type": "application/openapi+json",
+      "url": "https://amman-digital-twin.jo/openapi.json",
+      "description": "Saved SUMO simulation runs for the Queen Rania corridor, including signal priority scenarios. Not real-time traffic.",
+      "representativeQueries": [
+        "Simulate emergency vehicle priority on Queen Rania corridor",
+        "Analyze peak hour traffic delays in Amman",
+        "Test BRT transit priority signal timings"
+      ]
+    },
+    {
+      "identifier": "urn:air:amman-twin:urban-heat-solver",
+      "displayName": "XGBoost Microclimate Heat Island Solver",
+      "type": "application/openapi+json",
+      "url": "https://amman-digital-twin.jo/openapi.json",
+      "description": "Experimental XGBoost land surface temperature (LST) model trained on Landsat data, 41,524 grid cells, for comparing cooling interventions.",
+      "representativeQueries": [
+        "Predict asphalt surface temperature drop from tree canopies",
+        "Evaluate cool roof feasibility in Amman",
+        "Calculate urban heat island mitigation in Amman University area"
+      ]
+    }
+  ]
+}

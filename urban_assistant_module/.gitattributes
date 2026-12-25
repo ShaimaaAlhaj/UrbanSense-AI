@@ -1,0 +1,6 @@
+# Keep every file byte for byte as it was committed. The scenario engine and the frozen question
+# sets are identified by SHA-256, so an automatic line-ending change would break them.
+* -text
+
+*.geojson linguist-generated
+*.csv     linguist-generated

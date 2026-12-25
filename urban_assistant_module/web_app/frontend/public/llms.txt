@@ -1,0 +1,24 @@
+# Amman Urban Digital Twin (TwinAI)
+
+> Scientific smart city co-simulation digital twin for Queen Rania Al-Abdullah corridor in Amman, Jordan. Integrating microscopic traffic simulation (SUMO 1.21 & TraCI) with machine learning microclimate urban heat island mitigation (XGBoost LST) across 41,524 discrete cells.
+
+## Core Modules & Documentation
+
+- [Home Overview](https://amman-digital-twin.jo/): Executive interface and real-world urban challenge summary for Amman, Jordan.
+- [SUMO Microscopic Traffic Simulation](https://amman-digital-twin.jo/#traffic): Saved simulation runs of one corridor on an OpenStreetMap network (3,579 vehicles in the baseline run). Not real-time traffic.
+- [TraCI Emergency Preemption](https://amman-digital-twin.jo/#traffic-scenarios): Signal control scenarios for emergency vehicles and buses. Results are single simulation runs.
+- [Urban Heat Island Mitigation](https://amman-digital-twin.jo/#heat): Experimental XGBoost model of summer land surface temperature (Landsat 8/9, 2021–2025) on 41,524 cells of 100 m, with tree cover, cool roof and exploratory reflective pavement scenarios. Surface temperature, not air temperature.
+- [Research Methodology & Capstone Team](https://amman-digital-twin.jo/#about): Scientific foundation, spatial GIS road networks, Landsat 8/9 thermal band analysis, and engineering team attribution.
+- [Corridor Projects & Case Studies](https://amman-digital-twin.jo/#projects): Microscopic simulation scenarios for Sports City, University of Jordan, and Sweileh intersections.
+
+## Research Authors & Engineering Team
+
+- [Doha Dabobash](https://www.linkedin.com/in/doha-ziad): Full-Stack Systems Engineer & SUMO Traffic Specialist. Core architecture, SUMO simulation, TraCI algorithms, and integrated web platform.
+- [Shaimaa Alhaj](https://www.linkedin.com/in/shaimaa-alhaj/): Urban Heat Specialist & Thermal Web Engineer. LST prediction modeling, satellite data pipelines, and Urban Heat web application.
+- [Toqa Abu Herra](https://www.linkedin.com/in/toqa-abu-herra-a19628314/): Traffic Scenarios & Interface Engineer. Scenario sandbox engine, emergency green wave controls, and scenario simulation web application.
+
+## Specifications & Data Formats
+
+- [Schema.org JSON-LD Context](https://amman-digital-twin.jo/ai-catalog.json): Autonomous AI Agent Resource Discovery manifest conforming to the ARD specification.
+- [Robots Policy](https://amman-digital-twin.jo/robots.txt): Machine crawler directives for LLMs, search engines, and web scrapers.
+

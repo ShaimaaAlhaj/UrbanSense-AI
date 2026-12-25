@@ -1,0 +1,4 @@
+# Only for the land-cover image model (models/cnn). Without it everything else works and the
+# answers simply carry no model prediction next to the satellite picture.
+# On Linux add:  --index-url https://download.pytorch.org/whl/cpu   (a much smaller download)
+torch==2.11.0

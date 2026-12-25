@@ -1,0 +1,11 @@
+{
+    "scenario": "Climate_Emergency_Flash_Flood",
+    "corridor": "Queen Rania Al-Abdullah Street",
+    "description": "Flash flooding causing full tunnel closure and network speed reduction due to slippery conditions",
+    "duration_seconds": 7200,
+    "total_vehicles_served": 3538,
+    "average_speed_kmh": 15.02,
+    "average_waiting_time_sec": 2.93,
+    "population_at_risk_exposure": 14976,
+    "telemetry_points": 120
+}

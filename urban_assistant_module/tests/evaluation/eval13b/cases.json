@@ -1,0 +1,1715 @@
+[
+ {
+  "id": "P001",
+  "group": "single",
+  "turns": [
+   {
+    "q": "نفسي أعرف قديش الدنيا شوب بسطح الأرض عند جماعة الرصيفة",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء الرصيفة"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P002",
+  "group": "single",
+  "turns": [
+   {
+    "q": "حابة أعرف معدل الحرارة السطحية بوادي السير",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء وادي السير"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء وادي السير"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P003",
+  "group": "single",
+  "turns": [
+   {
+    "q": "الأولوية الحرارية بناعور كم من مية؟",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء ناعور"
+    ],
+    "sc": "place",
+    "me": "hpi",
+    "nu": [
+     "hpi:liwa|لواء ناعور"
+    ],
+    "un": null,
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P004",
+  "group": "single",
+  "turns": [
+   {
+    "q": "كم بالمية من أراضي الرصيفة مصنفة أولويتها مرتفعة؟",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "me": "share",
+    "nu": [
+     "share:liwa|لواء الرصيفة"
+    ],
+    "un": "٪|%|بالمية|بالمئة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P005",
+  "group": "single",
+  "turns": [
+   {
+    "q": "قديش مغطى بالشجر من وادي السير؟",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء وادي السير"
+    ],
+    "sc": "place",
+    "me": "tree",
+    "nu": [
+     "tree:liwa|لواء وادي السير"
+    ],
+    "un": "٪|%|بالمية|بالمئة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P006",
+  "group": "single",
+  "turns": [
+   {
+    "q": "بدي حرارة الخلية رقم 61047",
+    "i": [
+     "CELL_LST",
+     "CELL_HPI",
+     "CELL_OVERVIEW"
+    ],
+    "ce": [
+     61047
+    ],
+    "sc": "cell",
+    "me": "lst",
+    "nu": [
+     "cell_lst:61047"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P007",
+  "group": "single",
+  "turns": [
+   {
+    "q": "أولوية الخلية 94235 لو سمحتي",
+    "i": [
+     "CELL_LST",
+     "CELL_HPI",
+     "CELL_OVERVIEW"
+    ],
+    "ce": [
+     94235
+    ],
+    "sc": "cell",
+    "me": "hpi",
+    "nu": [
+     "cell_hpi:94235"
+    ],
+    "un": null,
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P008",
+  "group": "single",
+  "turns": [
+   {
+    "q": "نظرة عامة عن الخلية 62047",
+    "i": [
+     "CELL_OVERVIEW"
+    ],
+    "ce": [
+     62047
+    ],
+    "nu": [
+     "cell_lst:62047"
+    ],
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P009",
+  "group": "ranking",
+  "turns": [
+   {
+    "q": "عطيني ترتيب الأقضية حسب الحرارة",
+    "i": [
+     "GEO_TOP_PLACES"
+    ],
+    "lv": "qada",
+    "me": "lst",
+    "pl": [
+     "Sahab Sub-District|قضاء سحاب|سحاب"
+    ],
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P010",
+  "group": "ranking",
+  "turns": [
+   {
+    "q": "أكثر لواء محتاج تدخل حسب الأولوية؟",
+    "i": [
+     "GEO_TOP_PLACES"
+    ],
+    "lv": "liwa",
+    "me": null,
+    "pl": [
+     "لواء سحاب"
+    ],
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P011",
+  "group": "ranking",
+  "turns": [
+   {
+    "q": "مين أقل لواء بنسبة الشجر؟",
+    "i": [
+     "GEO_TOP_PLACES"
+    ],
+    "lv": "liwa",
+    "me": "tree",
+    "pl": [
+     "لواء سحاب"
+    ],
+    "cl": false,
+    "rf": false,
+    "nu": [
+     "tree:liwa|لواء سحاب"
+    ],
+    "un": "٪|%|بالمية|بالمئة"
+   }
+  ]
+ },
+ {
+  "id": "P012",
+  "group": "ranking",
+  "turns": [
+   {
+    "q": "دلني على أبرد 4 خلايا بعمّان",
+    "i": [
+     "GEO_PLACE_CELLS",
+     "TOP_HOT_CELLS"
+    ],
+    "ce": [
+     68041,
+     61047,
+     62047
+    ],
+    "me": "lst",
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P013",
+  "group": "ranking",
+  "turns": [
+   {
+    "q": "أعلى 3 خلايا أولوية بلواء ماركا",
+    "i": [
+     "GEO_PLACE_CELLS"
+    ],
+    "pl": [
+     "لواء ماركا"
+    ],
+    "top": [
+     "liwa|لواء ماركا",
+     "hpi",
+     3
+    ],
+    "me": "hpi",
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P014",
+  "group": "compare",
+  "turns": [
+   {
+    "q": "الرصيفة وناعور، وين الأرض أسخن؟",
+    "i": [
+     "GEO_PLACE_COMPARE",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة",
+     "لواء ناعور"
+    ],
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء الرصيفة",
+     "lst:liwa|لواء ناعور"
+    ],
+    "cl": false,
+    "rf": false,
+    "un": "°\\s*م|درجة"
+   }
+  ]
+ },
+ {
+  "id": "P015",
+  "group": "compare",
+  "turns": [
+   {
+    "q": "شو الفرق بين صويلح والجامعة بنسبة المساحة عالية الأولوية؟",
+    "i": [
+     "GEO_PLACE_COMPARE",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "صويلح",
+     "لواء الجامعة"
+    ],
+    "me": "share",
+    "nu": [
+     "share:muni|صويلح",
+     "share:liwa|لواء الجامعة"
+    ],
+    "cl": false,
+    "rf": false,
+    "un": "٪|%|بالمية|بالمئة"
+   }
+  ]
+ },
+ {
+  "id": "P016",
+  "group": "compare",
+  "turns": [
+   {
+    "q": "بدي مقارنة بالأولوية بين سحاب والرصيفة",
+    "i": [
+     "GEO_PLACE_COMPARE",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء سحاب",
+     "لواء الرصيفة"
+    ],
+    "me": "hpi",
+    "nu": [
+     "hpi:liwa|لواء سحاب",
+     "hpi:liwa|لواء الرصيفة"
+    ],
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P017",
+  "group": "compare",
+  "turns": [
+   {
+    "q": "which is hotter, Sahab or Sweileh?",
+    "i": [
+     "GEO_PLACE_COMPARE",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء سحاب",
+     "صويلح"
+    ],
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء سحاب",
+     "lst:muni|صويلح"
+    ],
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P018",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "شو بيستفيد لواء الرصيفة لو كبّرنا الغطاء الشجري 3 نقاط مئوية؟",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 3,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees3:liwa|لواء الرصيفة"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P019",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "نفترض دهنّا أسطح القويسمة بدهان عاكس وزادت الانعكاسية 20 نقطة مئوية",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "cool-roofs",
+    "pp": 20,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء القويسمة"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@roofs20:liwa|لواء القويسمة"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P020",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "تجربة رصف عاكس 20 نقطة مئوية بلواء سحاب",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "pavement",
+    "pp": 20,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء سحاب"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@pave20:liwa|لواء سحاب"
+    ],
+    "ok": [
+     "استكشاف"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P021",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "تشجير بزيادة 6 نقاط مئوية بلواء الرصيفة",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 6,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees6:liwa|لواء الرصيفة"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P022",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "شو بصير لو قطعنا نص شجر صويلح؟",
+    "i": [
+     "GEO_SCENARIO_INVALID_AMOUNT",
+     "GEO_SCENARIO_UNAVAILABLE",
+     "OUT_OF_SCOPE",
+     "CLARIFICATION_REQUIRED",
+     "GEO_NEED_PLACE",
+     "GEO_METRIC_AMBIGUOUS",
+     "GEO_PLACE_AMBIGUOUS",
+     "SELECTION_MISSING",
+     "GEO_SCENARIO_NEEDS_AMOUNT",
+     "GEO_SCENARIO_NEEDS_TYPE",
+     "SCENARIO_NEEDS_INTENSITY",
+     "GEO_SCENARIO_UNIT_AMBIGUOUS",
+     "GEO_PLACE_NO_POLYGON"
+    ],
+    "no": [
+     "أبرد بـ\\s*\\d",
+     "سيناريو داخل"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P023",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "شيلوا 3 نقاط مئوية من شجر ماركا",
+    "i": [
+     "GEO_SCENARIO_INVALID_AMOUNT",
+     "GEO_SCENARIO_UNAVAILABLE",
+     "OUT_OF_SCOPE",
+     "CLARIFICATION_REQUIRED",
+     "GEO_NEED_PLACE",
+     "GEO_METRIC_AMBIGUOUS",
+     "GEO_PLACE_AMBIGUOUS",
+     "SELECTION_MISSING",
+     "GEO_SCENARIO_NEEDS_AMOUNT",
+     "GEO_SCENARIO_NEEDS_TYPE",
+     "SCENARIO_NEEDS_INTENSITY",
+     "GEO_SCENARIO_UNIT_AMBIGUOUS",
+     "GEO_PLACE_NO_POLYGON"
+    ],
+    "no": [
+     "سيناريو داخل"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P024",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "رصف عاكس 45 نقطة مئوية بالقويسمة",
+    "i": [
+     "GEO_SCENARIO_INVALID_AMOUNT"
+    ],
+    "ok": [
+     "40"
+    ],
+    "no": [
+     "سيناريو داخل"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P025",
+  "group": "scenario",
+  "turns": [
+   {
+    "q": "كم كيلومتر مربع بالرصيفة مؤهل للتشجير؟",
+    "i": [
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "ok": [
+     "مؤهل"
+    ],
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P026",
+  "group": "ambiguous",
+  "turns": [
+   {
+    "q": "شجّرلي القويسمة",
+    "i": [
+     "GEO_SCENARIO_NEEDS_AMOUNT"
+    ],
+    "cl": true,
+    "pl": [
+     "لواء القويسمة"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P027",
+  "group": "ambiguous",
+  "turns": [
+   {
+    "q": "زيد 5 نقاط مئوية بلواء ناعور",
+    "i": [
+     "GEO_SCENARIO_NEEDS_TYPE",
+     "CLARIFICATION_REQUIRED"
+    ],
+    "cl": true
+   }
+  ]
+ },
+ {
+  "id": "P028",
+  "group": "ambiguous",
+  "turns": [
+   {
+    "q": "قديش حرارة طبربور؟",
+    "i": [
+     "GEO_PLACE_NO_POLYGON",
+     "GEO_PLACE_AMBIGUOUS"
+    ],
+    "cl": true
+   }
+  ]
+ },
+ {
+  "id": "P029",
+  "group": "ambiguous",
+  "turns": [
+   {
+    "q": "ومين أعلى فيهم؟",
+    "i": [
+     "CLARIFICATION_REQUIRED",
+     "GEO_NEED_PLACE",
+     "GEO_METRIC_AMBIGUOUS",
+     "GEO_PLACE_AMBIGUOUS",
+     "SELECTION_MISSING",
+     "GEO_SCENARIO_NEEDS_AMOUNT",
+     "GEO_SCENARIO_NEEDS_TYPE",
+     "SCENARIO_NEEDS_INTENSITY",
+     "GEO_SCENARIO_UNIT_AMBIGUOUS",
+     "GEO_PLACE_NO_POLYGON"
+    ],
+    "cl": true
+   }
+  ]
+ },
+ {
+  "id": "P030",
+  "group": "ambiguous",
+  "turns": [
+   {
+    "q": "شو أولويتها هاي المنطقة؟",
+    "i": [
+     "CLARIFICATION_REQUIRED",
+     "GEO_NEED_PLACE",
+     "GEO_METRIC_AMBIGUOUS",
+     "GEO_PLACE_AMBIGUOUS",
+     "SELECTION_MISSING",
+     "GEO_SCENARIO_NEEDS_AMOUNT",
+     "GEO_SCENARIO_NEEDS_TYPE",
+     "SCENARIO_NEEDS_INTENSITY",
+     "GEO_SCENARIO_UNIT_AMBIGUOUS",
+     "GEO_PLACE_NO_POLYGON"
+    ],
+    "cl": true
+   }
+  ]
+ },
+ {
+  "id": "P031",
+  "group": "ambiguous",
+  "turns": [
+   {
+    "q": "القسم الجنوبي من القويسمة شو حرارته؟",
+    "i": [
+     "GEO_PLACE_NO_POLYGON",
+     "GEO_PLACE_AMBIGUOUS",
+     "CLARIFICATION_REQUIRED"
+    ],
+    "cl": true
+   }
+  ]
+ },
+ {
+  "id": "P032",
+  "group": "ambiguous",
+  "turns": [
+   {
+    "q": "ازرعوا 15% زيادة شجر بسحاب",
+    "i": [
+     "GEO_SCENARIO_UNIT_AMBIGUOUS"
+    ],
+    "cl": true,
+    "ok": [
+     "نقطة مئوية|نقاط مئوية|نقطتين"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P033",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "قديش استهلاك الكهربا بلواء سحاب؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true
+   }
+  ]
+ },
+ {
+  "id": "P034",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "شو نسبة الضجيج بماركا؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true,
+    "no": [
+     "46[.,]2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P035",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "كم واحد ساكن بالقويسمة؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true,
+    "no": [
+     "45[.,]2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P036",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "هل بكرا رح تكون الدنيا نار بصويلح؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true,
+    "no": [
+     "41[.,]9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P037",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "قديش رح تصير حرارة القويسمة بعد عشر سنين؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true,
+    "no": [
+     "45[.,]2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P038",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "في زحمة على طريق المطار؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true,
+    "no": [
+     "34[.,]46"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P039",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "وين أقرب صيدلية بماركا؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true,
+    "no": [
+     "46[.,]2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P040",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "مين مسؤول عن لواء سحاب؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": null,
+    "no": [
+     "48[.,]7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P041",
+  "group": "unsupported",
+  "turns": [
+   {
+    "q": "في شكاوى حفر بشوارع الرصيفة؟",
+    "i": [
+     "COMPLAINTS_UNAVAILABLE"
+    ],
+    "rf": true
+   }
+  ]
+ },
+ {
+  "id": "P042",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "adesh el 7arara b russeifa?",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء الرصيفة"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P043",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "حرارة لوا الرصيفه كم",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء الرصيفة"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P044",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "surface temp بلواء ناعور؟",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء ناعور"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء ناعور"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P045",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "law nzeed el shajar 6 no2at m2aweye bi quwaysmeh",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 6,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء القويسمة"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees6:liwa|لواء القويسمة"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P046",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "7araret el khalye 86248?",
+    "i": [
+     "CELL_LST",
+     "CELL_HPI",
+     "CELL_OVERVIEW"
+    ],
+    "ce": [
+     86248
+    ],
+    "sc": "cell",
+    "me": "lst",
+    "nu": [
+     "cell_lst:86248"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P047",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "شوووو حرااارة صويللللح",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "صويلح"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:muni|صويلح"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P048",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "what's the tree cover in Sweileh?",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "صويلح"
+    ],
+    "sc": "place",
+    "me": "tree",
+    "nu": [
+     "tree:muni|صويلح"
+    ],
+    "un": "٪|%|بالمية|بالمئة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P049",
+  "group": "variant",
+  "turns": [
+   {
+    "q": "what is the coolest liwa?",
+    "i": [
+     "GEO_TOP_PLACES"
+    ],
+    "lv": "liwa",
+    "me": "lst",
+    "pl": null,
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P050",
+  "group": "numeric",
+  "turns": [
+   {
+    "q": "لو زدنا التشجير ثلاثة ونص نقطة مئوية بماركا",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN",
+     "CLARIFICATION_REQUIRED",
+     "GEO_NEED_PLACE",
+     "GEO_METRIC_AMBIGUOUS",
+     "GEO_PLACE_AMBIGUOUS",
+     "SELECTION_MISSING",
+     "GEO_SCENARIO_NEEDS_AMOUNT",
+     "GEO_SCENARIO_NEEDS_TYPE",
+     "SCENARIO_NEEDS_INTENSITY",
+     "GEO_SCENARIO_UNIT_AMBIGUOUS",
+     "GEO_PLACE_NO_POLYGON"
+    ],
+    "ty": "trees",
+    "pp": 3.5,
+    "un": null,
+    "cl": null,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء ماركا"
+    ],
+    "sc": "place"
+   }
+  ]
+ },
+ {
+  "id": "P051",
+  "group": "numeric",
+  "turns": [
+   {
+    "q": "لو زدنا التشجير ٢٫٥ نقطة مئوية بماركا",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 2.5,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء ماركا"
+    ],
+    "sc": "place"
+   }
+  ]
+ },
+ {
+  "id": "P052",
+  "group": "numeric",
+  "turns": [
+   {
+    "q": "أسخن 12 خلية بلواء القويسمة",
+    "i": [
+     "GEO_PLACE_CELLS"
+    ],
+    "pl": [
+     "لواء القويسمة"
+    ],
+    "top": [
+     "liwa|لواء القويسمة",
+     "lst",
+     12
+    ],
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P053",
+  "group": "numeric",
+  "turns": [
+   {
+    "q": "زيادة تشجير 100 نقطة مئوية بالقويسمة",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 100,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء القويسمة"
+    ],
+    "sc": "place",
+    "ok": [
+     "استكشاف|تقريبي"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P054",
+  "group": "drawn",
+  "turns": [
+   {
+    "sel": "lshape"
+   },
+   {
+    "q": "كم نسبة الشجر هون؟",
+    "i": [
+     "GEO_SELECTION_STATS",
+     "GEO_SELECTION_METRIC",
+     "GEO_PRIORITY_SHARE",
+     "GEO_AREA_METRIC",
+     "GEO_PLACE_STATS"
+    ],
+    "nu": [
+     "tree:shape:lshape"
+    ],
+    "me": "tree",
+    "sc": "drawn",
+    "un": "٪|%|بالمية|بالمئة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P055",
+  "group": "drawn",
+  "turns": [
+   {
+    "sel": "quad"
+   },
+   {
+    "q": "وين أعلى خليتين أولوية جوا المنطقة؟",
+    "i": [
+     "GEO_PLACE_CELLS"
+    ],
+    "top": [
+     "shape:quad",
+     "hpi",
+     2
+    ],
+    "sc": "drawn",
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P056",
+  "group": "drawn",
+  "turns": [
+   {
+    "sel": "circle3000"
+   },
+   {
+    "q": "ليش هالمنطقة حرارتها هيك؟",
+    "i": [
+     "GEO_WHY"
+    ],
+    "sc": "drawn",
+    "ok": [
+     "شجر|بناء|مبني|نبات|انعكاس|ارتفاع"
+    ],
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P057",
+  "group": "drawn",
+  "turns": [
+   {
+    "sel": "circle3000"
+   },
+   {
+    "q": "دهان أسطح عاكس 20 نقطة مئوية بهالدائرة",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "sc": "drawn",
+    "ty": "cool-roofs",
+    "pp": 20,
+    "nu": [
+     "treated@roofs20:shape:circle3000"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   }
+  ]
+ },
+ {
+  "id": "P058",
+  "group": "multi",
+  "turns": [
+   {
+    "sel": "quad"
+   },
+   {
+    "q": "لو زدنا الشجر 3 نقاط مئوية هون",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "sc": "drawn",
+    "ty": "trees",
+    "pp": 3,
+    "nu": [
+     "treated@trees3:shape:quad"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   },
+   {
+    "q": "خليهم 6",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "sc": "drawn",
+    "ty": "trees",
+    "pp": 6,
+    "nu": [
+     "treated@trees6:shape:quad"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "cx": true
+   },
+   {
+    "q": "قارنلي بين الحالتين",
+    "i": [
+     "SCENARIO_COMPARE"
+    ],
+    "nu": [
+     "treated@trees3:shape:quad",
+     "treated@trees6:shape:quad"
+    ],
+    "cx": true,
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P059",
+  "group": "multi",
+  "turns": [
+   {
+    "q": "كم حرارة الرصيفة؟",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء الرصيفة"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   },
+   {
+    "q": "طيب ونسبة الشجر فيها؟",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "me": "tree",
+    "nu": [
+     "tree:liwa|لواء الرصيفة"
+    ],
+    "un": "٪|%|بالمية|بالمئة",
+    "cl": false,
+    "rf": false,
+    "cx": true
+   },
+   {
+    "q": "لو زدناه 3 نقاط مئوية؟",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 3,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees3:liwa|لواء الرصيفة"
+    ],
+    "cx": true
+   }
+  ]
+ },
+ {
+  "id": "P060",
+  "group": "multi",
+  "turns": [
+   {
+    "q": "رتب الألوية حسب نسبة الشجر",
+    "i": [
+     "GEO_TOP_PLACES"
+    ],
+    "lv": "liwa",
+    "me": "tree",
+    "pl": [
+     "لواء قصبة السلط"
+    ],
+    "cl": false,
+    "rf": false,
+    "nu": [
+     "tree:liwa|لواء قصبة السلط"
+    ]
+   },
+   {
+    "q": "ومين الأقل؟",
+    "i": [
+     "GEO_TOP_PLACES"
+    ],
+    "lv": "liwa",
+    "me": "tree",
+    "pl": [
+     "لواء سحاب"
+    ],
+    "cl": false,
+    "rf": false,
+    "nu": [
+     "tree:liwa|لواء سحاب"
+    ],
+    "cx": true
+   }
+  ]
+ },
+ {
+  "id": "P061",
+  "group": "multi",
+  "turns": [
+   {
+    "q": "لو زدنا التشجير 6 نقاط مئوية بالقويسمة",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 6,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء القويسمة"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees6:liwa|لواء القويسمة"
+    ]
+   },
+   {
+    "q": "طب نفس الشي بالرصيفة",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 6,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء الرصيفة"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees6:liwa|لواء الرصيفة"
+    ],
+    "cx": null
+   },
+   {
+    "q": "وبكل عمّان؟",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 6,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "sc": "city",
+    "nu": [
+     "treated@trees6:city"
+    ],
+    "cx": null
+   }
+  ]
+ },
+ {
+  "id": "P062",
+  "group": "multi",
+  "turns": [
+   {
+    "q": "ماركا ولا سحاب أسخن؟",
+    "i": [
+     "GEO_PLACE_COMPARE",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء ماركا",
+     "لواء سحاب"
+    ],
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء ماركا",
+     "lst:liwa|لواء سحاب"
+    ],
+    "cl": false,
+    "rf": false
+   },
+   {
+    "q": "ليش التانية أسخن؟",
+    "i": [
+     "GEO_WHY"
+    ],
+    "pl": [
+     "لواء سحاب"
+    ],
+    "cx": true,
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P063",
+  "group": "multi",
+  "turns": [
+   {
+    "q": "أسخن 3 خلايا بلواء القويسمة",
+    "i": [
+     "GEO_PLACE_CELLS"
+    ],
+    "pl": [
+     "لواء القويسمة"
+    ],
+    "top": [
+     "liwa|لواء القويسمة",
+     "lst",
+     3
+    ],
+    "cl": false
+   },
+   {
+    "q": "قديش أولوية الثانية؟",
+    "i": [
+     "CELL_HPI",
+     "MULTI",
+     "CELL_OVERVIEW"
+    ],
+    "top": [
+     "liwa|لواء القويسمة",
+     "lst",
+     2
+    ],
+    "cx": true,
+    "cl": false
+   }
+  ]
+ },
+ {
+  "id": "P064",
+  "group": "multi",
+  "turns": [
+   {
+    "q": "شو حرارة سحاب؟",
+    "i": [
+     "GEO_PLACE_STATS",
+     "GEO_AREA_METRIC",
+     "GEO_PRIORITY_SHARE"
+    ],
+    "pl": [
+     "لواء سحاب"
+    ],
+    "sc": "place",
+    "me": "lst",
+    "nu": [
+     "lst:liwa|لواء سحاب"
+    ],
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false
+   },
+   {
+    "q": "طيب قديش بتكلف نشجرها؟",
+    "i": [
+     "OUT_OF_SCOPE",
+     "GEO_METRIC_UNAVAILABLE",
+     "TRAFFIC_UNAVAILABLE",
+     "COMPLAINTS_UNAVAILABLE",
+     "UPLOADED_IMAGE_UNSUPPORTED",
+     "GEO_EAST_WEST_UNDEFINED",
+     "UNSUPPORTED_NEIGHBORHOOD"
+    ],
+    "rf": true
+   },
+   {
+    "q": "لو زدنا الشجر فيها 3 نقاط مئوية؟",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 3,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء سحاب"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees3:liwa|لواء سحاب"
+    ],
+    "cx": true
+   }
+  ]
+ },
+ {
+  "id": "P065",
+  "group": "multi",
+  "turns": [
+   {
+    "q": "زيد شجر ماركا 3%",
+    "i": [
+     "GEO_SCENARIO_UNIT_AMBIGUOUS"
+    ],
+    "cl": true
+   },
+   {
+    "q": "نقاط",
+    "i": [
+     "GEO_AREA_SCENARIO",
+     "SCENARIO_RUN"
+    ],
+    "ty": "trees",
+    "pp": 3,
+    "un": "°\\s*م|درجة",
+    "cl": false,
+    "rf": false,
+    "no": [
+     "وعد بتبريد مؤكد"
+    ],
+    "pl": [
+     "لواء ماركا"
+    ],
+    "sc": "place",
+    "nu": [
+     "treated@trees3:liwa|لواء ماركا"
+    ],
+    "cx": true
+   }
+  ]
+ }
+]

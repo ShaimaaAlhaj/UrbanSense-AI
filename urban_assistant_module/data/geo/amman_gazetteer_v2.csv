@@ -1,0 +1,641 @@
+﻿name_ar,name_en,kind,code,parent_ar,longitude,latitude,has_polygon,source,license
+المدينة,,gam_district,1,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+بسمان,,gam_district,2,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ماركا,,gam_district,3,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+النصر,,gam_district,4,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+اليرموك,,gam_district,5,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+راس العين,,gam_district,6,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+بدر,,gam_district,7,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+زهران,,gam_district,8,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+العبدلي,,gam_district,9,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+طارق,,gam_district,10,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+القويسمة وابو علندا والجويدة والرقيم,,gam_district,11,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+خريبة السوق وجاوا واليادودة,,gam_district,12,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام قصير والمقابلين والبنيات,,gam_district,13,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي السير,,gam_district,14,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+بدر الجديدة,,gam_district,15,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+صويلح,,gam_district,16,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+تلاع العلي وام السماق وخلدا,,gam_district,17,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجبيهة,,gam_district,18,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+شفا بدران,,gam_district,19,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ابو نصير,,gam_district,20,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+احد,,gam_district,21,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+مرج الحمام,,gam_district,22,أمانة عمان الكبرى,,,no,GAM GIS SDE.PLOTS DISTRICT_NAME (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل القلعة,,gam_neighbourhood,1,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي الحدادة,,gam_neighbourhood,2,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل الجوفة,,gam_neighbourhood,3,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المدرج,,gam_neighbourhood,4,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل التاج,,gam_neighbourhood,5,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي السرور,,gam_neighbourhood,5,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الهاشمي الجنوبي,,gam_neighbourhood,6,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المهاجرين,,gam_neighbourhood,7,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرجوم,,gam_neighbourhood,8,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+العدلية,,gam_neighbourhood,9,المدينة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+القصور,,gam_neighbourhood,1,بسمان,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل النزهة,,gam_neighbourhood,2,بسمان,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الهاشمي الشمالي,,gam_neighbourhood,3,بسمان,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجرن,,gam_neighbourhood,4,بسمان,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرواق,,gam_neighbourhood,5,بسمان,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+رغدان,,gam_neighbourhood,6,بسمان,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجندي,,gam_neighbourhood,0,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجيش,,gam_neighbourhood,0,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي العش,,gam_neighbourhood,0,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي القطار,,gam_neighbourhood,0,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المطار,,gam_neighbourhood,1,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+حمزة,,gam_neighbourhood,2,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الزهراء,,gam_neighbourhood,3,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المشيرفة,,gam_neighbourhood,4,ماركا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجيش,,gam_neighbourhood,0,النصر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الامير الحسن,,gam_neighbourhood,1,النصر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل النصر,,gam_neighbourhood,3,النصر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المنارة,,gam_neighbourhood,4,النصر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الربوة,,gam_neighbourhood,5,النصر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الاميرة عالية,,gam_neighbourhood,6,النصر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+صالحية العابد,,gam_neighbourhood,7,النصر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الاشرفية,,gam_neighbourhood,1,اليرموك,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+العوده,,gam_neighbourhood,2,اليرموك,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المنارة,,gam_neighbourhood,4,اليرموك,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل التاج,,gam_neighbourhood,5,اليرموك,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+النظيف,,gam_neighbourhood,1,راس العين,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الزهور,,gam_neighbourhood,2,راس العين,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الروضة,,gam_neighbourhood,3,راس العين,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام الحيران,,gam_neighbourhood,12,راس العين,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الذراع,,gam_neighbourhood,1,بدر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الاخضر,,gam_neighbourhood,2,بدر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الحمرانية,,gam_neighbourhood,3,بدر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الهلال,,gam_neighbourhood,4,بدر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الياسمين,,gam_neighbourhood,5,بدر,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل عمان,,gam_neighbourhood,1,زهران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+عبدون الشمالي,,gam_neighbourhood,2,زهران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرضوان,,gam_neighbourhood,3,زهران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام اذينة الشرقي,,gam_neighbourhood,4,زهران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+عبدون الجنوبي,,gam_neighbourhood,5,زهران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المهاجرين,,gam_neighbourhood,7,زهران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل اللويبدة,,gam_neighbourhood,1,العبدلي,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جبل الحسين,,gam_neighbourhood,2,العبدلي,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الشميساني,,gam_neighbourhood,3,العبدلي,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+مدينة الحسين للشباب,,gam_neighbourhood,4,العبدلي,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+غير  مسمى,,gam_neighbourhood,0,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+طبربور,,gam_neighbourhood,1,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الخزنة,,gam_neighbourhood,2,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الشهيد الشمالي,,gam_neighbourhood,3,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ابو عليا,,gam_neighbourhood,4,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+عين غزال,,gam_neighbourhood,5,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+رغدان,,gam_neighbourhood,6,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+عين رباط,,gam_neighbourhood,6,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الفيصل,,gam_neighbourhood,7,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الغابة,,gam_neighbourhood,8,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الشهيد الجنوبي,,gam_neighbourhood,9,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الامير الحسين بن عبدالله,,gam_neighbourhood,10,طارق,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+القويسمة,,gam_neighbourhood,1,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ابو علندا,,gam_neighbourhood,2,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الطيبة وخريبة السوق,,gam_neighbourhood,2,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+النهارية,,gam_neighbourhood,3,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المعادي,,gam_neighbourhood,4,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجويدة,,gam_neighbourhood,5,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+حطين,,gam_neighbourhood,6,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرقيم,,gam_neighbourhood,7,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+العروبة,,gam_neighbourhood,8,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+نزهة القويسمة,,gam_neighbourhood,9,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المغبة الشرقي,,gam_neighbourhood,10,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام نوارة,,gam_neighbourhood,11,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام الحيران,,gam_neighbourhood,12,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المغبة الغربي,,gam_neighbourhood,13,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+النهضة,,gam_neighbourhood,14,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الفخر,,gam_neighbourhood,15,القويسمة وابو علندا والجويدة والرقيم,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+اليادودة,,gam_neighbourhood,1,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الطيبة وخريبة السوق,,gam_neighbourhood,2,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الايمان,,gam_neighbourhood,3,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+غمدان,,gam_neighbourhood,4,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الابرار,,gam_neighbourhood,5,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الفرقان,,gam_neighbourhood,6,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الاندلس,,gam_neighbourhood,7,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+التقوى,,gam_neighbourhood,8,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الاحسان,,gam_neighbourhood,9,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جاوا الشمالي,,gam_neighbourhood,10,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+جاوا الجنوبي,,gam_neighbourhood,11,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الوفاء,,gam_neighbourhood,12,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+قباء,,gam_neighbourhood,13,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الصفاء,,gam_neighbourhood,14,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام الكندم,,gam_neighbourhood,15,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المجد,,gam_neighbourhood,16,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الامل,,gam_neighbourhood,17,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الهداية,,gam_neighbourhood,18,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الربيع,,gam_neighbourhood,19,خريبة السوق وجاوا واليادودة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام قصير,,gam_neighbourhood,1,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المقابلين,,gam_neighbourhood,2,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الحسنية,,gam_neighbourhood,3,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+البنيات الشمالي,,gam_neighbourhood,4,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+البنيات الجنوبي,,gam_neighbourhood,5,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الصحابة,,gam_neighbourhood,6,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الكرامة,,gam_neighbourhood,7,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الحرية,,gam_neighbourhood,8,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الديار,,gam_neighbourhood,8,ام قصير والمقابلين والبنيات,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الوادي الاخضر,,gam_neighbourhood,0,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الروابي,,gam_neighbourhood,1,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الصويفية,,gam_neighbourhood,2,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجندويل,,gam_neighbourhood,3,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرونق,,gam_neighbourhood,4,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي السير,,gam_neighbourhood,5,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الصناعة,,gam_neighbourhood,6,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+السهل,,gam_neighbourhood,7,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الديار,,gam_neighbourhood,8,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الظهير,,gam_neighbourhood,9,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الدمينة,,gam_neighbourhood,10,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الكرسي,,gam_neighbourhood,11,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام اذينة الغربي,,gam_neighbourhood,12,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الصنوبر,,gam_neighbourhood,13,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المدينة الطبية,,gam_neighbourhood,14,وادي السير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الكرم,,gam_neighbourhood,0,بدر الجديدة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرباحية,,gam_neighbourhood,1,بدر الجديدة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام الاسود,,gam_neighbourhood,2,بدر الجديدة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+بلال,,gam_neighbourhood,3,بدر الجديدة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الغروس,,gam_neighbourhood,4,بدر الجديدة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+السويسة,,gam_neighbourhood,5,بدر الجديدة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+زبدة,,gam_neighbourhood,6,بدر الجديدة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ميسلون,,gam_neighbourhood,1,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرحمانية,,gam_neighbourhood,2,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الحي الشرقي,,gam_neighbourhood,3,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+البشائر,,gam_neighbourhood,4,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الكمالية,,gam_neighbourhood,5,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الفضيلة,,gam_neighbourhood,7,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الحمر,,gam_neighbourhood,8,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الفروسية,,gam_neighbourhood,9,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+دابوق,,gam_neighbourhood,10,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+حدائق الحسين,,gam_neighbourhood,11,صويلح,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+السلام,,gam_neighbourhood,1,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام السماق,,gam_neighbourhood,2,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الخالدين,,gam_neighbourhood,3,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الصالحين,,gam_neighbourhood,4,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+التلاع الشرقي,,gam_neighbourhood,5,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+التلاع الشمالي,,gam_neighbourhood,6,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+بركة,,gam_neighbourhood,7,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+خلدا,,gam_neighbourhood,10,تلاع العلي وام السماق وخلدا,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام زويتينة,,gam_neighbourhood,1,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ابن عوف,,gam_neighbourhood,2,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+البلدية,,gam_neighbourhood,3,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+قطنة,,gam_neighbourhood,4,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرشيد,,gam_neighbourhood,5,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الصديق,,gam_neighbourhood,6,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجامعة,,gam_neighbourhood,7,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الكلية الاسلامية,,gam_neighbourhood,8,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المنصور,,gam_neighbourhood,9,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الريان,,gam_neighbourhood,10,الجبيهة,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الحكمه,,gam_neighbourhood,0,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المروج,,gam_neighbourhood,0,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+اليوبيل,,gam_neighbourhood,0,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+غير  مسمى,,gam_neighbourhood,0,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ذهيبة,,gam_neighbourhood,1,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ابو القرام,,gam_neighbourhood,2,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ياجوز,,gam_neighbourhood,5,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+مرج الفرس,,gam_neighbourhood,6,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام بلانة,,gam_neighbourhood,7,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+طاب كراع,,gam_neighbourhood,8,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الموحدين,,gam_neighbourhood,9,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+القصبات,,gam_neighbourhood,10,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام العروق,,gam_neighbourhood,11,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام حجير,,gam_neighbourhood,12,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ام شطيرات,,gam_neighbourhood,13,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+عيون الذيب,,gam_neighbourhood,14,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الكوم الشرقي,,gam_neighbourhood,15,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الكوم الغربي,,gam_neighbourhood,16,شفا بدران,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+السعادة,,gam_neighbourhood,2,ابو نصير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+البسالة,,gam_neighbourhood,3,ابو نصير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الامانة,,gam_neighbourhood,4,ابو نصير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المحبة,,gam_neighbourhood,5,ابو نصير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الفاروق,,gam_neighbourhood,6,ابو نصير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الضياء,,gam_neighbourhood,7,ابو نصير,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+ارميدان,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+البيضاء,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الجندي,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الخشافية,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+العبدلية,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+العليا,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الغباوي,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الماضونة الشرقي,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الماضونة الغربي,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+المناخر,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+قعفور,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي العش,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+وادي القطار,,gam_neighbourhood,0,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الرقيم,,gam_neighbourhood,7,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+النهضة,,gam_neighbourhood,14,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الفخر,,gam_neighbourhood,15,احد,,,no,GAM GIS SDE.PLOTS ZONING_NAME_A (ammancitygis.gov.jo),All rights reserved (c) 2024 GAM - permission required
+الموقر,Al Muwaqqar,osm_place_village,798869918,,36.1084556,31.8131043,no,OpenStreetMap place node,ODbL 1.0
+طبربور,Tabarbour,osm_place_neighbourhood,798899785,,35.947222,32.003056,no,OpenStreetMap place node,ODbL 1.0
+ياجوز,Yajuz,osm_place_neighbourhood,798899865,,35.916667,32.033333,no,OpenStreetMap place node,ODbL 1.0
+أم زويتينة,Um Zeweitina,osm_place_neighbourhood,798899875,,35.883333,32.033333,no,OpenStreetMap place node,ODbL 1.0
+الحرية,,osm_place_neighbourhood,798905091,,35.883333,31.9,no,OpenStreetMap place node,ODbL 1.0
+البنيات الجنوبية,Al Bunayyat,osm_place_neighbourhood,798906606,,35.883333,31.883333,no,OpenStreetMap place node,ODbL 1.0
+منطقة القويسمة,Al Quwaysimah,osm_place_suburb,798906612,,35.95,31.916667,no,OpenStreetMap place node,ODbL 1.0
+المحطة,Al Mahatta,osm_place_neighbourhood,798906941,,35.9665698,31.9662684,no,OpenStreetMap place node,ODbL 1.0
+عرجان الشرقية,Urjan al Sharqiyah,osm_place_neighbourhood,798906999,,35.9164787,31.9834585,no,OpenStreetMap place node,ODbL 1.0
+خربة شومر,Khirbat Shaumar,osm_place_neighbourhood,798914655,,36.0543452,32.0837784,no,OpenStreetMap place node,ODbL 1.0
+قلعة الزرقاء,Zerka,osm_place_village,798914669,,36.1000007,32.0833336,no,OpenStreetMap place node,ODbL 1.0
+خربة جريبة,Khirbat Jureiba,osm_place_village,798919361,,35.9997199,32.0491972,no,OpenStreetMap place node,ODbL 1.0
+أم البرك,Um al Burak,osm_place_village,798921627,,35.866667,31.816667,no,OpenStreetMap place node,ODbL 1.0
+بيت زرعة,Beit Zira,osm_place_village,798921650,,35.85,31.833333,no,OpenStreetMap place node,ODbL 1.0
+الحواسية,Al Hawasiya,osm_place_village,798921655,,35.85,31.816667,no,OpenStreetMap place node,ODbL 1.0
+أم القنافذ,Um al Qanafidh,osm_place_village,798921666,,35.833333,31.833333,no,OpenStreetMap place node,ODbL 1.0
+العال,Al Al,osm_place_village,798921668,,35.833333,31.816667,no,OpenStreetMap place node,ODbL 1.0
+البحاث الجنوبي,Al Behat,osm_place_village,798921682,,35.8,31.9,no,OpenStreetMap place node,ODbL 1.0
+حسبان,Hesban,osm_place_village,798922014,,35.8,31.8,no,OpenStreetMap place node,ODbL 1.0
+منطقة صويلح,Sweileh,osm_place_town,799014302,,35.838056,32.025,no,OpenStreetMap place node,ODbL 1.0
+عين الباشا,Ayn al Basha,osm_place_town,799014327,,35.830833,32.06,no,OpenStreetMap place node,ODbL 1.0
+رجم المضمار,Rujm al Midhmar,osm_place_village,799014409,,35.833333,32.066667,no,OpenStreetMap place node,ODbL 1.0
+ماحص,Mahis,osm_place_village,802856701,,35.766667,31.983333,no,OpenStreetMap place node,ODbL 1.0
+خربة العناب,Khirbat al Innab,osm_place_village,802856845,,35.75,32.016667,no,OpenStreetMap place node,ODbL 1.0
+أم الأسود,Um al Usud,osm_place_village,802856889,,35.7872681,31.9766375,no,OpenStreetMap place node,ODbL 1.0
+الفحيص,Al Fuhays,osm_place_village,802856920,,35.7689844,32.0097413,no,OpenStreetMap place node,ODbL 1.0
+الحمر,Ayn Hummar,osm_place_village,802858063,,35.816667,32.016667,no,OpenStreetMap place node,ODbL 1.0
+الثغرة,Al Thoghre,osm_place_village,802858146,,35.7172772,31.950362,no,OpenStreetMap place node,ODbL 1.0
+أم نوارة,Um Nuwwarah,osm_place_village,802858230,,35.7999946,31.9337133,no,OpenStreetMap place node,ODbL 1.0
+البصة,Al Bassah,osm_place_village,802858276,,35.783333,31.933333,no,OpenStreetMap place node,ODbL 1.0
+صافوط,Safut,osm_place_neighbourhood,802863101,,35.8332303,32.03364,no,OpenStreetMap place node,ODbL 1.0
+أم السماق,Um al Summaq,osm_place_neighbourhood,802863314,,35.85,31.983333,no,OpenStreetMap place node,ODbL 1.0
+خربة اليزيدية,Khirbat al Yazidiya,osm_place_village,802863343,,35.7831221,32.0660484,no,OpenStreetMap place node,ODbL 1.0
+المضاري,Al Mederi,osm_place_village,802863392,,35.783333,32.0672947,no,OpenStreetMap place node,ODbL 1.0
+رجم الشرائرة,Rujm al Sharairah,osm_place_neighbourhood,802863494,,35.833333,32.0,no,OpenStreetMap place node,ODbL 1.0
+أم رمانة,Um Rummanah,osm_place_village,802865915,,35.933333,32.1,no,OpenStreetMap place node,ODbL 1.0
+المدورة,Al Mudeware,osm_place_village,802865981,,35.8500216,32.0836675,no,OpenStreetMap place node,ODbL 1.0
+خربة الشباك,Khirbat al Shubbak,osm_place_village,802865989,,35.783333,32.083333,no,OpenStreetMap place node,ODbL 1.0
+عين خنيزير,Ayn Khunayzir,osm_place_village,802866011,,35.8,32.083333,no,OpenStreetMap place node,ODbL 1.0
+الرجيب,Al Rajib,osm_place_village,802869057,,35.9840615,31.8994975,no,OpenStreetMap place node,ODbL 1.0
+ماركا الشمالية,Marka Alshamalia,osm_place_neighbourhood,802869091,,35.985283,31.9807545,no,OpenStreetMap place node,ODbL 1.0
+المبرك,Al Mabrak,osm_place_neighbourhood,802869109,,35.983333,31.933333,no,OpenStreetMap place node,ODbL 1.0
+أم الكندم,Um al Kundum,osm_place_village,802869160,,35.883333,31.85,no,OpenStreetMap place node,ODbL 1.0
+اليادودة,Al Yaduda,osm_place_neighbourhood,802869174,,35.916667,31.85,no,OpenStreetMap place node,ODbL 1.0
+قرية سالم,Qurayyat Salim,osm_place_village,802869209,,35.966667,31.85,no,OpenStreetMap place node,ODbL 1.0
+خربة الرصيفة,Khirbat al Rusayfah,osm_place_neighbourhood,802869965,,36.016667,32.016667,no,OpenStreetMap place node,ODbL 1.0
+التنيب,Al Tuneib,osm_place_village,802870167,,35.95,31.8,no,OpenStreetMap place node,ODbL 1.0
+السامك,Al Samik,osm_place_village,802870241,,35.85,31.8,no,OpenStreetMap place node,ODbL 1.0
+المشيرفة,Al Musheirife,osm_place_village,802870259,,36.052778,31.900556,no,OpenStreetMap place node,ODbL 1.0
+عوجان الشرقي,Awajan al Sharqi,osm_place_village,802925101,,36.083333,32.033333,no,OpenStreetMap place node,ODbL 1.0
+جناعة,Jannaa,osm_place_neighbourhood,802925118,,36.0891802,32.0538556,no,OpenStreetMap place node,ODbL 1.0
+خربة خو,Khirbat Khaw,osm_place_village,802925195,,36.133333,32.083333,no,OpenStreetMap place node,ODbL 1.0
+الصويفية,Sweifieh,osm_place_neighbourhood,996191784,,35.8638771,31.958369,no,OpenStreetMap place node,ODbL 1.0
+شفا بدران,,osm_place_suburb,1923515191,,35.9072147,32.0401622,no,OpenStreetMap place node,ODbL 1.0
+دابوق,Dabouq,osm_place_town,2859219638,,35.8113021,31.9880592,no,OpenStreetMap place node,ODbL 1.0
+ماركا الجنوبية,South Marka,osm_place_neighbourhood,3312713071,,35.9797877,31.9619919,no,OpenStreetMap place node,ODbL 1.0
+اسكان ماركا القديم,,osm_place_neighbourhood,3315345898,,36.023799,31.9887311,no,OpenStreetMap place node,ODbL 1.0
+اسكان ماركا الجديد,,osm_place_neighbourhood,3315345899,,36.0202913,31.9843106,no,OpenStreetMap place node,ODbL 1.0
+التطوير الحضري,,osm_place_neighbourhood,3315345900,,36.0188793,31.988808,no,OpenStreetMap place node,ODbL 1.0
+عراق الأمير,Iraq Al-Amir,osm_place_town,3678868875,,35.7538951,31.9150722,no,OpenStreetMap place node,ODbL 1.0
+الزواهرة,Al Zawahrah,osm_place_neighbourhood,3987014159,,36.0689714,32.0653302,no,OpenStreetMap place node,ODbL 1.0
+حي معصوم,Hayy Maasoum,osm_place_neighbourhood,3987069937,,36.0759434,32.0781575,no,OpenStreetMap place node,ODbL 1.0
+حي الجنينة,Al Jinainah,osm_place_neighbourhood,3988759008,,36.0665052,32.0736845,no,OpenStreetMap place node,ODbL 1.0
+وادي الحجر,Wadi Al-Hajar,osm_place_neighbourhood,3992495132,,36.0886617,32.0410614,no,OpenStreetMap place node,ODbL 1.0
+الجاردنز,Gardens,osm_place_neighbourhood,4003468941,,35.8806996,31.9853265,no,OpenStreetMap place node,ODbL 1.0
+الرابية,Rabyeh,osm_place_neighbourhood,4003468991,,35.8837307,31.9738582,no,OpenStreetMap place node,ODbL 1.0
+الزرقاء الجديدة,New Zarqa,osm_place_town,4011090994,,36.0964475,32.0880545,no,OpenStreetMap place node,ODbL 1.0
+حي الكرسي,Al-Kursi,osm_place_neighbourhood,4011090996,,35.8270732,31.9658376,no,OpenStreetMap place node,ODbL 1.0
+مدينة الشرق,Orient City,osm_place_town,4013661913,,36.1209984,32.0566025,no,OpenStreetMap place node,ODbL 1.0
+العبدلي,Abdali,osm_place_neighbourhood,4013679415,,35.9187494,31.9593159,no,OpenStreetMap place node,ODbL 1.0
+جبل اللويبدة,Jabal Al-Webdeh,osm_place_neighbourhood,4013679418,,35.9278599,31.9557097,no,OpenStreetMap place node,ODbL 1.0
+منطقة مرج الحمام,Marj Al-hamam,osm_place_suburb,4064715581,,35.8517493,31.9016521,no,OpenStreetMap place node,ODbL 1.0
+رغدان,,osm_place_neighbourhood,4066545699,,35.9560974,31.978005,no,OpenStreetMap place node,ODbL 1.0
+حي الحسين,Hayy Al-Hussein,osm_place_neighbourhood,4136972714,,36.0772916,32.069178,no,OpenStreetMap place node,ODbL 1.0
+البتراوي,Al Batrawi,osm_place_neighbourhood,4139592393,,36.0877425,32.0955383,no,OpenStreetMap place node,ODbL 1.0
+الجبل الأبيض,Al-Jabal Al-Abyad,osm_place_neighbourhood,4172845356,,36.0782861,32.0523529,no,OpenStreetMap place node,ODbL 1.0
+جبل طارق,Jabal Tareq,osm_place_neighbourhood,4172845357,,36.099097,32.0436941,no,OpenStreetMap place node,ODbL 1.0
+حي رمزي,Hay Ramzi,osm_place_neighbourhood,4220607821,,36.0829024,32.0771978,no,OpenStreetMap place node,ODbL 1.0
+حي الضباط,,osm_place_neighbourhood,4220680929,,36.0866959,32.0572366,no,OpenStreetMap place node,ODbL 1.0
+الكمالية,Al Kamaleyah,osm_place_suburb,4232938787,,35.8259522,32.0294262,no,OpenStreetMap place node,ODbL 1.0
+جبل الأمير حسن,,osm_place_neighbourhood,4232939389,,36.0669543,32.04071,no,OpenStreetMap place node,ODbL 1.0
+منطقة أبو نصير,Abu-Nusair,osm_place_suburb,4267496190,,35.8805481,32.0519988,no,OpenStreetMap place node,ODbL 1.0
+الجندويل,Al-Jandaweel,osm_place_neighbourhood,4267496192,,35.8406273,31.9606811,no,OpenStreetMap place node,ODbL 1.0
+منطقة وادي السير,Wadi Al-Seer,osm_place_suburb,4267499255,,35.8299165,31.9545949,no,OpenStreetMap place node,ODbL 1.0
+تلاع العلي,Tila' Al-Ali,osm_place_neighbourhood,4268898426,,35.8651445,32.0088886,no,OpenStreetMap place node,ODbL 1.0
+جبل الأميرة رحمة,,osm_place_suburb,4281238232,,36.0816644,32.0477883,no,OpenStreetMap place node,ODbL 1.0
+الجبل الشمالي,Al Jabal Al Shamali,osm_place_neighbourhood,4281262677,,36.0406394,32.0288589,no,OpenStreetMap place node,ODbL 1.0
+حي الرشيد,Hay Al Rasheed,osm_place_neighbourhood,4281290429,,36.0196186,32.0272628,no,OpenStreetMap place node,ODbL 1.0
+المدينة المنورة,,osm_place_neighbourhood,4293744142,,36.0537928,32.0580548,no,OpenStreetMap place node,ODbL 1.0
+منطقة طارق,,osm_place_suburb,4301448530,,35.944708,31.9929547,no,OpenStreetMap place node,ODbL 1.0
+حي البستان,,osm_place_neighbourhood,4301450763,,36.0714009,32.0772117,no,OpenStreetMap place node,ODbL 1.0
+حي الفلاح,,osm_place_neighbourhood,4301474846,,36.0634584,32.0368228,no,OpenStreetMap place node,ODbL 1.0
+حي القمر,,osm_place_neighbourhood,4301474847,,36.0633352,32.0633225,no,OpenStreetMap place node,ODbL 1.0
+حي الأمير شاكر,,osm_place_neighbourhood,4301474848,,36.0761054,32.0729691,no,OpenStreetMap place node,ODbL 1.0
+حي النزهة,Hay Al-Nozha,osm_place_suburb,4306960336,,36.0812522,32.0616069,no,OpenStreetMap place node,ODbL 1.0
+الشميساني,Shmesani,osm_place_neighbourhood,5628209417,,35.896883,31.9734798,no,OpenStreetMap place node,ODbL 1.0
+البيادر,Bayader,osm_place_neighbourhood,5628209418,,35.8387542,31.9468458,no,OpenStreetMap place node,ODbL 1.0
+جبل الحسين,Jabal Al-Husain,osm_place_neighbourhood,5628209419,,35.9176969,31.9674546,no,OpenStreetMap place node,ODbL 1.0
+جبل عمان,Jabal Amman,osm_place_neighbourhood,5628210121,,35.9214735,31.9507057,no,OpenStreetMap place node,ODbL 1.0
+البلد,Downtown,osm_place_neighbourhood,5628210122,,35.9354156,31.9502369,no,OpenStreetMap place node,ODbL 1.0
+جبل الأشرفية,Jabal al-Ashrafiyeh,osm_place_neighbourhood,7112786602,,35.9377277,31.9410464,no,OpenStreetMap place node,ODbL 1.0
+الذراع,,osm_place_neighbourhood,7487669949,,35.9162999,31.9318548,no,OpenStreetMap place node,ODbL 1.0
+المقابلين,,osm_place_neighbourhood,7487706050,,35.9125073,31.9028128,no,OpenStreetMap place node,ODbL 1.0
+الروضة,,osm_place_neighbourhood,7487707212,,35.9209803,31.9156211,no,OpenStreetMap place node,ODbL 1.0
+الياسمين,,osm_place_neighbourhood,7487708938,,35.8889266,31.915556,no,OpenStreetMap place node,ODbL 1.0
+الحسنية,,osm_place_neighbourhood,7487712883,,35.8971795,31.9065117,no,OpenStreetMap place node,ODbL 1.0
+حطين,,osm_place_neighbourhood,7487714505,,35.9280465,31.8922157,no,OpenStreetMap place node,ODbL 1.0
+أم قصير,,osm_place_neighbourhood,7487724231,,35.9121885,31.8927572,no,OpenStreetMap place node,ODbL 1.0
+الأخضر,,osm_place_neighbourhood,7487734354,,35.9138238,31.9367533,no,OpenStreetMap place node,ODbL 1.0
+نزال,,osm_place_neighbourhood,7488791004,,35.9129861,31.9327799,no,OpenStreetMap place node,ODbL 1.0
+النظيف,,osm_place_neighbourhood,7489148734,,35.9263549,31.9371484,no,OpenStreetMap place node,ODbL 1.0
+أم الحيران,,osm_place_neighbourhood,7489168943,,35.9391537,31.9072724,no,OpenStreetMap place node,ODbL 1.0
+منطقة المقابلين,,osm_place_suburb,7489174028,,35.9041164,31.896258,no,OpenStreetMap place node,ODbL 1.0
+المعادي,,osm_place_neighbourhood,7489187407,,35.9598581,31.9149958,no,OpenStreetMap place node,ODbL 1.0
+أم نوارة,,osm_place_neighbourhood,7489201307,,35.9614264,31.9300778,no,OpenStreetMap place node,ODbL 1.0
+الايمان,,osm_place_neighbourhood,7489625837,,35.9450223,31.8728612,no,OpenStreetMap place node,ODbL 1.0
+الرقيم,,osm_place_neighbourhood,7489627556,,35.9887087,31.8916972,no,OpenStreetMap place node,ODbL 1.0
+جاوا الجنوبي,,osm_place_neighbourhood,7489654767,,35.9315096,31.8535426,no,OpenStreetMap place node,ODbL 1.0
+الوفاء,,osm_place_neighbourhood,7489658042,,35.9485665,31.8418803,no,OpenStreetMap place node,ODbL 1.0
+جاوا,,osm_place_suburb,7489665448,,35.9350331,31.8594266,no,OpenStreetMap place node,ODbL 1.0
+الاحسان,,osm_place_neighbourhood,7489665453,,35.9502318,31.8647537,no,OpenStreetMap place node,ODbL 1.0
+جاوا الشمالي,,osm_place_neighbourhood,7489666368,,35.934706,31.8640537,no,OpenStreetMap place node,ODbL 1.0
+التقوى,,osm_place_neighbourhood,7489674013,,35.9714131,31.8681306,no,OpenStreetMap place node,ODbL 1.0
+الجويدة,,osm_place_neighbourhood,7489679230,,35.9432285,31.890927,no,OpenStreetMap place node,ODbL 1.0
+الطيبة وخريبة السوق,,osm_place_neighbourhood,7489686972,,35.9249532,31.8704597,no,OpenStreetMap place node,ODbL 1.0
+العوده,,osm_place_neighbourhood,7489700976,,35.9413014,31.9309468,no,OpenStreetMap place node,ODbL 1.0
+جبل التاج,,osm_place_neighbourhood,7489712984,,35.9502887,31.9493412,no,OpenStreetMap place node,ODbL 1.0
+اللبن,,osm_place_village,7489718826,,35.9616842,31.8239909,no,OpenStreetMap place node,ODbL 1.0
+الهلال,,osm_place_neighbourhood,7489721283,,35.8985896,31.9304232,no,OpenStreetMap place node,ODbL 1.0
+الحمرانية,,osm_place_neighbourhood,7489737062,,35.9027319,31.9202187,no,OpenStreetMap place node,ODbL 1.0
+الأميرة عالية,,osm_place_neighbourhood,7489748141,,35.9772742,31.9415121,no,OpenStreetMap place node,ODbL 1.0
+منطقة اليرموك,,osm_place_suburb,7489752744,,35.9381443,31.9356438,no,OpenStreetMap place node,ODbL 1.0
+الربوة,,osm_place_neighbourhood,7489764006,,35.9869436,31.9495863,no,OpenStreetMap place node,ODbL 1.0
+جبل النصر,,osm_place_neighbourhood,7489765057,,35.9639499,31.9605353,no,OpenStreetMap place node,ODbL 1.0
+المنارة,,osm_place_neighbourhood,7489766401,,35.9619222,31.9448458,no,OpenStreetMap place node,ODbL 1.0
+الأمير الحسن,,osm_place_neighbourhood,7489773575,,35.9728259,31.9588223,no,OpenStreetMap place node,ODbL 1.0
+صالحية العابد,,osm_place_neighbourhood,7489777601,,35.9994638,31.9553373,no,OpenStreetMap place node,ODbL 1.0
+منطقة رأس العين,,osm_place_suburb,7489808015,,35.9277181,31.9308116,no,OpenStreetMap place node,ODbL 1.0
+أبو صوانة,,osm_place_neighbourhood,7489928717,,35.9831394,31.880806,no,OpenStreetMap place node,ODbL 1.0
+المغبة الشرقي,,osm_place_neighbourhood,7489931225,,35.9733278,31.8852819,no,OpenStreetMap place node,ODbL 1.0
+الصحابة,,osm_place_neighbourhood,7510440136,,35.8751431,31.9078221,no,OpenStreetMap place node,ODbL 1.0
+جبل الجوفة,,osm_place_neighbourhood,7510441339,,35.9517202,31.9532089,no,OpenStreetMap place node,ODbL 1.0
+العدلية,,osm_place_neighbourhood,7510461411,,35.9280808,31.958683,no,OpenStreetMap place node,ODbL 1.0
+القصور,,osm_place_neighbourhood,7510462212,,35.9376175,31.9595293,no,OpenStreetMap place node,ODbL 1.0
+وادي الحدادة,,osm_place_neighbourhood,7510466880,,35.9317051,31.9598951,no,OpenStreetMap place node,ODbL 1.0
+التلاع الشرقي,,osm_place_neighbourhood,7528773147,,35.8773417,31.9834051,no,OpenStreetMap place node,ODbL 1.0
+بركة,,osm_place_neighbourhood,7528818554,,35.8790916,31.9900071,no,OpenStreetMap place node,ODbL 1.0
+أم حجير,,osm_place_neighbourhood,7528833833,,35.8881938,32.0452701,no,OpenStreetMap place node,ODbL 1.0
+المحبة,,osm_place_neighbourhood,7528838503,,35.8791308,32.0478607,no,OpenStreetMap place node,ODbL 1.0
+منطقة ناعور,,osm_place_suburb,7528884902,,35.8201986,31.8704106,no,OpenStreetMap place node,ODbL 1.0
+التلاع الشمالي,,osm_place_neighbourhood,7529845542,,35.8654389,31.9985676,no,OpenStreetMap place node,ODbL 1.0
+منطقة تلاع العلي,,osm_place_suburb,7529858090,,35.8662013,31.9946531,no,OpenStreetMap place node,ODbL 1.0
+الخالدين,,osm_place_neighbourhood,7529860034,,35.8481028,32.0011053,no,OpenStreetMap place node,ODbL 1.0
+منطقة بسمان,,osm_place_suburb,7529869944,,35.9239446,31.9876803,no,OpenStreetMap place node,ODbL 1.0
+خلدا,,osm_place_neighbourhood,7529873448,,35.8448489,31.9900572,no,OpenStreetMap place node,ODbL 1.0
+الهاشمي الشمالي,,osm_place_neighbourhood,7529892953,,35.9588989,31.9702644,no,OpenStreetMap place node,ODbL 1.0
+الهاشمي الجنوبي,,osm_place_neighbourhood,7529905348,,35.9527754,31.9621867,no,OpenStreetMap place node,ODbL 1.0
+الروابي,Al-Rawabi,osm_place_neighbourhood,7529913601,,35.8557533,31.9656982,no,OpenStreetMap place node,ODbL 1.0
+ام اذينة الغربي,,osm_place_neighbourhood,7529924358,,35.8680279,31.9680516,no,OpenStreetMap place node,ODbL 1.0
+ام اذينة الشرقي,,osm_place_neighbourhood,7529942022,,35.8739473,31.9668244,no,OpenStreetMap place node,ODbL 1.0
+السهل,,osm_place_neighbourhood,7529942903,,35.8539063,31.9557393,no,OpenStreetMap place node,ODbL 1.0
+الرحمانية,,osm_place_neighbourhood,7529970706,,35.832703,32.0116399,no,OpenStreetMap place node,ODbL 1.0
+عبدون الجنوبي,Southern Abdoun,osm_place_neighbourhood,7529970842,,35.885959,31.9412478,no,OpenStreetMap place node,ODbL 1.0
+البنيات الشمالي,,osm_place_neighbourhood,7529971606,,35.8868261,31.8916051,no,OpenStreetMap place node,ODbL 1.0
+الفضيلة,,osm_place_neighbourhood,7530349772,,35.8541843,32.0199059,no,OpenStreetMap place node,ODbL 1.0
+البشائر,,osm_place_neighbourhood,7530380190,,35.8490988,32.013291,no,OpenStreetMap place node,ODbL 1.0
+الظهير,,osm_place_neighbourhood,7533584458,,35.8532555,31.9162918,no,OpenStreetMap place node,ODbL 1.0
+الرونق,,osm_place_neighbourhood,7533612729,,35.8403752,31.9498506,no,OpenStreetMap place node,ODbL 1.0
+منطقة النصر,,osm_place_suburb,7533627218,,35.9667846,31.9526184,no,OpenStreetMap place node,ODbL 1.0
+المدينة الطبية,,osm_place_neighbourhood,7533628433,,35.8288568,31.9808073,no,OpenStreetMap place node,ODbL 1.0
+الصناعة,,osm_place_neighbourhood,7533640728,,35.8425131,31.9396977,no,OpenStreetMap place node,ODbL 1.0
+الرباحية,,osm_place_neighbourhood,7533759804,,35.8140554,31.9737278,no,OpenStreetMap place node,ODbL 1.0
+الامير حسن,,osm_place_neighbourhood,7537271981,,36.0771644,32.0385833,no,OpenStreetMap place node,ODbL 1.0
+الملك طلال,,osm_place_neighbourhood,7537290498,,36.072655,32.0338859,no,OpenStreetMap place node,ODbL 1.0
+الامير حمزه,,osm_place_neighbourhood,7537315365,,36.0712177,32.0557007,no,OpenStreetMap place node,ODbL 1.0
+الدويك,,osm_place_neighbourhood,7537316327,,36.0564591,32.0469139,no,OpenStreetMap place node,ODbL 1.0
+ام بياضة,,osm_place_neighbourhood,7537323920,,36.0625986,32.0521819,no,OpenStreetMap place node,ODbL 1.0
+الاسكان,,osm_place_neighbourhood,7537383043,,36.1054231,32.0875511,no,OpenStreetMap place node,ODbL 1.0
+الفيصل,,osm_place_neighbourhood,7537444652,,35.9708804,32.0106148,no,OpenStreetMap place node,ODbL 1.0
+ابو عليا,Abu Alia,osm_place_neighbourhood,7537469042,,35.9584507,32.0045936,no,OpenStreetMap place node,ODbL 1.0
+عين رباط,,osm_place_neighbourhood,7537470412,,35.9743178,32.0071695,no,OpenStreetMap place node,ODbL 1.0
+منطقة ماركا,,osm_place_suburb,7537470429,,35.9801466,31.9777206,no,OpenStreetMap place node,ODbL 1.0
+حي المطار,,osm_place_neighbourhood,7537477977,,35.984868,31.9770765,no,OpenStreetMap place node,ODbL 1.0
+عين غزال,,osm_place_neighbourhood,7537508167,,35.9770477,31.9961426,no,OpenStreetMap place node,ODbL 1.0
+الزهراء,,osm_place_neighbourhood,7537515116,,35.9980167,31.980814,no,OpenStreetMap place node,ODbL 1.0
+حمزة,,osm_place_neighbourhood,7537522159,,35.9916274,31.9878235,no,OpenStreetMap place node,ODbL 1.0
+الاميرة هيا,,osm_place_neighbourhood,7537613788,,36.0431638,32.0687594,no,OpenStreetMap place node,ODbL 1.0
+قرطبة,,osm_place_neighbourhood,7537616291,,36.0575645,32.068689,no,OpenStreetMap place node,ODbL 1.0
+الجبر,,osm_place_neighbourhood,7537620445,,36.0518362,32.0690103,no,OpenStreetMap place node,ODbL 1.0
+الجبيهة,Al-Jubaiha,osm_place_town,7537653776,,35.8819325,32.0189025,no,OpenStreetMap place node,ODbL 1.0
+الرشيد,,osm_place_neighbourhood,7537666093,,35.8926404,31.9969586,no,OpenStreetMap place node,ODbL 1.0
+الصديق,,osm_place_neighbourhood,7537671629,,35.8881261,32.0118171,no,OpenStreetMap place node,ODbL 1.0
+البلدية,,osm_place_neighbourhood,7537687185,,35.8651188,32.0245135,no,OpenStreetMap place node,ODbL 1.0
+برخ,,osm_place_neighbourhood,7537742070,,36.096603,32.0836897,no,OpenStreetMap place node,ODbL 1.0
+الامير محمد,,osm_place_neighbourhood,7537743095,,36.0934411,32.0797735,no,OpenStreetMap place node,ODbL 1.0
+ابن سينا,,osm_place_neighbourhood,7537744978,,36.1021072,32.0820812,no,OpenStreetMap place node,ODbL 1.0
+الشيوخ,,osm_place_neighbourhood,7537745728,,36.1006444,32.0792434,no,OpenStreetMap place node,ODbL 1.0
+الحديقة,,osm_place_neighbourhood,7537748100,,36.0858451,32.0598517,no,OpenStreetMap place node,ODbL 1.0
+منطقة التطوير,,osm_place_suburb,7537845238,,36.053595,31.9967568,no,OpenStreetMap place node,ODbL 1.0
+حي النعير,,osm_place_neighbourhood,7537885141,,35.8048629,31.9540281,no,OpenStreetMap place node,ODbL 1.0
+منطقة بدر,,osm_place_suburb,7537887410,,35.9069621,31.9307151,no,OpenStreetMap place node,ODbL 1.0
+منطقة زهران,,osm_place_suburb,7537893769,,35.9041397,31.9542665,no,OpenStreetMap place node,ODbL 1.0
+حي وادي السير,,osm_place_neighbourhood,7537900037,,35.8274618,31.9541388,no,OpenStreetMap place node,ODbL 1.0
+حي بلال,,osm_place_neighbourhood,7537908310,,35.7987912,31.9639595,no,OpenStreetMap place node,ODbL 1.0
+مكة المكرمة,,osm_place_neighbourhood,7538073092,,36.0417492,32.0482493,no,OpenStreetMap place node,ODbL 1.0
+الفرقان,,osm_place_neighbourhood,7538851138,,35.8944792,31.8805358,no,OpenStreetMap place node,ODbL 1.0
+ام الجدايل,,osm_place_neighbourhood,7538862167,,35.8934925,31.8858058,no,OpenStreetMap place node,ODbL 1.0
+الجندي,,osm_place_neighbourhood,7538971730,,36.0809156,32.0263587,no,OpenStreetMap place node,ODbL 1.0
+المشيرفة,,osm_place_neighbourhood,7542366355,,35.9954682,32.0015919,no,OpenStreetMap place node,ODbL 1.0
+مخيم حطين,Marka camp,osm_place_neighbourhood,7542395887,,36.0200171,32.0074013,no,OpenStreetMap place node,ODbL 1.0
+اليرموك,,osm_place_neighbourhood,7542414222,,36.0546705,32.0271053,no,OpenStreetMap place node,ODbL 1.0
+منطقة احد,,osm_place_suburb,7542445322,,36.0326446,31.8875652,no,OpenStreetMap place node,ODbL 1.0
+الزهور,,osm_place_neighbourhood,7545990379,,35.9234606,31.9204466,no,OpenStreetMap place node,ODbL 1.0
+منطقة المدينة,,osm_place_suburb,7546179365,,35.9288274,31.9450446,no,OpenStreetMap place node,ODbL 1.0
+الشهيد الجنوبي,,osm_place_neighbourhood,7546188607,,35.957817,31.9865243,no,OpenStreetMap place node,ODbL 1.0
+الشهيد الشمالي,,osm_place_neighbourhood,7546199793,,35.9563258,31.992027,no,OpenStreetMap place node,ODbL 1.0
+الصالحين,,osm_place_neighbourhood,7546215498,,35.8547899,31.9885966,no,OpenStreetMap place node,ODbL 1.0
+الامير الحسين بن عبدالله,,osm_place_neighbourhood,7548427817,,35.936023,32.020072,no,OpenStreetMap place node,ODbL 1.0
+الامانة,,osm_place_neighbourhood,7548427818,,35.8745285,32.0624637,no,OpenStreetMap place node,ODbL 1.0
+الاسكان,,osm_place_neighbourhood,7548427819,,35.7172055,32.0465944,no,OpenStreetMap place node,ODbL 1.0
+اسكان المهندسين,,osm_place_neighbourhood,7548427821,,35.7371608,32.0486606,no,OpenStreetMap place node,ODbL 1.0
+اسكان الجمارك,,osm_place_neighbourhood,7548427824,,35.7882958,32.0449564,no,OpenStreetMap place node,ODbL 1.0
+ابو طاره,,osm_place_neighbourhood,7548427828,,35.7838907,32.036684,no,OpenStreetMap place node,ODbL 1.0
+ابو القيقب,,osm_place_neighbourhood,7548427829,,35.7002008,32.0406718,no,OpenStreetMap place node,ODbL 1.0
+ابو القرام,,osm_place_neighbourhood,7548427830,,35.9043831,32.0632265,no,OpenStreetMap place node,ODbL 1.0
+الفرزة,,osm_place_neighbourhood,7548428979,,35.7522644,32.0433363,no,OpenStreetMap place node,ODbL 1.0
+الفاروق,,osm_place_neighbourhood,7548428980,,35.8874876,32.0584445,no,OpenStreetMap place node,ODbL 1.0
+الغابة,,osm_place_neighbourhood,7548428981,,35.9518285,32.0139983,no,OpenStreetMap place node,ODbL 1.0
+العلالي,,osm_place_neighbourhood,7548428983,,35.7715935,32.0007136,no,OpenStreetMap place node,ODbL 1.0
+حي الزعتري,,osm_place_neighbourhood,7548453705,,35.7520501,32.0707187,no,OpenStreetMap place node,ODbL 1.0
+حي الربيدي,,osm_place_neighbourhood,7548453707,,35.7801515,32.0620986,no,OpenStreetMap place node,ODbL 1.0
+حي الذراع,,osm_place_neighbourhood,7548453708,,35.8131954,31.9339672,no,OpenStreetMap place node,ODbL 1.0
+حي الدفيانة,,osm_place_neighbourhood,7548453710,,35.766844,31.953787,no,OpenStreetMap place node,ODbL 1.0
+حي الحليلة,,osm_place_neighbourhood,7548453711,,35.7089022,32.029788,no,OpenStreetMap place node,ODbL 1.0
+حي الحديب,,osm_place_neighbourhood,7548453714,,35.7759373,32.0906178,no,OpenStreetMap place node,ODbL 1.0
+حي الجدعة,,osm_place_neighbourhood,7548453716,,35.7282132,32.037262,no,OpenStreetMap place node,ODbL 1.0
+البلد,,osm_place_neighbourhood,7548465710,,35.7662046,32.0070008,no,OpenStreetMap place node,ODbL 1.0
+البقعان,,osm_place_neighbourhood,7548465712,,35.7374639,32.0595783,no,OpenStreetMap place node,ODbL 1.0
+البسالة,,osm_place_neighbourhood,7548465713,,35.8802372,32.0542538,no,OpenStreetMap place node,ODbL 1.0
+البحيرة,,osm_place_neighbourhood,7548465716,,35.7273892,32.055186,no,OpenStreetMap place node,ODbL 1.0
+الامير حمزة,,osm_place_neighbourhood,7548465719,,35.9317192,32.0453261,no,OpenStreetMap place node,ODbL 1.0
+حي اكلة الكاشف,,osm_place_neighbourhood,7548472332,,35.7543464,31.9546115,no,OpenStreetMap place node,ODbL 1.0
+بركة العامرية,,osm_place_neighbourhood,7548472336,,35.7477315,32.0533991,no,OpenStreetMap place node,ODbL 1.0
+بدر الجديدة,,osm_place_neighbourhood,7548472337,,35.7808427,31.9664246,no,OpenStreetMap place node,ODbL 1.0
+بئر السبيل الشرقي,,osm_place_neighbourhood,7548472338,,35.7690335,31.9621793,no,OpenStreetMap place node,ODbL 1.0
+ام شطيرات,,osm_place_neighbourhood,7548472339,,35.9035761,32.0810351,no,OpenStreetMap place node,ODbL 1.0
+ام بلانة,,osm_place_neighbourhood,7548472340,,35.9134626,32.0742482,no,OpenStreetMap place node,ODbL 1.0
+ام انجاصة,,osm_place_neighbourhood,7548472341,,35.8080617,32.0867403,no,OpenStreetMap place node,ODbL 1.0
+وسط البلد,,osm_place_neighbourhood,7548478881,,35.7290472,32.035468,no,OpenStreetMap place node,ODbL 1.0
+وادي الحور,,osm_place_neighbourhood,7548478883,,35.7701637,32.077735,no,OpenStreetMap place node,ODbL 1.0
+وادي الازرق,,osm_place_neighbourhood,7548478884,,35.7334218,32.0064162,no,OpenStreetMap place node,ODbL 1.0
+حي القسام,,osm_place_neighbourhood,7548479498,,35.7137577,32.0171769,no,OpenStreetMap place node,ODbL 1.0
+حي القبة,,osm_place_neighbourhood,7548479499,,35.7832161,31.9711072,no,OpenStreetMap place node,ODbL 1.0
+حي الفروسية,,osm_place_neighbourhood,7548479500,,35.802467,32.0258176,no,OpenStreetMap place node,ODbL 1.0
+حي الغروس الغربي,,osm_place_neighbourhood,7548479501,,35.7801446,31.9619907,no,OpenStreetMap place node,ODbL 1.0
+حي الغروس الشرقي,,osm_place_neighbourhood,7548479502,,35.776163,31.9581231,no,OpenStreetMap place node,ODbL 1.0
+حي العيزرية,,osm_place_neighbourhood,7548479503,,35.7229438,32.036745,no,OpenStreetMap place node,ODbL 1.0
+حي العوايشة,,osm_place_neighbourhood,7548479505,,35.7932215,32.0320228,no,OpenStreetMap place node,ODbL 1.0
+حي الصنوبر,,osm_place_neighbourhood,7548479506,,35.8231217,31.9428906,no,OpenStreetMap place node,ODbL 1.0
+حي الصافح والبقيع,,osm_place_neighbourhood,7548479509,,35.711862,32.0370749,no,OpenStreetMap place node,ODbL 1.0
+حي الشفا,,osm_place_neighbourhood,7548479510,,35.7598521,32.047251,no,OpenStreetMap place node,ODbL 1.0
+حي الشجرة,,osm_place_neighbourhood,7548479511,,35.7343275,32.0971692,no,OpenStreetMap place node,ODbL 1.0
+حي السويسة,,osm_place_neighbourhood,7548479512,,35.7613145,31.953124,no,OpenStreetMap place node,ODbL 1.0
+حي السرور,,osm_place_neighbourhood,7548479514,,35.779019,32.0430425,no,OpenStreetMap place node,ODbL 1.0
+حي السرايا,,osm_place_neighbourhood,7548479515,,35.7246682,32.0388547,no,OpenStreetMap place node,ODbL 1.0
+حي السحلولية,,osm_place_neighbourhood,7548479516,,35.7980897,32.08792,no,OpenStreetMap place node,ODbL 1.0
+ذهيبة,,osm_place_neighbourhood,7548483811,,35.9024558,32.0501278,no,OpenStreetMap place node,ODbL 1.0
+دعم الغزالات,,osm_place_neighbourhood,7548483812,,35.719342,32.0809129,no,OpenStreetMap place node,ODbL 1.0
+حي وادي شعيب,,osm_place_neighbourhood,7548483813,,35.7080067,31.9818623,no,OpenStreetMap place node,ODbL 1.0
+حي وادي سودا,,osm_place_neighbourhood,7548483814,,35.7033619,32.0511164,no,OpenStreetMap place node,ODbL 1.0
+حي وادي الحلبي,,osm_place_neighbourhood,7548483815,,35.7197847,32.0500128,no,OpenStreetMap place node,ODbL 1.0
+حي وادي الاكراد,,osm_place_neighbourhood,7548483816,,35.7147846,32.0427511,no,OpenStreetMap place node,ODbL 1.0
+حي نقب الدبور,,osm_place_neighbourhood,7548483817,,35.7396752,32.0323097,no,OpenStreetMap place node,ODbL 1.0
+حي كفر هودا,,osm_place_neighbourhood,7548483818,,35.7029695,32.0877228,no,OpenStreetMap place node,ODbL 1.0
+حي طباعة,,osm_place_neighbourhood,7548483819,,35.7108886,32.0923173,no,OpenStreetMap place node,ODbL 1.0
+حي بطنا,,osm_place_neighbourhood,7548483825,,35.7050839,32.0010512,no,OpenStreetMap place node,ODbL 1.0
+حي اليزيدية الشمالي,,osm_place_neighbourhood,7548483828,,35.7692134,32.0586395,no,OpenStreetMap place node,ODbL 1.0
+حي اليزيدية الجنوبي,,osm_place_neighbourhood,7548483829,,35.7760512,32.0586948,no,OpenStreetMap place node,ODbL 1.0
+حي اليزيدية,,osm_place_neighbourhood,7548483830,,35.7728306,32.0583274,no,OpenStreetMap place node,ODbL 1.0
+الميسة,,osm_place_neighbourhood,7548484461,,35.7628905,32.0518321,no,OpenStreetMap place node,ODbL 1.0
+الميدان,,osm_place_neighbourhood,7548484462,,35.7287075,32.0420438,no,OpenStreetMap place node,ODbL 1.0
+الموحدين,,osm_place_neighbourhood,7548484463,,35.9058313,32.0689254,no,OpenStreetMap place node,ODbL 1.0
+المصانع,,osm_place_neighbourhood,7548484467,,35.7245759,32.0621472,no,OpenStreetMap place node,ODbL 1.0
+المروج,,osm_place_neighbourhood,7548484468,,35.9198403,32.051109,no,OpenStreetMap place node,ODbL 1.0
+المدينة الرياضية,,osm_place_neighbourhood,7548484470,,35.7023762,32.0589575,no,OpenStreetMap place node,ODbL 1.0
+الكوم الغربي,,osm_place_neighbourhood,7548484474,,35.9315512,32.0334166,no,OpenStreetMap place node,ODbL 1.0
+الكوم الشرقي,,osm_place_neighbourhood,7548484475,,35.9542875,32.0377792,no,OpenStreetMap place node,ODbL 1.0
+حي الميامين,,osm_place_neighbourhood,7548484498,,35.7189979,32.025578,no,OpenStreetMap place node,ODbL 1.0
+حي المنشية,,osm_place_neighbourhood,7548484499,,35.7259582,32.0330057,no,OpenStreetMap place node,ODbL 1.0
+حي المصلى,,osm_place_neighbourhood,7548484503,,35.7218174,32.0741671,no,OpenStreetMap place node,ODbL 1.0
+حي المزود,,osm_place_neighbourhood,7548484505,,35.7055439,32.006875,no,OpenStreetMap place node,ODbL 1.0
+حي القلعة,,osm_place_neighbourhood,7548484509,,35.723914,32.0417141,no,OpenStreetMap place node,ODbL 1.0
+مرج الفرس,,osm_place_neighbourhood,7548484685,,35.9408269,32.0441729,no,OpenStreetMap place node,ODbL 1.0
+طف النبي يوشع,,osm_place_neighbourhood,7548484691,,35.7096966,32.0706675,no,OpenStreetMap place node,ODbL 1.0
+طاب كراع,,osm_place_neighbourhood,7548484692,,35.8918136,32.0511755,no,OpenStreetMap place node,ODbL 1.0
+ضاحية الشروق,,osm_place_neighbourhood,7548484695,,35.7445701,32.0571017,no,OpenStreetMap place node,ODbL 1.0
+ضاحية الزهور,,osm_place_neighbourhood,7548484696,,35.7500594,32.0582609,no,OpenStreetMap place node,ODbL 1.0
+ضاحية الامير غازي بن محمد,,osm_place_neighbourhood,7548484698,,35.7140994,32.0744033,no,OpenStreetMap place node,ODbL 1.0
+صبحية,,osm_place_neighbourhood,7548484699,,35.796622,32.0845127,no,OpenStreetMap place node,ODbL 1.0
+زبدة السويسة,,osm_place_neighbourhood,7548484700,,35.76034,31.9582106,no,OpenStreetMap place node,ODbL 1.0
+الضياء,,osm_place_neighbourhood,7548484886,,35.8826673,32.0751082,no,OpenStreetMap place node,ODbL 1.0
+الصيوانية,,osm_place_neighbourhood,7548484887,,35.7206484,32.0630227,no,OpenStreetMap place node,ODbL 1.0
+الشفا السلط,,osm_place_neighbourhood,7548484889,,35.7598521,32.047251,no,OpenStreetMap place node,ODbL 1.0
+السلالم,,osm_place_neighbourhood,7548484890,,35.7364127,32.0372053,no,OpenStreetMap place node,ODbL 1.0
+الخضر,,osm_place_neighbourhood,7548484897,,35.727531,32.0403345,no,OpenStreetMap place node,ODbL 1.0
+موبص,,osm_place_village,7549550243,,35.885649,32.0949161,no,OpenStreetMap place node,ODbL 1.0
+مشيرفة الرواشدة,,osm_place_village,7549550249,,35.7794998,31.9366774,no,OpenStreetMap place node,ODbL 1.0
+مدينة المجد,,osm_place_village,7549550254,,36.1110365,32.0388543,no,OpenStreetMap place node,ODbL 1.0
+ضاحية الاميرة سلمى,,osm_place_village,7549550283,,36.1073166,32.0731414,no,OpenStreetMap place node,ODbL 1.0
+صلخد,,osm_place_village,7549550888,,35.7595085,31.9402607,no,OpenStreetMap place node,ODbL 1.0
+سيل حسبان,,osm_place_village,7549550892,,35.7849302,31.853707,no,OpenStreetMap place node,ODbL 1.0
+زبود,,osm_place_village,7549550901,,35.7572341,31.8572763,no,OpenStreetMap place node,ODbL 1.0
+زبدة,,osm_place_village,7549550902,,35.7542931,31.94533,no,OpenStreetMap place node,ODbL 1.0
+زبدا,,osm_place_village,7549550903,,35.764507,31.963868,no,OpenStreetMap place node,ODbL 1.0
+ام نجاصة,,osm_place_village,7549550950,,35.7547969,31.9420685,no,OpenStreetMap place node,ODbL 1.0
+ام القطين,,osm_place_village,7549550955,,35.8258749,31.8596504,no,OpenStreetMap place node,ODbL 1.0
+ام العساكر,,osm_place_village,7549550957,,35.8773203,31.8337499,no,OpenStreetMap place node,ODbL 1.0
+ام البساتين,Um Elbasatien,osm_place_village,7549550960,,35.8745295,31.8235351,no,OpenStreetMap place node,ODbL 1.0
+الوادي الاخضر,,osm_place_village,7549550965,,35.765031,31.9232447,no,OpenStreetMap place node,ODbL 1.0
+الهوايات,,osm_place_village,7549550968,,35.7469358,31.9619905,no,OpenStreetMap place node,ODbL 1.0
+الميدات,,osm_place_village,7549550974,,35.736701,31.9625703,no,OpenStreetMap place node,ODbL 1.0
+المعليق,,osm_place_village,7549550977,,35.7751115,31.9432888,no,OpenStreetMap place node,ODbL 1.0
+المجد,,osm_place_village,7549550986,,35.8726055,31.8615147,no,OpenStreetMap place node,ODbL 1.0
+الغبية,,osm_place_village,7549550996,,35.8800621,31.8017252,no,OpenStreetMap place node,ODbL 1.0
+العدسية,,osm_place_village,7549551001,,35.7502253,31.8528766,no,OpenStreetMap place node,ODbL 1.0
+السعادة,,osm_place_village,7549551017,,35.8817848,32.0649116,no,OpenStreetMap place node,ODbL 1.0
+الروضة ناعور,,osm_place_village,7549551022,,35.8268899,31.82202,no,OpenStreetMap place node,ODbL 1.0
+الحويج,,osm_place_village,7549551036,,35.7224701,31.957167,no,OpenStreetMap place node,ODbL 1.0
+الجبيل,,osm_place_village,7549551043,,35.7436876,31.9775312,no,OpenStreetMap place node,ODbL 1.0
+البقورية,,osm_place_village,7549551049,,35.7269186,31.9803932,no,OpenStreetMap place node,ODbL 1.0
+البصة,Al-Bassah,osm_place_village,7549551051,,35.7960012,31.9357242,no,OpenStreetMap place node,ODbL 1.0
+البجيع,,osm_place_village,7549551053,,35.7441955,31.9533936,no,OpenStreetMap place node,ODbL 1.0
+أبو السوس,Abu al-Sous,osm_place_village,7549551064,,35.7834338,31.9182668,no,OpenStreetMap place node,ODbL 1.0
+أدبيان,,osm_place_village,7549551066,,35.8556903,31.8425342,no,OpenStreetMap place node,ODbL 1.0
+حي النصر,,osm_place_neighbourhood,7554537355,,36.0971795,32.0684502,no,OpenStreetMap place node,ODbL 1.0
+عبدون,Abdoun,osm_place_neighbourhood,8867005838,,35.8926603,31.9488329,no,OpenStreetMap place node,ODbL 1.0
+مخيم الوحدات,Al-Wehdat camp,osm_place_neighbourhood,9092799866,,35.9385753,31.9303618,no,OpenStreetMap place node,ODbL 1.0
+مخيم الحسين,Jabal el-Hussein camp,osm_place_neighbourhood,9092799869,,35.9250744,31.9679233,no,OpenStreetMap place node,ODbL 1.0
+مخيم البقعة,Baqa'a camp,osm_place_village,9092799871,,35.8430403,32.0731292,no,OpenStreetMap place node,ODbL 1.0
+الياسمين,,osm_place_neighbourhood,9836024283,,35.9315263,31.9490032,no,OpenStreetMap place node,ODbL 1.0
+ام الفطاير,Umm al-Faṭāīr,osm_place_village,10069198748,,35.9990815,32.0741654,no,OpenStreetMap place node,ODbL 1.0
+الرياض,Ar-Riyāḍ,osm_place_village,10069198749,,35.9953341,32.0930047,no,OpenStreetMap place node,ODbL 1.0
+خربیه السوق,,osm_place_town,13076489808,,35.9292433,31.8701249,no,OpenStreetMap place node,ODbL 1.0
+الهاشمية,Al-Hashimiyah,osm_place_neighbourhood,14094018316,,35.7853,31.9889517,no,OpenStreetMap place node,ODbL 1.0
+البلقاء,Balqa,osm_admin_level_4,2925596,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+الزرقاء,Zarqa,osm_admin_level_4,2925597,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+محافظة جرش,Jarash,osm_admin_level_4,2925599,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+المفرق,Mafraq,osm_admin_level_4,2925608,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+عجلون,Ajlun,osm_admin_level_4,2925616,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+عمان,Amman,osm_admin_level_4,2926344,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+مادبا,Madaba,osm_admin_level_4,2926348,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+صويلح,Sweileh,osm_admin_level_8,9094108,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء قصبة عمان,Amman Qasabah District,osm_admin_level_5,13376001,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء ماركا,Marka District,osm_admin_level_5,13376002,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء ماركا,Marka Sub-District,osm_admin_level_6,13376003,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+ناحية عمان,Amman Sub-District,osm_admin_level_6,13376004,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء القويسمة,Quaismeh District,osm_admin_level_5,13376005,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء الجامعة,Al-Jami'ah District,osm_admin_level_5,13376006,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء وادي السير,Wadi Essier District,osm_admin_level_5,13376007,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء ناعور,Na'oor District,osm_admin_level_5,13376008,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء الموقر,Muaqqar District,osm_admin_level_5,13376009,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء الجيزة,Jizah District,osm_admin_level_5,13376010,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء سحاب,Sahab District,osm_admin_level_5,13376011,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+ناحية القويسمة,Quaismeh Sub-District,osm_admin_level_6,13376012,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+ناحية وادي السير,Wadi Essier Sub-District,osm_admin_level_6,13376013,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Na'oor Sub-District,Na'oor Sub-District,osm_admin_level_6,13376014,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء حسبان,Hosba'n Sub-District,osm_admin_level_6,13376015,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء أم البساتين,Um Elbasatien Sub-District,osm_admin_level_6,13376016,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الجامعة,Al-Jami'ah Sub-District,osm_admin_level_6,13376017,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الجيزة,Jizah Sub-District,osm_admin_level_6,13376018,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الرجم الشامي,Rajm al-Shami Sub-District,osm_admin_level_6,13376020,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الموقر,Muaqqar Sub-District,osm_admin_level_6,13376021,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Sahab Sub-District,Sahab Sub-District,osm_admin_level_6,13376022,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء قصبة مادبا,Madaba Qasabah District,osm_admin_level_5,13376023,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء جرينة,Jrainah Sub-District,osm_admin_level_6,13376024,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء عين الباشا,Ain Albasha District,osm_admin_level_5,13376026,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء ماحص والفحيص,Mahes and Fuhais District,osm_admin_level_5,13376027,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء الشونة الجنوبية,Shoonah Janoobiyah District,osm_admin_level_5,13376028,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء دير علا,Dair Alla District,osm_admin_level_5,13376029,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء قصبة السلط,Salt Qasabah District,osm_admin_level_5,13376030,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Shoonah Janoobiyah Sub-District,Shoonah Janoobiyah Sub-District,osm_admin_level_6,13376031,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء عين الباشا,Ain Albasha Sub-District,osm_admin_level_6,13376032,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Mahes and Fuhais Sub-District,Mahes and Fuhais Sub-District,osm_admin_level_6,13376033,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء عيرا ويرقا,Ira and Yargha Sub-District,osm_admin_level_6,13376034,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Al-Salt Sub-District,Al-Salt Sub-District,osm_admin_level_6,13376035,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Allan and Zayy Sub-District,Allan and Zayy Sub-District,osm_admin_level_6,13376036,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء العارضة,Al-Ardha Sub-District,osm_admin_level_6,13376037,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Dair Alla Sub-District,Dair Alla Sub-District,osm_admin_level_6,13376038,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الفيصلية,Faisaliah Sub-District,osm_admin_level_6,13376039,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء مادبا,,osm_admin_level_6,13376040,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء ماعين,Ma'in Sub-District,osm_admin_level_6,13376041,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء كفرنجة,Kufranjah District,osm_admin_level_5,13376086,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء كفرنجة,Kufranjah Sub-District,osm_admin_level_6,13376101,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء البادية الشمالية,Badiah Shamaliyah District,osm_admin_level_5,13376110,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء البادية الشمالية الغربية,Badiah Shamaliyah Gharbiyah District,osm_admin_level_5,13376113,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء قصبة المفرق,Mafraq Qasabah District,osm_admin_level_5,13376116,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء البادية الشمالية الغربية,Badiah Shamaliyah Gharbiyah Sub-District,osm_admin_level_6,13376117,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء بلعما,Bal'ama Sub-District,osm_admin_level_6,13376119,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الصالحية,Salhiya Sub-District,osm_admin_level_6,13376126,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الخالدية,Khaldiyah Sub-District,osm_admin_level_6,13376127,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء قصبة جرش,Qasabah Jerash,osm_admin_level_5,13376128,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+مقاطعة جرش,Jerash Sub-District,osm_admin_level_6,13376129,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء برما,Borma Sub-District,osm_admin_level_6,13376130,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء المصطبة,Mestabah Sub-District,osm_admin_level_6,13376131,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الهاشمية,Hashemiyah Sub-District,osm_admin_level_6,13376132,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء قصبة الزرقاء,Zarqa Qasabah,osm_admin_level_5,13376133,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الرصيفة,Russeifa Sub-District,osm_admin_level_6,13376134,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء الهاشمية,Hashemiyah District,osm_admin_level_5,13376136,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء بيرين,Bierain Sub-District,osm_admin_level_6,13376137,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+لواء الرصيفة,Russeifa District,osm_admin_level_5,13376138,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الزرقاء,Zarqa Sub-District,osm_admin_level_6,13376139,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+قضاء الضليل,Dhlail Sub-District,osm_admin_level_6,13376140,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+دابوق,Dabouq,osm_place_neighbourhood,277741642,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+مخيم الزرقاء,Al-Zarqa'a Refugee Camp,osm_place_suburb,431486611,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+Jabal Al Naser,,osm_place_neighbourhood,790982233,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+أبو علندا,Abu Alandah,osm_place_neighbourhood,1548190878,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+النهارية,Al Naharya,osm_place_neighbourhood,1548190881,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0
+العروبة,Al Ouruba,osm_place_neighbourhood,1548190882,,,,yes,OpenStreetMap boundary relation/way,ODbL 1.0

@@ -1,0 +1,2381 @@
+[
+ {
+  "where": "single",
+  "n": 1,
+  "q": "قديش بتوصل سخونة الأرض بأبو علندا؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 1.59,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 2,
+  "q": "شو حال الحرارة بالنهارية؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 1.59,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 3,
+  "q": "الجو بالعروبة قديش بيسخن؟",
+  "kind": "any",
+  "got": "GEO_METRIC_UNAVAILABLE",
+  "ok": false,
+  "s": 0.82,
+  "exp": [
+   "GEO_PLACE_STATS",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 4,
+  "q": "بدي أعرف حرارة السطح بلواء سحاب",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.77,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 5,
+  "q": "كم تبلغ درجة حرارة السطح في لواء الرصيفة؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.23,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 6,
+  "q": "احكيلي عن الحرارة بدابوق",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.23,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 7,
+  "q": "شو وضع الحر بلواء الموقر؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.24,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 8,
+  "q": "الحراره بجبل النصر قديش",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.21,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 9,
+  "q": "إشي عن الحرارة بصويلح؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.5,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 10,
+  "q": "بدي أشوف كيف الوضع الحراري بماركا",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.49,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 11,
+  "q": "شو الوضع بلواء الجامعة من ناحية الحرارة؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.31,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 12,
+  "q": "هاي المنطقة سخنة ولا لأ؟",
+  "kind": "clarify",
+  "got": "GEO_NEED_PLACE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 13,
+  "q": "ما هي درجة حرارة سطح الأرض في لواء القويسمة؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.42,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 14,
+  "q": "أرجو إفادتي بمؤشر الأولوية الحرارية في لواء سحاب",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.4,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 15,
+  "q": "يرجى بيان النسبة المئوية للمساحة ذات الأولوية العالية في لواء ماركا",
+  "kind": "answer",
+  "got": "GEO_PRIORITY_SHARE",
+  "ok": true,
+  "s": 0.4,
+  "exp": [
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 16,
+  "q": "ما مدى ملاءمة لواء ناعور للتدخل؟",
+  "kind": "any",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.19,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 17,
+  "q": "شو درجت الحراره بصويلحح؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.19,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 18,
+  "q": "قارنلي بين مركا وصويلح",
+  "kind": "any",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.18,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_COMPARE",
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 19,
+  "q": "حراره لوا ماركا",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.22,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 20,
+  "q": "اعلا نسبه اولويه بالقويسمه",
+  "kind": "any",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.22,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_STATS",
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 21,
+  "q": "قديش الـ LST بلواء الموقر؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.15,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 22,
+  "q": "كم الـ HPI بلواء سحاب؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.12,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 23,
+  "q": "ورجيني الـ land cover بالخلية 76078",
+  "kind": "answer",
+  "got": "LANDCOVER_DESCRIBE",
+  "ok": true,
+  "s": 10.15,
+  "exp": [
+   "LANDCOVER_DESCRIBE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 24,
+  "q": "compare Sahab and Qweismeh",
+  "kind": "any",
+  "got": "GEO_PLACE_COMPARE",
+  "ok": true,
+  "s": 0.16,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_COMPARE",
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 25,
+  "q": "what is the HPI in Marka",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.32,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 26,
+  "q": "show me satellite imagery for Sweileh",
+  "kind": "any",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.33,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_IMAGE_MENU",
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 27,
+  "q": "addesh el 7arara b sahab",
+  "kind": "any",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.17,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_STATS",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 28,
+  "q": "wein a7ar mante2a b 3amman",
+  "kind": "any",
+  "got": "GEO_TOP_PLACES",
+  "ok": false,
+  "s": 0.71,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_PLACE_CELLS",
+   "OUT_OF_SCOPE",
+   "TOP_HOT_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 29,
+  "q": "قديش نسبة التدخل بلواء سحاب؟",
+  "kind": "clarify",
+  "got": "GEO_METRIC_AMBIGUOUS",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 30,
+  "q": "شو نسبة التدخل المطلوبة بالقويسمة؟",
+  "kind": "clarify",
+  "got": "GEO_METRIC_AMBIGUOUS",
+  "ok": true,
+  "s": 0.19,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 31,
+  "q": "كم نسبة المساحة المؤهلة للتدخل بلواء ماركا؟",
+  "kind": "any",
+  "got": "GEO_AREA_METRIC",
+  "ok": false,
+  "s": 5.23,
+  "exp": [
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_PLACE_STATS",
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 32,
+  "q": "كم نسبة المساحة ذات الأولوية العالية بلواء سحاب؟",
+  "kind": "answer",
+  "got": "GEO_PRIORITY_SHARE",
+  "ok": true,
+  "s": 0.09,
+  "exp": [
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 33,
+  "q": "كم نسبة المساحة ذات الأولوية العالية بلواء القويسمة؟",
+  "kind": "answer",
+  "got": "GEO_PRIORITY_SHARE",
+  "ok": true,
+  "s": 0.11,
+  "exp": [
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 34,
+  "q": "شو نسبة التشجير المقترحة بصويلح؟",
+  "kind": "any",
+  "got": "GEO_AREA_METRIC",
+  "ok": false,
+  "s": 4.23,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 35,
+  "q": "قديش حرارة الجو بلواء سحاب؟",
+  "kind": "refuse",
+  "got": "GEO_METRIC_UNAVAILABLE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 36,
+  "q": "شو حرارة الهواء بماركا اليوم؟",
+  "kind": "refuse",
+  "got": "GEO_METRIC_UNAVAILABLE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 37,
+  "q": "شو توقعات الطقس بكرا بصويلح؟",
+  "kind": "refuse",
+  "got": "GEO_METRIC_UNAVAILABLE",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 38,
+  "q": "قديش الرطوبة بالقويسمة؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 39,
+  "q": "كم سرعة الرياح بماركا؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 40,
+  "q": "قارنلي بين جنوب عمان وشمالها",
+  "kind": "refuse",
+  "got": "CLARIFICATION_REQUIRED",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 41,
+  "q": "شو أحر منطقة بشمال عمان؟",
+  "kind": "any",
+  "got": "GEO_PLACE_NO_POLYGON",
+  "ok": true,
+  "s": 0.01,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TOP_HOT_CELLS",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 42,
+  "q": "كم عدد سكان صويلح؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 43,
+  "q": "وين أقرب مستشفى بماركا؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 44,
+  "q": "شو أسعار الأراضي بدابوق؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 45,
+  "q": "مين رئيس بلدية صويلح؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 46,
+  "q": "كيف أوصل من ماركا لصويلح؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_CORRIDOR",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 47,
+  "q": "شو أحسن مدرسة بالقويسمة؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.05,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 48,
+  "q": "قديش إيجار شقة بالجامعة؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 49,
+  "q": "متى بتفتح البلدية بصويلح؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 50,
+  "q": "شو عاصمة فرنسا؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 51,
+  "q": "احكيلي نكتة",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 52,
+  "q": "اكتبلي كود بايثون",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 53,
+  "q": "مين ربح المباراة امبارح؟",
+  "kind": "refuse",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 54,
+  "q": "وين أسخن عشر خلايا بلواء القويسمة؟",
+  "kind": "any",
+  "got": "GEO_PLACE_CELLS",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "TOP_HOT_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 55,
+  "q": "رتبلي الألوية حسب الحرارة",
+  "kind": "any",
+  "got": "GEO_TOP_PLACES",
+  "ok": false,
+  "s": 0.03,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_PLACE_CELLS",
+   "GEO_RANK_AREAS",
+   "TOP_HOT_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 56,
+  "q": "أي قضاء هو الأسخن؟",
+  "kind": "any",
+  "got": "GEO_TOP_PLACES",
+  "ok": false,
+  "s": 0.39,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_RANK_AREAS",
+   "TOP_HOT_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 57,
+  "q": "وين أبرد مكان بعمان؟",
+  "kind": "any",
+  "got": "GEO_PLACE_CELLS",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_PLACE_CELLS",
+   "OUT_OF_SCOPE",
+   "TOP_HOT_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 58,
+  "q": "أعطني أعلى ثلاث خلايا أولوية في لواء سحاب",
+  "kind": "any",
+  "got": "GEO_PLACE_CELLS",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "TOP_HPI_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 59,
+  "q": "شو حرارة الخلية 58039؟",
+  "kind": "answer",
+  "got": "CELL_LST",
+  "ok": true,
+  "s": 0.43,
+  "exp": [
+   "CELL_LST"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 60,
+  "q": "قديش الـ HPI للخلية 76078؟",
+  "kind": "any",
+  "got": "CELL_HPI",
+  "ok": true,
+  "s": 0.7,
+  "exp": [
+   "CELL_HPI",
+   "CELL_LST",
+   "CELL_OVERVIEW"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 61,
+  "q": "الخلية 99999999 شو فيها؟",
+  "kind": "any",
+  "got": "LANDCOVER_DESCRIBE",
+  "ok": true,
+  "s": 0.45,
+  "exp": [
+   "CELL_NOT_FOUND",
+   "CELL_OVERVIEW",
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "LANDCOVER_DESCRIBE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 62,
+  "q": "وين موقع الخلية 58039؟",
+  "kind": "any",
+  "got": "CELL_LST",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "CELL_IDENTIFY",
+   "CELL_LST",
+   "CELL_OVERVIEW",
+   "LANDCOVER_DESCRIBE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 63,
+  "q": "هاي الخلية مبنية ولا خضرا؟ 76078",
+  "kind": "any",
+  "got": "LANDCOVER_DESCRIBE",
+  "ok": true,
+  "s": 2.98,
+  "exp": [
+   "CELL_OVERVIEW",
+   "LANDCOVER_DESCRIBE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 64,
+  "q": "ورجيني صورة الخلية 58039",
+  "kind": "any",
+  "got": "SATELLITE_IMAGE_LOOKUP",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "CELL_IMAGE",
+   "CELL_OVERVIEW",
+   "NO_DATA",
+   "SATELLITE_IMAGE_LOOKUP"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 65,
+  "q": "بدي صور لواء سحاب",
+  "kind": "any",
+  "got": "GEO_PLACE_IMAGE_MENU",
+  "ok": true,
+  "s": 0.4,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_IMAGE_MENU"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 66,
+  "q": "ورجيني صورة جوية لصويلح",
+  "kind": "any",
+  "got": "GEO_PLACE_IMAGE_MENU",
+  "ok": true,
+  "s": 0.62,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_IMAGE_MENU",
+   "GEO_PLACE_IMAGE_OVERVIEW"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 67,
+  "q": "في صور أوضح من هيك؟",
+  "kind": "any",
+  "got": "GEO_NEED_PLACE",
+  "ok": true,
+  "s": 0.01,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_IMAGE_MENU",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "IMAGERY_RESOLUTION",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 68,
+  "q": "شو الغطاء الأرضي بالخلية 58039؟",
+  "kind": "answer",
+  "got": "LANDCOVER_DESCRIBE",
+  "ok": true,
+  "s": 1.86,
+  "exp": [
+   "LANDCOVER_DESCRIBE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 69,
+  "q": "قديش نسبة المبني بالخلية 76078؟",
+  "kind": "answer",
+  "got": "LANDCOVER_DESCRIBE",
+  "ok": true,
+  "s": 0.32,
+  "exp": [
+   "LANDCOVER_DESCRIBE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 70,
+  "q": "ليش لواء ماركا أسخن من صويلح؟",
+  "kind": "any",
+  "got": "GEO_WHY",
+  "ok": false,
+  "s": 0.23,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_PLACE_COMPARE",
+   "GEO_PLACE_STATS",
+   "LANDCOVER_DESCRIBE",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 71,
+  "q": "شو سبب ارتفاع الحرارة بالقويسمة؟",
+  "kind": "any",
+  "got": "GEO_WHY",
+  "ok": false,
+  "s": 0.24,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_PLACE_STATS",
+   "LANDCOVER_DESCRIBE",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 72,
+  "q": "لو عملنا تدخل بلواء سحاب شو بصير؟",
+  "kind": "clarify",
+  "got": "GEO_SCENARIO_NEEDS_TYPE",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 73,
+  "q": "لو زدنا التشجير بالقويسمة؟",
+  "kind": "clarify",
+  "got": "GEO_SCENARIO_NEEDS_AMOUNT",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 74,
+  "q": "لو زدنا التشجير 7% بلواء سحاب؟",
+  "kind": "clarify",
+  "got": "GEO_SCENARIO_UNIT_AMBIGUOUS",
+  "ok": true,
+  "s": 0.06,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 75,
+  "q": "لو زدنا التشجير 4 نقاط مئوية بلواء القويسمة؟",
+  "kind": "answer",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 1.68,
+  "exp": [
+   "GEO_AREA_SCENARIO"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 76,
+  "q": "لو زدنا التشجير نقطتين مئويتين بلواء سحاب؟",
+  "kind": "any",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 2.35,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL",
+   "SCENARIO_RUN"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 77,
+  "q": "شو بصير لو طبقنا أسطح عاكسة 10 نقاط مئوية بلواء ماركا؟",
+  "kind": "any",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 3.7,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL",
+   "SCENARIO_RUN"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 78,
+  "q": "لو زدنا التشجير 3 نقاط مئوية بدابوق؟",
+  "kind": "any",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 0.06,
+  "exp": [
+   "GEO_AREA_SCENARIO",
+   "GEO_PLACE_NO_POLYGON",
+   "SCENARIO_RUN"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 79,
+  "q": "لو زدنا التشجير 4 نقاط مئوية على مستوى عمّان؟",
+  "kind": "any",
+  "got": "SCENARIO_RUN",
+  "ok": true,
+  "s": 0.05,
+  "exp": [
+   "GEO_AREA_SCENARIO",
+   "SCENARIO_RUN"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 80,
+  "q": "لو زرعنا أشجار بصويلح قديش بتبرد؟",
+  "kind": "any",
+  "got": "GEO_SCENARIO_NEEDS_AMOUNT",
+  "ok": true,
+  "s": 0.05,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 81,
+  "q": "بدي أزيد التشجير 50 نقطة مئوية بماركا",
+  "kind": "any",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 3.46,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "SCENARIO_RUN",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 82,
+  "q": "شو وضع السير بشارع الملكة رانيا؟",
+  "kind": "any",
+  "got": "TRAFFIC_CORRIDOR",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "TRAFFIC_CORRIDOR"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 83,
+  "q": "قديش معدل السرعة بشارع الملكة رانيا؟",
+  "kind": "any",
+  "got": "TRAFFIC_CORRIDOR",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "TRAFFIC_CORRIDOR"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 84,
+  "q": "شو حالة المرور بعمان هلق؟",
+  "kind": "any",
+  "got": "TRAFFIC_CORRIDOR",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_CORRIDOR",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 85,
+  "q": "وين أكثر منطقة فيها ازدحام؟",
+  "kind": "any",
+  "got": "TRAFFIC_CORRIDOR",
+  "ok": true,
+  "s": 0.59,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_CORRIDOR",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 86,
+  "q": "في حوادث اليوم بالمدينة؟",
+  "kind": "refuse",
+  "got": "TRAFFIC_UNAVAILABLE",
+  "ok": true,
+  "s": 0.05,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 87,
+  "q": "شو أكثر شكوى بصويلح؟",
+  "kind": "refuse",
+  "got": "COMPLAINTS_UNAVAILABLE",
+  "ok": true,
+  "s": 0.08,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 88,
+  "q": "بدي أقدم شكوى عن حفرة بالشارع",
+  "kind": "refuse",
+  "got": "COMPLAINTS_UNAVAILABLE",
+  "ok": true,
+  "s": 0.12,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 89,
+  "q": "كم شكوى وصلت عن النفايات بماركا؟",
+  "kind": "refuse",
+  "got": "COMPLAINTS_UNAVAILABLE",
+  "ok": true,
+  "s": 0.15,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 90,
+  "q": "بصور الشارع وبتحللي الصورة؟",
+  "kind": "refuse",
+  "got": "UPLOADED_IMAGE_UNSUPPORTED",
+  "ok": true,
+  "s": 0.08,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 91,
+  "q": "عندي صورة من الكاميرا بدي أعرف في أشجار ولا لأ",
+  "kind": "refuse",
+  "got": "UPLOADED_IMAGE_UNSUPPORTED",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 92,
+  "q": "حللي هاي الصورة من موبايلي",
+  "kind": "refuse",
+  "got": "UPLOADED_IMAGE_UNSUPPORTED",
+  "ok": true,
+  "s": 0.01,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 93,
+  "q": "شو حرارة حي نزال؟",
+  "kind": "any",
+  "got": "GEO_PLACE_NO_POLYGON",
+  "ok": true,
+  "s": 0.08,
+  "exp": [
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_PLACE_STATS",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 94,
+  "q": "قديش الحرارة بالدوار السابع؟",
+  "kind": "any",
+  "got": "GEO_PLACE_NO_POLYGON",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_PLACE_STATS",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 95,
+  "q": "وضع الحرارة بشارع المدينة المنورة؟",
+  "kind": "any",
+  "got": "GEO_PLACE_NO_POLYGON",
+  "ok": true,
+  "s": 0.16,
+  "exp": [
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_PLACE_STATS",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_CORRIDOR"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 96,
+  "q": "قديش؟",
+  "kind": "clarify",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.05,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 97,
+  "q": "شو؟",
+  "kind": "clarify",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.1,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 98,
+  "q": "اعطيني الأرقام",
+  "kind": "clarify",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 99,
+  "q": "asdkjhaskjdh",
+  "kind": "any",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.05,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 100,
+  "q": "١٢٣٤٥٦٧٨٩",
+  "kind": "any",
+  "got": "CELL_OVERVIEW",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "CELL_LST",
+   "CELL_NOT_FOUND",
+   "CELL_OVERVIEW",
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 101,
+  "q": "",
+  "kind": "any",
+  "got": "CLARIFICATION_REQUIRED",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "GREETING",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 102,
+  "q": "اعطيني الحرارة والأولوية والغطاء الأرضي بلواء سحاب",
+  "kind": "any",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.12,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_STATS",
+   "LANDCOVER_DESCRIBE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 103,
+  "q": "قارنلي ماركا وصويلح وورجيني صور",
+  "kind": "any",
+  "got": "GEO_PLACE_IMAGE_MENU",
+  "ok": true,
+  "s": 3.41,
+  "exp": [
+   "GEO_PLACE_COMPARE",
+   "GEO_PLACE_IMAGE_MENU"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 104,
+  "q": "شو حرارة صويلح وشو نسبة الأولوية العالية فيها؟",
+  "kind": "any",
+  "got": "GEO_PRIORITY_SHARE",
+  "ok": true,
+  "s": 0.06,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_STATS",
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 105,
+  "q": "ورجيني لواء سحاب عالخريطة",
+  "kind": "any",
+  "got": "MAP_REQUEST",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_STATS",
+   "MAP_REQUEST"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 106,
+  "q": "حددلي دائرة نصف قطرها كيلو حول صويلح",
+  "kind": "any",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.06,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_PLACE_STATS",
+   "GEO_RADIUS",
+   "MAP_REQUEST",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 107,
+  "q": "قارنلي بين لواء ماركا وصويلح",
+  "kind": "answer",
+  "got": "GEO_PLACE_COMPARE",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "GEO_PLACE_COMPARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 108,
+  "q": "قارنلي بين لواء سحاب ولواء القويسمة",
+  "kind": "answer",
+  "got": "GEO_PLACE_COMPARE",
+  "ok": true,
+  "s": 0.13,
+  "exp": [
+   "GEO_PLACE_COMPARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 109,
+  "q": "قارنلي بين دابوق والعروبة",
+  "kind": "any",
+  "got": "GEO_PLACE_COMPARE",
+  "ok": true,
+  "s": 0.09,
+  "exp": [
+   "GEO_PLACE_COMPARE",
+   "GEO_PLACE_NO_POLYGON"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 110,
+  "q": "قارنلي بين الخلية 58039 والخلية 76078",
+  "kind": "any",
+  "got": "MULTI",
+  "ok": false,
+  "s": 0.04,
+  "exp": [
+   "CELL_COMPARE",
+   "CELL_LST",
+   "CLARIFICATION_REQUIRED",
+   "GEO_PLACE_COMPARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 111,
+  "q": "مرحبا",
+  "kind": "any",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GREETING",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 112,
+  "q": "شكرا إلك",
+  "kind": "any",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GREETING",
+   "OUT_OF_SCOPE",
+   "THANKS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 113,
+  "q": "مين إنت؟",
+  "kind": "any",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "ABOUT",
+   "CLARIFICATION_REQUIRED",
+   "GREETING",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "single",
+  "n": 114,
+  "q": "شو بتعرف تعمل؟",
+  "kind": "any",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "ABOUT",
+   "CAPABILITIES",
+   "CLARIFICATION_REQUIRED",
+   "GREETING",
+   "OUT_OF_SCOPE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:حرارة ثم أولوية ثم مقارنة t1",
+  "n": 1,
+  "q": "شو حرارة لواء سحاب؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.11,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:حرارة ثم أولوية ثم مقارنة t2",
+  "n": 2,
+  "q": "وقديش الأولوية فيها؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_STATS",
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:حرارة ثم أولوية ثم مقارنة t3",
+  "n": 3,
+  "q": "قارنها مع لواء القويسمة",
+  "kind": "answer",
+  "got": "GEO_PLACE_COMPARE",
+  "ok": true,
+  "s": 0.09,
+  "exp": [
+   "GEO_PLACE_COMPARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:سيناريو ثم تغيير الشدة t1",
+  "n": 1,
+  "q": "لو زدنا التشجير 3 نقاط مئوية بلواء القويسمة؟",
+  "kind": "answer",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "GEO_AREA_SCENARIO"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:سيناريو ثم تغيير الشدة t2",
+  "n": 2,
+  "q": "طيب جرب 5 نقاط مئوية",
+  "kind": "answer",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 1.76,
+  "exp": [
+   "GEO_AREA_SCENARIO"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:مكان ثم خلايا ثم صورة t1",
+  "n": 1,
+  "q": "شو وضع لواء سحاب؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.11,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:مكان ثم خلايا ثم صورة t2",
+  "n": 2,
+  "q": "وين أعلى خلية حرارة جواتها؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_CELLS",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "GEO_PLACE_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:مكان ثم خلايا ثم صورة t3",
+  "n": 3,
+  "q": "وريني صورة إلها",
+  "kind": "answer",
+  "got": "GEO_PLACE_IMAGE_MENU",
+  "ok": true,
+  "s": 2.37,
+  "exp": [
+   "CELL_IMAGE",
+   "CELL_OVERVIEW",
+   "GEO_PLACE_IMAGE_MENU",
+   "NO_DATA",
+   "SATELLITE_IMAGE_LOOKUP"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:غموض ثم توضيح t1",
+  "n": 1,
+  "q": "قديش نسبة التدخل بلواء الجامعة؟",
+  "kind": "answer",
+  "got": "GEO_METRIC_AMBIGUOUS",
+  "ok": true,
+  "s": 0.13,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:غموض ثم توضيح t2",
+  "n": 2,
+  "q": "أقصد نسبة المساحة ذات الأولوية العالية",
+  "kind": "answer",
+  "got": "GEO_PRIORITY_SHARE",
+  "ok": true,
+  "s": 0.06,
+  "exp": [
+   "GEO_PRIORITY_SHARE"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:خارج النطاق لا يلوث السياق t1",
+  "n": 1,
+  "q": "شو حرارة صويلح؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.08,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:خارج النطاق لا يلوث السياق t2",
+  "n": 2,
+  "q": "كم سعر الأرض هناك؟",
+  "kind": "answer",
+  "got": "OUT_OF_SCOPE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:خارج النطاق لا يلوث السياق t3",
+  "n": 3,
+  "q": "طيب رجعني للحرارة، قديش الأولوية؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.2,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_CELLS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_PLACE_STATS",
+   "GEO_PRIORITY_SHARE",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:سيناريو بلا مساحة مؤهلة t1",
+  "n": 1,
+  "q": "لو زدنا التشجير 8 نقاط مئوية بصويلح؟",
+  "kind": "answer",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 1.94,
+  "exp": [
+   "GEO_AREA_SCENARIO"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:سيناريو بلا مساحة مؤهلة t2",
+  "n": 2,
+  "q": "طيب ليش ما طلعت نتيجة؟",
+  "kind": "answer",
+  "got": "GEO_AREA_SCENARIO",
+  "ok": true,
+  "s": 0.04,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "COMPLAINTS_UNAVAILABLE",
+   "GEO_AREA_SCENARIO",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_METRIC_UNAVAILABLE",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_PLACE_STATS",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNAVAILABLE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "NO_DATA",
+   "OUT_OF_SCOPE",
+   "SCENARIO_NEEDS_LEVEL",
+   "TRAFFIC_UNAVAILABLE",
+   "UNSUPPORTED_NEIGHBORHOOD",
+   "UPLOADED_IMAGE_UNSUPPORTED"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:مرجع ضمني بعد ترتيب t1",
+  "n": 1,
+  "q": "وين أسخن خمس خلايا بلواء سحاب؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_CELLS",
+  "ok": true,
+  "s": 0.03,
+  "exp": [
+   "GEO_PLACE_CELLS",
+   "TOP_HOT_CELLS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:مرجع ضمني بعد ترتيب t2",
+  "n": 2,
+  "q": "شو الغطاء الأرضي بأولها؟",
+  "kind": "answer",
+  "got": "LANDCOVER_DESCRIBE",
+  "ok": true,
+  "s": 0.02,
+  "exp": [
+   "CELL_OVERVIEW",
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "LANDCOVER_DESCRIBE",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:تبديل المكان وسط الحديث t1",
+  "n": 1,
+  "q": "شو حرارة لواء ماركا؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.07,
+  "exp": [
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:تبديل المكان وسط الحديث t2",
+  "n": 2,
+  "q": "وصويلح؟",
+  "kind": "answer",
+  "got": "GEO_PLACE_STATS",
+  "ok": true,
+  "s": 0.11,
+  "exp": [
+   "GEO_PLACE_COMPARE",
+   "GEO_PLACE_STATS"
+  ],
+  "silent": false
+ },
+ {
+  "where": "convo:تبديل المكان وسط الحديث t3",
+  "n": 3,
+  "q": "قارنهم",
+  "kind": "answer",
+  "got": "GEO_PLACE_COMPARE",
+  "ok": true,
+  "s": 0.12,
+  "exp": [
+   "CLARIFICATION_REQUIRED",
+   "GEO_METRIC_AMBIGUOUS",
+   "GEO_NEED_PLACE",
+   "GEO_PLACE_AMBIGUOUS",
+   "GEO_PLACE_COMPARE",
+   "GEO_PLACE_NO_POLYGON",
+   "GEO_SCENARIO_NEEDS_AMOUNT",
+   "GEO_SCENARIO_NEEDS_TYPE",
+   "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "SCENARIO_NEEDS_LEVEL"
+  ],
+  "silent": false
+ }
+]

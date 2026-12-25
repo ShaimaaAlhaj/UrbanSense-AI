@@ -1,0 +1,12 @@
+# Versions the Phase 13 release was tested with (Python 3.13.5, Windows 11).
+numpy==2.3.3
+pandas==2.3.2
+scipy==1.16.2
+xgboost==3.4.1
+pyproj==3.8.0
+shapely==2.2.0
+rasterio==1.5.2
+pillow==11.3.0
+fastapi==0.115.12
+starlette==0.46.2
+pydantic==2.11.9

@@ -1,0 +1,11 @@
+{
+    "scenario_id": "SCENARIO_SIDE_STREET_DIVERGENCE",
+    "area_id": "Queen_Rania_Street",
+    "total_vehicles_served": 4089,
+    "total_vehicles_completed": 4049,
+    "diverted_vehicles_count": 629,
+    "diverted_percentage": 15.38,
+    "avg_speed_kmh": 41.43,
+    "avg_travel_time_min": 4.9,
+    "simulation_duration_hours": 2.0
+}

@@ -1,0 +1,30 @@
+FINAL MODEL CARD — Amman Urban Heat Digital Twin (LST, 100 m, Urban GAM)
+Date: 2026-10-06
+
+MODELS
+- Scenario-ready model : Final XGBoost using the selected physical predictors (12 predictors).
+- Baseline mapping model: Final XGBoost + fixed residual spatial trend correction
+                          (trend = -41.3387 + 5.9367e-05·x_utm + -1.3326e-06·y_utm; +0.059 °C/km east-west).
+- Residual Kriging      : NOT retained as the final operational model.
+
+PREDICTORS (exact order): ndvi, ndbi, elevation_m, slope_deg, built_up_fraction, tree_fraction, bare_fraction, aspect_sin, aspect_cos, albedo, built_up_wc2021, building_height_ghsl2018
+NDMI: excluded (Removed ndmi: negligible loss under the pre-declared tolerance.)
+Coordinates: not XGBoost predictors (used only in the baseline residual trend).
+XGBoost parameters (fixed, no tuning): {'n_estimators': 500, 'learning_rate': 0.05, 'max_depth': 6, 'subsample': 0.8, 'colsample_bytree': 0.8, 'objective': 'reg:squarederror', 'random_state': 42, 'n_jobs': -1, 'tree_method': 'hist'}
+
+VALIDATED PERFORMANCE (independent spatial evidence; fixed 2 km spatial CV, 5 folds)
+- Recomputed in this notebook, final predictor set, predictor-only XGBoost OOF:
+    RMSE = 1.229 ± 0.066 °C (mean ± SD of folds), MAE = 0.958 °C, R² = 0.808
+- Documented in notebook 05 (leakage-free nested trend estimation; not recomputed from the files supplied here):
+    XGBoost + residual trend: RMSE = 1.174 ± 0.067 °C, MAE = 0.914 °C, R² = 0.825,
+    hottest-10% mean residual +0.71 °C (vs +1.08 °C without trend), hotspot recall 0.66 / F1 0.69.
+- Known limitations: hottest cells remain underpredicted; residual spatial structure remains (Moran's I ≈ 0.59 after trend);
+  the trend is an empirical, non-causal baseline correction.
+
+FINAL FULL-DATA FIT (deployment; NOT a validation measure)
+- Trained on all 41,524 cells. In-sample RMSE = 0.924 °C (optimistic by construction; do not report as accuracy).
+- Files: final_xgboost_model.json, final_xgboost_model.ubj, Final_Model_Metadata.json, Final_Predictor_Order.txt, Final_Residual_Trend_Coefficients.csv
+
+USE
+- Baseline map  = XGBoost(baseline predictors) + residual trend.
+- Scenario map  = Baseline map + [XGBoost(scenario predictors) − XGBoost(baseline predictors)]; the trend is never modified.

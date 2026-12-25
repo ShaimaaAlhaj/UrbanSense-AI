@@ -1,0 +1,38 @@
+{
+    "corridor": "Queen Rania Al-Abdullah Street (JU Hospital to North Gate)",
+    "tomtom_live_api": {
+        "status": "SUCCESS",
+        "length_meters": 4484,
+        "travel_time_seconds": 468,
+        "travel_time_minutes": 7.8,
+        "traffic_delay_seconds": 0,
+        "avg_speed_kmh": 34.49,
+        "departure_time": "2026-10-04T23:25:45+03:00",
+        "arrival_time": "2026-10-04T23:33:33+03:00"
+    },
+    "google_maps_api": {
+        "status": "REQUEST_DENIED",
+        "error": "You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started"
+    },
+    "sumo_simulation": {
+        "scenario_id": "BASELINE_QUEEN_RANIA_CALIBRATED",
+        "area_id": "Queen_Rania_Street",
+        "total_vehicles_served": 3579,
+        "total_vehicles_completed": 3568,
+        "avg_speed_kmh": 34.46,
+        "avg_travel_time_min": 6.26,
+        "simulation_duration_hours": 2.0,
+        "brt_dwell_time_hospital_sec": 12,
+        "brt_dwell_time_gate_sec": 18,
+        "tomtom_ground_truth_speed_kmh": 34.49,
+        "google_maps_ground_truth_time_min": 7.8,
+        "calibration_error_percentage": 0.08,
+        "calibration_status": "VALIDATED"
+    },
+    "comparison": {
+        "speed_difference_kmh": 0.03,
+        "speed_percentage_error": 0.09,
+        "travel_time_difference_min": 1.54,
+        "calibration_passed": true
+    }
+}

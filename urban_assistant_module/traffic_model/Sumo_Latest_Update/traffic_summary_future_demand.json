@@ -1,0 +1,11 @@
+{
+    "scenario": "Future_Demand_Growth_Plus_25",
+    "corridor": "Queen Rania Al-Abdullah Street",
+    "description": "25% increase in traffic volume simulating urban and population expansion",
+    "scale_factor": 1.25,
+    "duration_seconds": 7200,
+    "total_vehicles_served": 4416,
+    "average_speed_kmh": 29.16,
+    "average_waiting_time_sec": 4.06,
+    "telemetry_points": 120
+}

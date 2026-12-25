@@ -1,0 +1,19 @@
+fastapi>=0.118
+uvicorn>=0.37
+pydantic>=2.11
+pandas>=2.3
+numpy>=2.3
+scipy>=1.16
+xgboost==3.4.1
+pyproj>=3.8
+# Used by scripts/build_roof_fraction.py (building-footprint geometry
+# processing: union-based per-cell area, validity repair, tile-boundary
+# intersection) and scripts/build_population_by_cell.py (population-pixel
+# footprint polygons, cell-overlay intersection) -- NOT a runtime dependency
+# of the FastAPI app itself, but required to regenerate
+# data/roof_fraction_by_cell.csv and data/population_by_cell.csv.
+shapely>=2.0
+# Used by scripts/build_population_by_cell.py only, to read the WorldPop
+# GeoTIFF raster (windowed read + affine transform). Not a runtime
+# dependency of the FastAPI app itself.
+rasterio>=1.5

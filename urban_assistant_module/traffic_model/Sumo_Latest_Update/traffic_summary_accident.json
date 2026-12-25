@@ -1,0 +1,15 @@
+{
+    "scenario": "Traffic_Incident_Accident",
+    "corridor": "Queen Rania Al-Abdullah Street",
+    "description": "Sudden vehicle breakdown/accident for 20 minutes during morning peak",
+    "duration_seconds": 7200,
+    "incident_details": {
+        "start_time_sec": 600,
+        "duration_minutes": 20,
+        "impact": "Queue spillback and corridor delay surge"
+    },
+    "total_vehicles_served": 3527,
+    "average_speed_kmh": 32.55,
+    "average_waiting_time_sec": 2.53,
+    "telemetry_points": 120
+}

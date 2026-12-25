@@ -1,0 +1,11 @@
+group,n_eligible,n_nonmonotonic_G2_lt_G1,pct_of_eligible,n_capped_same_change_G1_eq_G2,reduction_C_mean,reduction_C_median,reduction_C_P90,reduction_C_max,n_reduction_ge_0.1C,n_reduction_ge_0.25C,n_G2_predicts_warming_in_flagged,n_G1_predicts_warming_in_flagged,mean_cooling_G1_flagged_C,mean_cooling_G2_flagged_C,pct_flagged_with_flagged_neighbour,pct_flagged_with_flagged_neighbour_random_P50,pct_flagged_with_flagged_neighbour_random_P95,pct_flagged_low_or_very_low_support_G2,n_nonmonotonic,pct_nonmonotonic,note
+SUMMARY,2289,215.0,9.392747924858018,0.0,0.06485258590343386,0.047016143798828125,0.15283355712890623,0.25591278076171875,53.0,1.0,30.0,16.0,0.29659839009129724,0.23174580418786336,40.46511627906977,22.325581395348838,28.37209302325581,5.116279069767442,,,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+all eligible cells,2289,,,,,,,,,,,,,,,,,,215.0,9.392747924858016,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+eligible & hotspot10,744,,,,,,,,,,,,,,,,,,63.0,8.46774193548387,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+eligible & not hotspot10,1545,,,,,,,,,,,,,,,,,,152.0,9.838187702265373,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+built_wc 0.25-0.45,904,,,,,,,,,,,,,,,,,,50.0,5.530973451327434,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+built_wc 0.45-0.65,721,,,,,,,,,,,,,,,,,,66.0,9.153952843273231,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+built_wc 0.65-0.90,664,,,,,,,,,,,,,,,,,,99.0,14.909638554216867,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+elevation tercile low (within eligible),763,,,,,,,,,,,,,,,,,,116.0,15.203145478374836,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+elevation tercile mid (within eligible),763,,,,,,,,,,,,,,,,,,58.0,7.601572739187418,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."
+elevation tercile high (within eligible),763,,,,,,,,,,,,,,,,,,41.0,5.373525557011796,"Flagged, not removed; model monotonicity not enforced. Model response, not causal."

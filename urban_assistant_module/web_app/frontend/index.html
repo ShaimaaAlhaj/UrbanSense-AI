@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/logo.webp" />
+
+    <!-- Primary Meta Tags -->
+    <title>Amman Urban Digital Twin (TwinAI) | AI Traffic Simulation & Microclimate Heat Mitigation</title>
+    <meta name="title" content="Amman Urban Digital Twin (TwinAI) | AI Traffic Simulation & Microclimate Heat Mitigation" />
+    <meta name="description" content="Amman Urban Digital Twin (TwinAI) — Advanced urban resilience platform integrating microscopic traffic simulation (SUMO 1.21 & TraCI) along Queen Rania corridor with an experimental XGBoost land surface temperature (LST) model trained on Landsat data across 41,524 grid cells in Greater Amman." />
+    <meta name="keywords" content="Amman Urban Digital Twin, TwinAI, Queen Rania Corridor, SUMO Traffic Simulation, TraCI, Urban Heat Island, LST Mitigation, XGBoost Amman, Smart City Jordan, Greater Amman Municipality, BRT Amman, Microclimate Modeling, AI Urban Mobility, Doha Dabobash, Shaimaa Alhaj, Toqa Abu Herra" />
+    <meta name="author" content="Doha Dabobash (Lead Architect), Shaimaa Alhaj, Toqa Abu Herra" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="theme-color" content="#EFF8EB" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B1711" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://amman-digital-twin.jo/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://amman-digital-twin.jo/" />
+    <meta property="og:site_name" content="Amman Urban Digital Twin (TwinAI)" />
+    <meta property="og:title" content="Amman Urban Digital Twin | AI Traffic Simulation & Microclimate Heat Mitigation" />
+    <meta property="og:description" content="Unified smart city co-simulation platform for Amman: Microscopic corridor mobility with SUMO and predictive microclimate thermal mitigation with XGBoost." />
+    <meta property="og:image" content="https://amman-digital-twin.jo/queen-rania-corridor-twin-v2.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Amman Urban Digital Twin Co-Simulation Dashboard showing Traffic Flow and Urban Heat" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_JO" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://amman-digital-twin.jo/" />
+    <meta name="twitter:title" content="Amman Urban Digital Twin | Traffic & Microclimate Co-Simulation" />
+    <meta name="twitter:description" content="Microscopic SUMO traffic modeling and experimental XGBoost urban heat scenarios for Amman." />
+    <meta name="twitter:image" content="https://amman-digital-twin.jo/queen-rania-corridor-twin-v2.webp" />
+    <meta name="twitter:image:alt" content="Amman Urban Digital Twin Visual Interface" />
+
+    <!-- Critical Preload & High Priority LCP Asset -->
+    <link rel="preload" as="image" href="/hero-hand-smooth.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- AI Agent & Crawler Discovery Links -->
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="text/markdown" title="LLM Agents Documentation" href="/llms.txt" />
+    <link rel="ai-catalog" type="application/json" href="/ai-catalog.json" />
+    <link rel="alternate" type="application/json" title="AI Catalog Manifest" href="/ai-catalog.json" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+
+    <!-- Performance: Preconnect & Non-Render Blocking Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" />
+    </noscript>
+
+    <!-- LLM Agent & Semantic Web Crawler JSON-LD Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://amman-digital-twin.jo/#app",
+          "name": "Amman Urban Digital Twin (TwinAI)",
+          "url": "https://amman-digital-twin.jo/",
+          "applicationCategory": "UrbanPlanningApplication, SimulationSoftware",
+          "operatingSystem": "Web-based",
+          "description": "Integrated smart city co-simulation digital twin for Amman, Jordan. Combines microscopic traffic simulation (SUMO 1.21 & TraCI loop) on Queen Rania Al-Abdullah corridor with machine learning microclimate urban heat island mitigation (XGBoost LST) over 41,524 discrete 100m cells.",
+          "browserRequirements": "Requires JavaScript, HTML5 Canvas, and WebGL support.",
+          "inLanguage": ["en", "ar"],
+          "creator": [
+            {
+              "@type": "Person",
+              "name": "Doha Dabobash",
+              "jobTitle": "Full-Stack Systems Engineer & SUMO Traffic Specialist",
+              "url": "https://www.linkedin.com/in/doha-ziad",
+              "affiliation": "University of Jordan & Greater Amman Municipality Research"
+            },
+            {
+              "@type": "Person",
+              "name": "Shaimaa Alhaj",
+              "jobTitle": "Urban Heat Specialist & Thermal Web Engineer",
+              "url": "https://www.linkedin.com/in/shaimaa-alhaj/",
+              "affiliation": "University of Jordan & Greater Amman Municipality Research"
+            },
+            {
+              "@type": "Person",
+              "name": "Toqa Abu Herra",
+              "jobTitle": "Traffic Scenarios & Simulation Interface Engineer",
+              "url": "https://www.linkedin.com/in/toqa-abu-herra-a19628314/",
+              "affiliation": "University of Jordan & Greater Amman Municipality Research"
+            }
+          ],
+          "featureList": [
+            "SUMO 1.21 microscopic traffic simulation of one corridor (3,579 vehicles in the saved baseline run)",
+            "TraCI signal control scripts for emergency and bus priority scenarios",
+            "Experimental XGBoost land surface temperature (LST) model across 41,524 cells of 100 m",
+            "Tree cover scenarios on land surface temperature, reported for the treated cells and for the whole area",
+            "Cool roof and exploratory reflective pavement scenarios with eligibility rules",
+            "Bilingual Arabic and English Spatial Analytics HUD"
+          ]
+        },
+        {
+          "@type": "ResearchProject",
+          "@id": "https://amman-digital-twin.jo/#project",
+          "name": "Amman Urban Digital Twin Research Capstone",
+          "description": "Scientific investigation into the intersection of arterial public transit bottlenecks (BRT) and urban asphalt heat traps along the Queen Rania Al-Abdullah Street corridor in Amman, Jordan.",
+          "spatialCoverage": {
+            "@type": "Place",
+            "name": "Greater Amman Municipality (GAM), Jordan",
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 31.9539,
+              "longitude": 35.9106
+            }
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body class="bg-[#EFF8EB] text-[#192218] antialiased selection:bg-[#B8EEA4] selection:text-[#132016]">
+    <!-- Accessibility Skip Link for Keyboard & Screen Reader Users -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:start-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-[#1E6B5C] focus:text-white focus:font-bold focus:shadow-xl focus:ring-2 focus:ring-emerald-400 focus:outline-none"
+    >
+      Skip to main content / الانتقال إلى المحتوى الرئيسي
+    </a>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

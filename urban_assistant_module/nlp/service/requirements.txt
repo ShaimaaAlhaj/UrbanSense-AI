@@ -1,0 +1,4 @@
+# For the MARBERTv2 service only. The assistant itself does not need these.
+# Newer versions are fine: pin the ones the model was trained with.
+torch>=2.6
+transformers>=4.48

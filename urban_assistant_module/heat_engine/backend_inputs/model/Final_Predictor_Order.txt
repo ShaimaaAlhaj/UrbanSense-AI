@@ -1,0 +1,12 @@
+ndvi
+ndbi
+elevation_m
+slope_deg
+built_up_fraction
+tree_fraction
+bare_fraction
+aspect_sin
+aspect_cos
+albedo
+built_up_wc2021
+building_height_ghsl2018

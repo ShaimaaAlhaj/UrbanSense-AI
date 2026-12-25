@@ -1,0 +1,72 @@
+{
+  "model_name": "Amman Urban Heat Digital Twin — final predictor-based XGBoost LST model",
+  "target": "lst_c",
+  "target_units": "°C (Landsat 8/9 C2 L2 LST, JJA 2021–2025 composite)",
+  "final_predictors_in_order": [
+    "ndvi",
+    "ndbi",
+    "elevation_m",
+    "slope_deg",
+    "built_up_fraction",
+    "tree_fraction",
+    "bare_fraction",
+    "aspect_sin",
+    "aspect_cos",
+    "albedo",
+    "built_up_wc2021",
+    "building_height_ghsl2018"
+  ],
+  "n_predictors": 12,
+  "xgboost_parameters": {
+    "n_estimators": 500,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "objective": "reg:squarederror",
+    "random_state": 42,
+    "n_jobs": -1,
+    "tree_method": "hist"
+  },
+  "xgboost_version": "3.4.1",
+  "n_training_cells": 41524,
+  "grid_resolution_m": 100,
+  "grid_crs": "EPSG:32636 (UTM 36N)",
+  "study_area": "Urban GAM (Greater Amman Municipality urban area)",
+  "random_state": 42,
+  "training_date": "2026-10-06",
+  "model_files": [
+    "final_xgboost_model.json",
+    "final_xgboost_model.ubj"
+  ],
+  "residual_trend": {
+    "intercept": -41.33871575999789,
+    "beta_x": 5.936713234419206e-05,
+    "beta_y": -1.3326424516222508e-06,
+    "units": "°C, coordinates in UTM metres",
+    "formula": "intercept + beta_x * x_utm + beta_y * y_utm",
+    "fitted_on": "spatial OOF residuals from fixed fold_2km (5 folds), final predictor set",
+    "R2_on_OOF_residuals": 0.09122154014426065
+  },
+  "statements": {
+    "coordinates": "Coordinates (x_utm, y_utm, longitude, latitude) are NOT XGBoost predictors; x_utm/y_utm are used only in the baseline residual trend.",
+    "ndmi": "NDMI was excluded after final feature ablation (negligible loss; near-duplicate of NDBI).",
+    "trend": "The residual spatial trend is a BASELINE-MAPPING correction only. It is location-fixed and must not be changed or used to simulate scenarios.",
+    "scenario_use": "Scenario response = final XGBoost(scenario predictors) − final XGBoost(baseline predictors).",
+    "kriging": "Residual Kriging was not retained as the final operational model (no adequately supported stationary variogram)."
+  },
+  "validation_reference": "Fixed 2 km spatial block cross-validation (fold_2km, 5 folds) used in all previous phases; training-set fit is not a validation measure.",
+  "validated_performance_recomputed_here": {
+    "design": "fixed 2 km spatial CV, OOF, final predictor set",
+    "RMSE_mean_of_folds": 1.2292,
+    "RMSE_SD_of_folds": 0.0658,
+    "MAE_mean_of_folds": 0.9578,
+    "R2_mean_of_folds": 0.8084
+  },
+  "input_file_md5": {
+    "extended": "a2069856ae57705405ef0f91bea2e0a4",
+    "folds": "99ad1619b39ed94d0750999000244984",
+    "contrib": "250cf34ec47e08c49bdf4a5bbef111cd",
+    "predset": "efae4c4ddc3fbbb0e1a9f764992d9d31"
+  }
+}

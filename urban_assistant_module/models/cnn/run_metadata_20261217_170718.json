@@ -1,0 +1,125 @@
+{
+  "created": "20261217_170718",
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "seed": 20261217,
+  "dw_mode": "raster",
+  "labeled_counts": {
+    "train": 228,
+    "val": 63,
+    "test": 64
+  },
+  "best_arm": "six_band",
+  "validation": {
+    "macro_mae": {
+      "constant_train_prior": 0.0594,
+      "spectral_ridge": 0.0294,
+      "cnn_rgb": 0.0066,
+      "cnn_six_band": 0.0064
+    },
+    "kl": {
+      "constant_train_prior": 0.4541,
+      "spectral_ridge": 0.1654,
+      "cnn_rgb": 0.0372,
+      "cnn_six_band": 0.0454
+    },
+    "dominant_acc": {
+      "constant_train_prior": 0.8571,
+      "spectral_ridge": 0.9841,
+      "cnn_rgb": 1.0,
+      "cnn_six_band": 1.0
+    },
+    "macro_f1": {
+      "constant_train_prior": 0.3077,
+      "spectral_ridge": 0.6636,
+      "cnn_rgb": 1.0,
+      "cnn_six_band": 1.0
+    },
+    "mae_built": {
+      "constant_train_prior": 0.2553,
+      "spectral_ridge": 0.1254,
+      "cnn_rgb": 0.0242,
+      "cnn_six_band": 0.0245
+    },
+    "mae_veg": {
+      "constant_train_prior": 0.044,
+      "spectral_ridge": 0.0377,
+      "cnn_rgb": 0.0121,
+      "cnn_six_band": 0.0097
+    },
+    "mae_bare": {
+      "constant_train_prior": 0.2326,
+      "spectral_ridge": 0.0973,
+      "cnn_rgb": 0.0169,
+      "cnn_six_band": 0.018
+    }
+  },
+  "test": {
+    "macro_mae": {
+      "constant_train_prior": 0.053,
+      "spectral_ridge": 0.0278,
+      "cnn_rgb": 0.0086,
+      "cnn_six_band": 0.0079
+    },
+    "kl": {
+      "constant_train_prior": 0.4081,
+      "spectral_ridge": 0.2248,
+      "cnn_rgb": 0.0487,
+      "cnn_six_band": 0.0377
+    },
+    "dominant_acc": {
+      "constant_train_prior": 0.9062,
+      "spectral_ridge": 0.9844,
+      "cnn_rgb": 0.9844,
+      "cnn_six_band": 0.9844
+    },
+    "macro_f1": {
+      "constant_train_prior": 0.3169,
+      "spectral_ridge": 0.6638,
+      "cnn_rgb": 0.886,
+      "cnn_six_band": 0.886
+    },
+    "mae_built": {
+      "constant_train_prior": 0.2215,
+      "spectral_ridge": 0.1156,
+      "cnn_rgb": 0.0339,
+      "cnn_six_band": 0.0309
+    },
+    "mae_veg": {
+      "constant_train_prior": 0.0539,
+      "spectral_ridge": 0.0471,
+      "cnn_rgb": 0.0191,
+      "cnn_six_band": 0.0176
+    },
+    "mae_bare": {
+      "constant_train_prior": 0.1982,
+      "spectral_ridge": 0.076,
+      "cnn_rgb": 0.0183,
+      "cnn_six_band": 0.0175
+    }
+  },
+  "bootstrap_six_band_minus_rgb": {
+    "observed": -0.0007162373512983322,
+    "ci95": [
+      -0.0016243133111856877,
+      0.00014749953988939506
+    ],
+    "resamples": 2000
+  },
+  "input_hashes": {
+    "Spatial_Split_Manifest_500.csv": "aba5c670fd96ef87b78f891b0285c5963c7ffd2bbf07b9582311ebe4244c28d7",
+    "UrbanSense_Sentinel2_2025_200_Image_Patches_Pilot.zip": "87e67f3e6c26669c6994a59178a1b4ae6e84a27b94d275d8a153bb94a316e220",
+    "UrbanSense_Sentinel2_2025_Batch1_300_Image_Patches.zip": "db1d33255503abc6480cc090ec7338870aa7ea75cdadc18953a85d4cec0ce060",
+    "DynamicWorld_Amman_CityWide.tif": "skipped_large_file"
+  },
+  "checkpoints": [
+    "urbansense_cnn_rgb_20261217_170718.pt",
+    "urbansense_cnn_six_band_20261217_170718.pt"
+  ],
+  "notes": [
+    "weak labels are Dynamic World derived (silver standard, no human ground truth)",
+    "Dynamic World and the imagery share the same Sentinel-2 source: agreement is consistency",
+    "B11/B12 are natively 20 m, upsampled to 10 m",
+    "500 images = 1.2% of the 41,524-cell grid"
+  ]
+}

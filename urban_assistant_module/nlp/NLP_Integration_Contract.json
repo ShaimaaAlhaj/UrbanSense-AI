@@ -1,0 +1,2024 @@
+{
+ "contract": "urbansense-nlp-integration",
+ "contract_version": "1.0.0",
+ "taxonomy_version": "1.1.0-phase4.1",
+ "generated": "2026-12-24",
+ "status": {
+  "model_connected": false,
+  "note": "No model is trained or connected. The contract was tested with mock outputs only (backend/test_nlp_gateway.py)."
+ },
+ "transport": {
+  "in_process": "nlp_gateway.register(fn, name, version, mode, taxonomy_version)",
+  "http": {
+   "env": {
+    "URBANSENSE_NLP_URL": "http://127.0.0.1:<port>/predict",
+    "URBANSENSE_NLP_MODE": "off | shadow | assist",
+    "URBANSENSE_NLP_VERSION": "model version"
+   },
+   "method": "POST",
+   "hosts": [
+    "localhost",
+    "127.0.0.1",
+    "::1"
+   ],
+   "timeout_s": 2.0
+  }
+ },
+ "request": {
+  "text": "the message as typed",
+  "context": {
+   "last_intent": "string|null",
+   "waiting_for": "list",
+   "offer_open": "bool",
+   "area_drawn": "bool",
+   "scenario_runs": "int"
+  }
+ },
+ "response_schema": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+   "primary"
+  ],
+  "properties": {
+   "primary": {
+    "type": "object",
+    "required": [
+     "label",
+     "confidence"
+    ],
+    "properties": {
+     "label": {
+      "enum": [
+       "analyze_uploaded_image",
+       "classify_complaint_category",
+       "compare_locations",
+       "compare_scenarios",
+       "explain_hpi",
+       "follow_up_question",
+       "get_area_average_temperature",
+       "get_cell_hpi",
+       "get_cell_temperature",
+       "get_complaints_by_location",
+       "get_traffic_status",
+       "lookup_satellite_image",
+       "out_of_scope",
+       "rank_hottest_cells",
+       "rank_hpi_cells",
+       "request_clarification",
+       "run_vegetation_scenario",
+       "show_layer_on_map",
+       "show_locations_on_map"
+      ]
+     },
+     "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "alternatives": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "label",
+        "confidence"
+       ],
+       "properties": {
+        "label": {
+         "enum": [
+          "analyze_uploaded_image",
+          "classify_complaint_category",
+          "compare_locations",
+          "compare_scenarios",
+          "explain_hpi",
+          "follow_up_question",
+          "get_area_average_temperature",
+          "get_cell_hpi",
+          "get_cell_temperature",
+          "get_complaints_by_location",
+          "get_traffic_status",
+          "lookup_satellite_image",
+          "out_of_scope",
+          "rank_hottest_cells",
+          "rank_hpi_cells",
+          "request_clarification",
+          "run_vegetation_scenario",
+          "show_layer_on_map",
+          "show_locations_on_map"
+         ]
+        },
+        "confidence": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        }
+       }
+      }
+     }
+    }
+   },
+   "secondary": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "label",
+      "confidence"
+     ],
+     "properties": {
+      "label": {
+       "enum": [
+        "analyze_uploaded_image",
+        "classify_complaint_category",
+        "compare_locations",
+        "compare_scenarios",
+        "explain_hpi",
+        "follow_up_question",
+        "get_area_average_temperature",
+        "get_cell_hpi",
+        "get_cell_temperature",
+        "get_complaints_by_location",
+        "get_traffic_status",
+        "lookup_satellite_image",
+        "out_of_scope",
+        "rank_hottest_cells",
+        "rank_hpi_cells",
+        "request_clarification",
+        "run_vegetation_scenario",
+        "show_layer_on_map",
+        "show_locations_on_map"
+       ]
+      },
+      "confidence": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     }
+    }
+   },
+   "entities": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "type",
+      "start",
+      "end"
+     ],
+     "properties": {
+      "type": {
+       "enum": [
+        "LOCATION",
+        "NEIGHBORHOOD",
+        "STREET",
+        "LANDMARK",
+        "CELL_ID",
+        "METRIC",
+        "TOP_K",
+        "SCENARIO_ID",
+        "INTERVENTION_TYPE",
+        "PERCENTAGE",
+        "PERCENTAGE_POINT_CHANGE",
+        "COMPLAINT_CATEGORY",
+        "TRAFFIC_INDICATOR",
+        "TIME_REFERENCE",
+        "IMAGE_REFERENCE"
+       ]
+      },
+      "start": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "end": {
+       "type": "integer"
+      },
+      "text": {
+       "type": "string",
+       "description": "must equal message[start:end]"
+      }
+     }
+    }
+   },
+   "geo": {
+    "type": "object",
+    "properties": {
+     "operation": {
+      "enum": [
+       "value",
+       "share",
+       "rank_places",
+       "rank_cells",
+       "compare",
+       "why",
+       "where_to_start",
+       "locate",
+       "describe",
+       null
+      ]
+     },
+     "metric": {
+      "enum": [
+       "lst",
+       "hpi",
+       "high_priority_share",
+       "tree",
+       "built",
+       "bare",
+       "ndvi",
+       null
+      ]
+     },
+     "level": {
+      "enum": [
+       "liwa",
+       "qada",
+       "municipality",
+       "neighbourhood",
+       null
+      ]
+     }
+    }
+   },
+   "dialogue": {
+    "type": "object",
+    "properties": {
+     "act": {
+      "enum": [
+       "new_question",
+       "follow_up",
+       "confirm_area",
+       "supply_value",
+       "accept_offer",
+       "decline_offer",
+       "cancel",
+       "reset",
+       null
+      ]
+     }
+    }
+   }
+  }
+ },
+ "interfaces": {
+  "A_primary_intent": {
+   "field": "primary",
+   "labels": [
+    {
+     "id": 0,
+     "label": "analyze_uploaded_image",
+     "name_ar": "تحليل صورة من المستخدم",
+     "required": "IMAGE_REFERENCE",
+     "state_today": "refused",
+     "runtime_intents": [
+      "UPLOADED_IMAGE_UNSUPPORTED"
+     ],
+     "never_becomes_a_question": true
+    },
+    {
+     "id": 1,
+     "label": "classify_complaint_category",
+     "name_ar": "تصنيف شكوى",
+     "required": "COMPLAINT_CATEGORY",
+     "state_today": "refused",
+     "runtime_intents": [
+      "COMPLAINTS_UNAVAILABLE"
+     ],
+     "never_becomes_a_question": true
+    },
+    {
+     "id": 2,
+     "label": "compare_locations",
+     "name_ar": "مقارنة أماكن",
+     "required": "مكانان أو CELL_ID ×2",
+     "state_today": "working",
+     "runtime_intents": [
+      "GEO_PLACE_COMPARE",
+      "AREA_COMPARISON",
+      "MULTI",
+      "GEO_EAST_WEST_UNDEFINED"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 3,
+     "label": "compare_scenarios",
+     "name_ar": "مقارنة تجارب",
+     "required": "PERCENTAGE_POINT_CHANGE ×2 أو تجربتين سابقتين",
+     "state_today": "working",
+     "runtime_intents": [
+      "SCENARIO_COMPARE",
+      "SCENARIO_FOLLOWUP"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 4,
+     "label": "explain_hpi",
+     "name_ar": "شرح مؤشر الأولوية",
+     "required": "-",
+     "state_today": "working",
+     "runtime_intents": [
+      "GEO_WHY",
+      "HPI_EXPLAIN",
+      "CLARIFICATION_REQUIRED"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 5,
+     "label": "follow_up_question",
+     "name_ar": "سؤال متابعة",
+     "required": "سياق المحادثة",
+     "state_today": "working",
+     "runtime_intents": [],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 6,
+     "label": "get_area_average_temperature",
+     "name_ar": "أرقام منطقة",
+     "required": "LOCATION أو NEIGHBORHOOD أو منطقة مرسومة",
+     "state_today": "working",
+     "runtime_intents": [
+      "GEO_PLACE_STATS",
+      "GEO_AREA_METRIC",
+      "AREA_LST",
+      "GEO_SELECTION_STATS",
+      "GEO_PLACE_NO_POLYGON",
+      "GEO_NEED_PLACE",
+      "GEO_PLACE_AMBIGUOUS",
+      "UNSUPPORTED_NEIGHBORHOOD"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 7,
+     "label": "get_cell_hpi",
+     "name_ar": "أولوية خلية",
+     "required": "CELL_ID",
+     "state_today": "working",
+     "runtime_intents": [
+      "CELL_HPI",
+      "CELL_OVERVIEW"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 8,
+     "label": "get_cell_temperature",
+     "name_ar": "حرارة خلية",
+     "required": "CELL_ID",
+     "state_today": "working",
+     "runtime_intents": [
+      "CELL_LST",
+      "CELL_OVERVIEW"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 9,
+     "label": "get_complaints_by_location",
+     "name_ar": "شكاوى مكان",
+     "required": "LOCATION",
+     "state_today": "refused",
+     "runtime_intents": [
+      "COMPLAINTS_UNAVAILABLE"
+     ],
+     "never_becomes_a_question": true
+    },
+    {
+     "id": 10,
+     "label": "get_traffic_status",
+     "name_ar": "السير",
+     "required": "LOCATION أو STREET",
+     "state_today": "partial",
+     "runtime_intents": [
+      "TRAFFIC_CORRIDOR",
+      "TRAFFIC_UNAVAILABLE"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 11,
+     "label": "lookup_satellite_image",
+     "name_ar": "صورة قمر صناعي",
+     "required": "CELL_ID أو LOCATION",
+     "state_today": "working",
+     "runtime_intents": [
+      "SATELLITE_IMAGE_LOOKUP",
+      "GEO_PLACE_IMAGE_MENU"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 12,
+     "label": "out_of_scope",
+     "name_ar": "خارج الموضوع",
+     "required": "-",
+     "state_today": "refused",
+     "runtime_intents": [
+      "OUT_OF_SCOPE",
+      "GEO_METRIC_UNAVAILABLE"
+     ],
+     "never_becomes_a_question": true
+    },
+    {
+     "id": 13,
+     "label": "rank_hottest_cells",
+     "name_ar": "أعلى الخلايا حرارة",
+     "required": "-",
+     "state_today": "working",
+     "runtime_intents": [
+      "TOP_HOT_CELLS",
+      "GEO_PLACE_CELLS"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 14,
+     "label": "rank_hpi_cells",
+     "name_ar": "أعلى الخلايا أولوية",
+     "required": "-",
+     "state_today": "working",
+     "runtime_intents": [
+      "TOP_HPI_CELLS",
+      "GEO_PLACE_CELLS"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 15,
+     "label": "request_clarification",
+     "name_ar": "رسالة ناقصة",
+     "required": "-",
+     "state_today": "working",
+     "runtime_intents": [
+      "CLARIFICATION_REQUIRED",
+      "GEO_NEED_PLACE",
+      "GEO_METRIC_AMBIGUOUS",
+      "GEO_SCENARIO_NEEDS_AMOUNT",
+      "GEO_SCENARIO_NEEDS_TYPE",
+      "GEO_SCENARIO_UNIT_AMBIGUOUS",
+      "SCENARIO_NEEDS_INTENSITY",
+      "GEO_PLACE_AMBIGUOUS",
+      "SELECTION_MISSING"
+     ],
+     "never_becomes_a_question": true
+    },
+    {
+     "id": 16,
+     "label": "run_vegetation_scenario",
+     "name_ar": "تجربة تدخّل",
+     "required": "INTERVENTION_TYPE, PERCENTAGE_POINT_CHANGE",
+     "state_today": "working",
+     "runtime_intents": [
+      "GEO_AREA_SCENARIO",
+      "SCENARIO_RUN",
+      "GEO_SCENARIO_NEEDS_AMOUNT",
+      "SCENARIO_NEEDS_INTENSITY",
+      "GEO_SCENARIO_UNIT_AMBIGUOUS",
+      "GEO_SCENARIO_NEEDS_TYPE",
+      "GEO_SCENARIO_INVALID_AMOUNT",
+      "GEO_PLACE_NO_POLYGON",
+      "GEO_SCENARIO_UNAVAILABLE"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 17,
+     "label": "show_layer_on_map",
+     "name_ar": "عرض طبقة",
+     "required": "METRIC",
+     "state_today": "working",
+     "runtime_intents": [
+      "MAP_REQUEST"
+     ],
+     "never_becomes_a_question": false
+    },
+    {
+     "id": 18,
+     "label": "show_locations_on_map",
+     "name_ar": "عرض مواقع",
+     "required": "CELL_ID أو LOCATION",
+     "state_today": "working",
+     "runtime_intents": [
+      "MAP_REQUEST",
+      "CELL_OVERVIEW",
+      "GEO_PLACE_STATS"
+     ],
+     "never_becomes_a_question": false
+    }
+   ]
+  },
+  "B_geographic_detail": {
+   "field": "geo",
+   "operations": [
+    "value",
+    "share",
+    "rank_places",
+    "rank_cells",
+    "compare",
+    "why",
+    "where_to_start",
+    "locate",
+    "describe"
+   ],
+   "metrics": {
+    "lst": "حرارة سطح الأرض",
+    "hpi": "الأولوية الحرارية",
+    "high_priority_share": "نسبة المساحة عالية الأولوية",
+    "tree": "الغطاء الشجري",
+    "built": "المساحة المبنية",
+    "bare": "الأرض المكشوفة",
+    "ndvi": "مؤشر الغطاء النباتي NDVI"
+   },
+   "levels": {
+    "liwa": "الألوية",
+    "qada": "الأقضية",
+    "municipality": "البلديات",
+    "neighbourhood": "الأحياء"
+   },
+   "rule": "the model names the operation; the place is resolved only from its span against the verified list"
+  },
+  "C_dialogue_act": {
+   "field": "dialogue.act",
+   "acts": [
+    "new_question",
+    "follow_up",
+    "confirm_area",
+    "supply_value",
+    "accept_offer",
+    "decline_offer",
+    "cancel",
+    "reset"
+   ],
+   "rule": "state (drawn area, last runs, parked request) is owned by the assistant"
+  }
+ },
+ "dimensions": {
+  "primary_intent": "model",
+  "secondary_intent": "model",
+  "entities": "model spans, values read from the message",
+  "geographic_scope": "assistant",
+  "metric": "model hint, assistant decides",
+  "scenario_parameters": "message only",
+  "conversation_state": "assistant",
+  "dialogue_act": "model hint",
+  "backend_availability": "assistant",
+  "clarification_state": "assistant",
+  "visualization_action": "assistant",
+  "unsupported_capability": "assistant"
+ },
+ "acceptance": {
+  "min_confidence": 0.6,
+  "min_margin": 0.1,
+  "note": "starting values, not tuned: no model exists to tune them on"
+ },
+ "fallback": [
+  {
+   "case": "unknown label",
+   "logged_as": "unknown_label",
+   "answer": "rule answer unchanged"
+  },
+  {
+   "case": "malformed output",
+   "logged_as": "malformed",
+   "answer": "rule answer unchanged"
+  },
+  {
+   "case": "model error or timeout",
+   "logged_as": "model_error",
+   "answer": "rule answer unchanged"
+  },
+  {
+   "case": "bad entity span",
+   "logged_as": "entity_dropped",
+   "answer": "rule answer unchanged"
+  },
+  {
+   "case": "low confidence",
+   "logged_as": "agree/disagree only",
+   "answer": "rule answer unchanged"
+  },
+  {
+   "case": "refusal label",
+   "logged_as": "not_used: refusal_kept",
+   "answer": "rule answer unchanged"
+  },
+  {
+   "case": "needed place, cell or amount missing",
+   "logged_as": "not_used: missing:*",
+   "answer": "rule answer unchanged"
+  }
+ ],
+ "log": {
+  "file": "logs/nlp_events.jsonl",
+  "contains": "time, event, model, version, label, runtime intent, confidence, message length, 12-character digest",
+  "never_contains": "message text"
+ },
+ "never_from_the_model": [
+  "temperatures",
+  "HPI values",
+  "coordinates",
+  "boundaries",
+  "eligibility",
+  "scenario results",
+  "image availability",
+  "source information"
+ ],
+ "runtime_intents": [
+  {
+   "intent": "CELL_LST",
+   "kind": "ask",
+   "nearest_label": "get_cell_temperature",
+   "relation": "same",
+   "operation": "value"
+  },
+  {
+   "intent": "CELL_HPI",
+   "kind": "ask",
+   "nearest_label": "get_cell_hpi",
+   "relation": "same",
+   "operation": "value"
+  },
+  {
+   "intent": "CELL_OVERVIEW",
+   "kind": "ask",
+   "nearest_label": "get_cell_temperature",
+   "relation": "none",
+   "operation": "describe"
+  },
+  {
+   "intent": "TOP_HOT_CELLS",
+   "kind": "ask",
+   "nearest_label": "rank_hottest_cells",
+   "relation": "same",
+   "operation": "rank_cells"
+  },
+  {
+   "intent": "TOP_HPI_CELLS",
+   "kind": "ask",
+   "nearest_label": "rank_hpi_cells",
+   "relation": "same",
+   "operation": "rank_cells"
+  },
+  {
+   "intent": "AREA_LST",
+   "kind": "ask",
+   "nearest_label": "get_area_average_temperature",
+   "relation": "same",
+   "operation": "value"
+  },
+  {
+   "intent": "AREA_COMPARISON",
+   "kind": "ask",
+   "nearest_label": "compare_locations",
+   "relation": "same",
+   "operation": "compare"
+  },
+  {
+   "intent": "GEO_PLACE_STATS",
+   "kind": "ask",
+   "nearest_label": "get_area_average_temperature",
+   "relation": "detail",
+   "operation": "value"
+  },
+  {
+   "intent": "GEO_AREA_METRIC",
+   "kind": "ask",
+   "nearest_label": "get_area_average_temperature",
+   "relation": "detail",
+   "operation": "value"
+  },
+  {
+   "intent": "GEO_PRIORITY_SHARE",
+   "kind": "ask",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": "share"
+  },
+  {
+   "intent": "GEO_TOP_PLACES",
+   "kind": "ask",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": "rank_places"
+  },
+  {
+   "intent": "GEO_PLACE_COMPARE",
+   "kind": "ask",
+   "nearest_label": "compare_locations",
+   "relation": "same",
+   "operation": "compare"
+  },
+  {
+   "intent": "GEO_PLACE_CELLS",
+   "kind": "ask",
+   "nearest_label": "rank_hottest_cells",
+   "relation": "detail",
+   "operation": "rank_cells"
+  },
+  {
+   "intent": "GEO_PLACE_IMAGE_MENU",
+   "kind": "ask",
+   "nearest_label": "lookup_satellite_image",
+   "relation": "same",
+   "operation": "describe"
+  },
+  {
+   "intent": "GEO_WHY",
+   "kind": "ask",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": "why"
+  },
+  {
+   "intent": "GEO_LOCATION_STATUS",
+   "kind": "ask",
+   "nearest_label": "show_locations_on_map",
+   "relation": "broader",
+   "operation": "locate"
+  },
+  {
+   "intent": "GEO_SELECTION_STATS",
+   "kind": "ask",
+   "nearest_label": "get_area_average_temperature",
+   "relation": "detail",
+   "operation": "value"
+  },
+  {
+   "intent": "GEO_SELECTION_METRIC",
+   "kind": "ask",
+   "nearest_label": "get_area_average_temperature",
+   "relation": "detail",
+   "operation": "value"
+  },
+  {
+   "intent": "GEO_AREA_SCENARIO",
+   "kind": "ask",
+   "nearest_label": "run_vegetation_scenario",
+   "relation": "broader",
+   "operation": "value"
+  },
+  {
+   "intent": "SCENARIO_RUN",
+   "kind": "ask",
+   "nearest_label": "run_vegetation_scenario",
+   "relation": "broader",
+   "operation": "value"
+  },
+  {
+   "intent": "SCENARIO_COMPARE",
+   "kind": "ask",
+   "nearest_label": "compare_scenarios",
+   "relation": "same",
+   "operation": "compare"
+  },
+  {
+   "intent": "SCENARIO_FOLLOWUP",
+   "kind": "ask",
+   "nearest_label": "follow_up_question",
+   "relation": "broader",
+   "operation": "value"
+  },
+  {
+   "intent": "LANDCOVER_DESCRIBE",
+   "kind": "ask",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": "describe"
+  },
+  {
+   "intent": "SATELLITE_IMAGE_LOOKUP",
+   "kind": "ask",
+   "nearest_label": "lookup_satellite_image",
+   "relation": "same",
+   "operation": "describe"
+  },
+  {
+   "intent": "MAP_REQUEST",
+   "kind": "ask",
+   "nearest_label": "show_layer_on_map",
+   "relation": "same",
+   "operation": "locate"
+  },
+  {
+   "intent": "TRAFFIC_CORRIDOR",
+   "kind": "ask",
+   "nearest_label": "get_traffic_status",
+   "relation": "detail",
+   "operation": "value"
+  },
+  {
+   "intent": "MULTI",
+   "kind": "ask",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": null
+  },
+  {
+   "intent": "OUT_OF_SCOPE",
+   "kind": "refuse",
+   "nearest_label": "out_of_scope",
+   "relation": "same",
+   "operation": null
+  },
+  {
+   "intent": "GEO_METRIC_UNAVAILABLE",
+   "kind": "refuse",
+   "nearest_label": "out_of_scope",
+   "relation": "broader",
+   "operation": "value"
+  },
+  {
+   "intent": "GEO_EAST_WEST_UNDEFINED",
+   "kind": "refuse",
+   "nearest_label": "compare_locations",
+   "relation": "detail",
+   "operation": "compare"
+  },
+  {
+   "intent": "UNSUPPORTED_NEIGHBORHOOD",
+   "kind": "refuse",
+   "nearest_label": "get_area_average_temperature",
+   "relation": "detail",
+   "operation": "value"
+  },
+  {
+   "intent": "COMPLAINTS_UNAVAILABLE",
+   "kind": "refuse",
+   "nearest_label": "get_complaints_by_location",
+   "relation": "same",
+   "operation": null
+  },
+  {
+   "intent": "TRAFFIC_UNAVAILABLE",
+   "kind": "refuse",
+   "nearest_label": "get_traffic_status",
+   "relation": "same",
+   "operation": "value"
+  },
+  {
+   "intent": "UPLOADED_IMAGE_UNSUPPORTED",
+   "kind": "refuse",
+   "nearest_label": "analyze_uploaded_image",
+   "relation": "same",
+   "operation": null
+  },
+  {
+   "intent": "CLARIFICATION_REQUIRED",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "same",
+   "operation": null
+  },
+  {
+   "intent": "GEO_NEED_PLACE",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "broader",
+   "operation": null
+  },
+  {
+   "intent": "GEO_METRIC_AMBIGUOUS",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "broader",
+   "operation": null
+  },
+  {
+   "intent": "GEO_PLACE_AMBIGUOUS",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "broader",
+   "operation": null
+  },
+  {
+   "intent": "GEO_PLACE_NO_POLYGON",
+   "kind": "clarify",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": null
+  },
+  {
+   "intent": "GEO_SCENARIO_NEEDS_AMOUNT",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "broader",
+   "operation": null
+  },
+  {
+   "intent": "GEO_SCENARIO_NEEDS_TYPE",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "broader",
+   "operation": null
+  },
+  {
+   "intent": "GEO_SCENARIO_UNIT_AMBIGUOUS",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "broader",
+   "operation": null
+  },
+  {
+   "intent": "SCENARIO_NEEDS_INTENSITY",
+   "kind": "clarify",
+   "nearest_label": "request_clarification",
+   "relation": "broader",
+   "operation": null
+  },
+  {
+   "intent": "SELECTION_MISSING",
+   "kind": "clarify",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": null
+  },
+  {
+   "intent": "GEO_SCENARIO_INVALID_AMOUNT",
+   "kind": "state",
+   "nearest_label": "run_vegetation_scenario",
+   "relation": "same",
+   "operation": null
+  },
+  {
+   "intent": "GEO_SCENARIO_UNAVAILABLE",
+   "kind": "state",
+   "nearest_label": "run_vegetation_scenario",
+   "relation": "same",
+   "operation": null
+  },
+  {
+   "intent": "SELECTION_EMPTY",
+   "kind": "state",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": null
+  },
+  {
+   "intent": "OFFER_DECLINED",
+   "kind": "act",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": null
+  },
+  {
+   "intent": "CONTEXT_RESET",
+   "kind": "act",
+   "nearest_label": null,
+   "relation": "none",
+   "operation": null
+  }
+ ],
+ "examples": [
+  {
+   "text": "شو حرارة الخلية 71198؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_cell_temperature"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 16,
+      "end": 21
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "CELL_LST"
+  },
+  {
+   "text": "قديش حرارة سطح الأرض بالخلية 58039؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_cell_temperature"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 29,
+      "end": 34
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "CELL_LST"
+  },
+  {
+   "text": "أديش أولوية الخلية 94235؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_cell_hpi"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 19,
+      "end": 24
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "CELL_HPI"
+  },
+  {
+   "text": "احكيلي عن الخلية 71198",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_cell_temperature"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 17,
+      "end": 22
+     }
+    ],
+    "geo": {
+     "operation": "describe"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "CELL_OVERVIEW"
+  },
+  {
+   "text": "ما متوسط حرارة سطح الأرض في لواء ماركا؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_area_average_temperature"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 28,
+      "end": 38
+     }
+    ],
+    "geo": {
+     "metric": "lst",
+     "level": "liwa"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_STATS"
+  },
+  {
+   "text": "قديش حرارة صويلح؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_area_average_temperature"
+    },
+    "entities": [
+     {
+      "type": "NEIGHBORHOOD",
+      "start": 11,
+      "end": 16
+     }
+    ],
+    "geo": {
+     "metric": "lst"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_STATS"
+  },
+  {
+   "text": "شو نسبة الشجر بلواء القويسمة؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_area_average_temperature"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 14,
+      "end": 28
+     }
+    ],
+    "geo": {
+     "metric": "tree"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_AREA_METRIC"
+  },
+  {
+   "text": "شو نسبة المساحة عالية الأولوية بلواء ماركا؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hpi_cells"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 31,
+      "end": 42
+     }
+    ],
+    "geo": {
+     "operation": "share",
+     "metric": "high_priority_share"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PRIORITY_SHARE"
+  },
+  {
+   "text": "أي لواء أعلى حرارة؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hottest_cells"
+    },
+    "entities": [],
+    "geo": {
+     "operation": "rank_places",
+     "level": "liwa",
+     "metric": "lst"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_TOP_PLACES"
+  },
+  {
+   "text": "رتبلي الأقضية حسب الأولوية",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hpi_cells"
+    },
+    "entities": [],
+    "geo": {
+     "operation": "rank_places",
+     "level": "qada",
+     "metric": "hpi"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_TOP_PLACES"
+  },
+  {
+   "text": "وين أسخن 5 خلايا بعمّان؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hottest_cells"
+    },
+    "entities": [
+     {
+      "type": "TOP_K",
+      "start": 9,
+      "end": 10
+     }
+    ],
+    "geo": {
+     "operation": "rank_cells"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "TOP_HOT_CELLS"
+  },
+  {
+   "text": "أعلى 10 خلايا أولوية",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hpi_cells"
+    },
+    "entities": [
+     {
+      "type": "TOP_K",
+      "start": 5,
+      "end": 7
+     }
+    ],
+    "geo": {
+     "operation": "rank_cells"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "TOP_HPI_CELLS"
+  },
+  {
+   "text": "قارن بين ماركا والقويسمة",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "compare_locations"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 9,
+      "end": 14
+     },
+     {
+      "type": "LOCATION",
+      "start": 15,
+      "end": 24
+     }
+    ],
+    "geo": {
+     "operation": "compare"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_COMPARE"
+  },
+  {
+   "text": "ليش ماركا أولويتها أعلى من صويلح؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "explain_hpi"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 4,
+      "end": 9
+     },
+     {
+      "type": "NEIGHBORHOOD",
+      "start": 27,
+      "end": 32
+     }
+    ],
+    "geo": {
+     "operation": "why",
+     "metric": "hpi"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_WHY"
+  },
+  {
+   "text": "لو زدنا التشجير 3 نقاط مئوية بلواء ماركا شو بصير؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "run_vegetation_scenario"
+    },
+    "entities": [
+     {
+      "type": "INTERVENTION_TYPE",
+      "start": 8,
+      "end": 15
+     },
+     {
+      "type": "PERCENTAGE_POINT_CHANGE",
+      "start": 16,
+      "end": 28
+     },
+     {
+      "type": "LOCATION",
+      "start": 29,
+      "end": 40
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_AREA_SCENARIO"
+  },
+  {
+   "text": "بدنا نشجّر القويسمة 6 نقاط مئوية",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "run_vegetation_scenario"
+    },
+    "entities": [
+     {
+      "type": "INTERVENTION_TYPE",
+      "start": 5,
+      "end": 10
+     },
+     {
+      "type": "LOCATION",
+      "start": 11,
+      "end": 19
+     },
+     {
+      "type": "PERCENTAGE_POINT_CHANGE",
+      "start": 20,
+      "end": 32
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_AREA_SCENARIO"
+  },
+  {
+   "text": "لو زدنا انعكاسية الأسطح 20 نقطة مئوية بلواء القويسمة",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "run_vegetation_scenario"
+    },
+    "entities": [
+     {
+      "type": "INTERVENTION_TYPE",
+      "start": 8,
+      "end": 23
+     },
+     {
+      "type": "PERCENTAGE_POINT_CHANGE",
+      "start": 24,
+      "end": 37
+     },
+     {
+      "type": "LOCATION",
+      "start": 38,
+      "end": 52
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_AREA_SCENARIO"
+  },
+  {
+   "text": "وين نبلش بالتشجير بلواء ماركا؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "run_vegetation_scenario"
+    },
+    "entities": [
+     {
+      "type": "INTERVENTION_TYPE",
+      "start": 9,
+      "end": 17
+     },
+     {
+      "type": "LOCATION",
+      "start": 18,
+      "end": 29
+     }
+    ],
+    "geo": {
+     "operation": "where_to_start"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_CELLS"
+  },
+  {
+   "text": "ورجيني صورة القمر الصناعي للخلية 71198",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "lookup_satellite_image"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 33,
+      "end": 38
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "SATELLITE_IMAGE_LOOKUP"
+  },
+  {
+   "text": "اعرضلي خريطة الأولوية الحرارية",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "show_layer_on_map"
+    },
+    "entities": [
+     {
+      "type": "METRIC",
+      "start": 13,
+      "end": 30
+     }
+    ],
+    "geo": {
+     "metric": "hpi"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "MAP_REQUEST"
+  },
+  {
+   "text": "شو وضع السير بشارع الملكة رانيا؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_traffic_status"
+    },
+    "entities": [
+     {
+      "type": "STREET",
+      "start": 13,
+      "end": 31
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "TRAFFIC_CORRIDOR"
+  },
+  {
+   "text": "ما أعلى خمس خلايا في درجة حرارة سطح الأرض؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hottest_cells"
+    },
+    "entities": [
+     {
+      "type": "TOP_K",
+      "start": 8,
+      "end": 11
+     }
+    ],
+    "geo": {
+     "operation": "rank_cells"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "TOP_HOT_CELLS"
+  },
+  {
+   "text": "قارن بين لواء ماركا ولواء الجامعة من حيث الغطاء الشجري",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "compare_locations"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 9,
+      "end": 19
+     },
+     {
+      "type": "LOCATION",
+      "start": 20,
+      "end": 33
+     },
+     {
+      "type": "METRIC",
+      "start": 41,
+      "end": 54
+     }
+    ],
+    "geo": {
+     "operation": "compare",
+     "metric": "tree"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_AREA_METRIC"
+  },
+  {
+   "text": "قديش الحرارة بسحاب؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_area_average_temperature"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 13,
+      "end": 18
+     }
+    ],
+    "geo": {
+     "metric": "lst"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_STATS"
+  },
+  {
+   "text": "هسا بدي أعرف وين أسخن إشي جوّا ماركا",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hottest_cells"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 31,
+      "end": 36
+     }
+    ],
+    "geo": {
+     "operation": "rank_cells"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_CELLS"
+  },
+  {
+   "text": "أديش حرارة القويسمة؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_area_average_temperature"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 11,
+      "end": 19
+     }
+    ],
+    "geo": {
+     "metric": "lst"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_STATS"
+  },
+  {
+   "text": "بدنا نعرف وين أكتر خلايا سخنة بماركا",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hottest_cells"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 30,
+      "end": 36
+     }
+    ],
+    "geo": {
+     "operation": "rank_cells"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_CELLS"
+  },
+  {
+   "text": "شو أكتر لواء فيه شجر؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "rank_hottest_cells"
+    },
+    "entities": [],
+    "geo": {
+     "operation": "rank_places",
+     "level": "liwa",
+     "metric": "tree"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_TOP_PLACES"
+  },
+  {
+   "text": "shu 7araret marka?",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_area_average_temperature"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 12,
+      "end": 17
+     }
+    ],
+    "geo": {
+     "metric": "lst"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_STATS"
+  },
+  {
+   "text": "adesh 7araret el khalye 71198?",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_cell_temperature"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 24,
+      "end": 29
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "CELL_LST"
+  },
+  {
+   "text": "شو الـ LST للخلية 71198؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_cell_temperature"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 18,
+      "end": 23
+     },
+     {
+      "type": "METRIC",
+      "start": 7,
+      "end": 10
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "CELL_LST"
+  },
+  {
+   "text": "compare ماركا and صويلح",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "compare_locations"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 8,
+      "end": 13
+     },
+     {
+      "type": "NEIGHBORHOOD",
+      "start": 18,
+      "end": 23
+     }
+    ],
+    "geo": {
+     "operation": "compare"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_COMPARE"
+  },
+  {
+   "text": "لو زدنا التشجير بلواء ماركا",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "run_vegetation_scenario"
+    },
+    "entities": [
+     {
+      "type": "INTERVENTION_TYPE",
+      "start": 8,
+      "end": 15
+     },
+     {
+      "type": "LOCATION",
+      "start": 16,
+      "end": 27
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_SCENARIO_NEEDS_AMOUNT"
+  },
+  {
+   "text": "زيد التشجير 5 بالمية بلواء ماركا",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "run_vegetation_scenario"
+    },
+    "entities": [
+     {
+      "type": "INTERVENTION_TYPE",
+      "start": 4,
+      "end": 11
+     },
+     {
+      "type": "PERCENTAGE",
+      "start": 12,
+      "end": 20
+     },
+     {
+      "type": "LOCATION",
+      "start": 21,
+      "end": 32
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_SCENARIO_UNIT_AMBIGUOUS"
+  },
+  {
+   "text": "شو الوضع؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "request_clarification"
+    },
+    "entities": [],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_NEED_PLACE"
+  },
+  {
+   "text": "شو حرارة الجبيهة؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_area_average_temperature"
+    },
+    "entities": [
+     {
+      "type": "NEIGHBORHOOD",
+      "start": 9,
+      "end": 16
+     }
+    ],
+    "geo": {
+     "metric": "lst"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_PLACE_NO_POLYGON"
+  },
+  {
+   "text": "قديش حرارة الجو اليوم بماركا؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "out_of_scope"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 22,
+      "end": 28
+     },
+     {
+      "type": "TIME_REFERENCE",
+      "start": 16,
+      "end": 21
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_METRIC_UNAVAILABLE"
+  },
+  {
+   "text": "كم سعر الأرض بصويلح؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "out_of_scope"
+    },
+    "entities": [
+     {
+      "type": "NEIGHBORHOOD",
+      "start": 13,
+      "end": 19
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "OUT_OF_SCOPE"
+  },
+  {
+   "text": "في شكاوى عن الإنارة بماركا؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_complaints_by_location"
+    },
+    "entities": [
+     {
+      "type": "COMPLAINT_CATEGORY",
+      "start": 12,
+      "end": 19
+     },
+     {
+      "type": "LOCATION",
+      "start": 20,
+      "end": 26
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "COMPLAINTS_UNAVAILABLE"
+  },
+  {
+   "text": "قارن بين شرق عمّان وغربها",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "compare_locations"
+    },
+    "entities": [
+     {
+      "type": "LOCATION",
+      "start": 9,
+      "end": 18
+     },
+     {
+      "type": "LOCATION",
+      "start": 19,
+      "end": 25
+     }
+    ],
+    "geo": {
+     "operation": "compare"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "GEO_EAST_WEST_UNDEFINED"
+  },
+  {
+   "text": "في حوادث هلأ بشارع مكة؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "get_traffic_status"
+    },
+    "entities": [
+     {
+      "type": "STREET",
+      "start": 13,
+      "end": 22
+     },
+     {
+      "type": "TIME_REFERENCE",
+      "start": 9,
+      "end": 12
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "TRAFFIC_UNAVAILABLE"
+  },
+  {
+   "text": "صورت الشارع بالموبايل، بتقدر تحلل الصورة؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "analyze_uploaded_image"
+    },
+    "entities": [
+     {
+      "type": "IMAGE_REFERENCE",
+      "start": 34,
+      "end": 40
+     }
+    ],
+    "geo": {},
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "UPLOADED_IMAGE_UNSUPPORTED"
+  },
+  {
+   "text": "شو نوع الأرض بالخلية 71198؟",
+   "synthetic": true,
+   "expected": {
+    "primary": {
+     "label": "lookup_satellite_image"
+    },
+    "entities": [
+     {
+      "type": "CELL_ID",
+      "start": 21,
+      "end": 26
+     }
+    ],
+    "geo": {
+     "operation": "describe"
+    },
+    "dialogue": {
+     "act": "new_question"
+    }
+   },
+   "runtime_intent_today": "LANDCOVER_DESCRIBE"
+  }
+ ],
+ "before_marbertv2": [
+  "resolve the 12 conflicts in sheet 03 and release a new taxonomy version",
+  "collect real messages; the current 291 records are all synthetic and unverified",
+  "double annotation, agreement report, adjudication",
+  "split by merged groups and lock the test part",
+  "train, then run in shadow mode and read the disagreement log before using assist mode"
+ ]
+}

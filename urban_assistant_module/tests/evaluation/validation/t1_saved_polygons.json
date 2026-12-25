@@ -1,0 +1,203 @@
+{
+ "note": "Phase 12D saved test geometries. The ORIGINAL Phase 12C browser-demo polygon is NOT among them: the session store is in-process and the server was restarted between the demo and this audit, so that geometry is unrecoverable. P01 is a reconstruction over the same place at a comparable area, not the original.",
+ "selections": [
+  {
+   "id": "P01",
+   "kind": "polygon",
+   "label": "Umm Al-Hiran reconstruction (demo-like)",
+   "ring": [
+    [
+     35.9245,
+     31.8985
+    ],
+    [
+     35.953,
+     31.893
+    ],
+    [
+     35.962,
+     31.9135
+    ],
+    [
+     35.94,
+     31.928
+    ],
+    [
+     35.92,
+     31.917
+    ]
+   ]
+  },
+  {
+   "id": "P02",
+   "kind": "polygon",
+   "label": "Marka, hot industrial",
+   "ring": [
+    [
+     36.0,
+     31.97
+    ],
+    [
+     36.06,
+     31.97
+    ],
+    [
+     36.06,
+     32.01
+    ],
+    [
+     36.0,
+     32.01
+    ]
+   ]
+  },
+  {
+   "id": "P03",
+   "kind": "polygon",
+   "label": "Marka, small block",
+   "ring": [
+    [
+     36.0,
+     31.97
+    ],
+    [
+     36.02,
+     31.97
+    ],
+    [
+     36.02,
+     31.98
+    ],
+    [
+     36.0,
+     31.98
+    ]
+   ]
+  },
+  {
+   "id": "P04",
+   "kind": "polygon",
+   "label": "Sahab, south-east",
+   "ring": [
+    [
+     36.0,
+     31.86
+    ],
+    [
+     36.05,
+     31.86
+    ],
+    [
+     36.05,
+     31.89
+    ],
+    [
+     36.0,
+     31.89
+    ]
+   ]
+  },
+  {
+   "id": "P05",
+   "kind": "polygon",
+   "label": "Quwaysimah",
+   "ring": [
+    [
+     35.94,
+     31.9
+    ],
+    [
+     35.98,
+     31.9
+    ],
+    [
+     35.98,
+     31.93
+    ],
+    [
+     35.94,
+     31.93
+    ]
+   ]
+  },
+  {
+   "id": "P06",
+   "kind": "polygon",
+   "label": "Sweileh, cool north-west",
+   "ring": [
+    [
+     35.82,
+     32.02
+    ],
+    [
+     35.86,
+     32.02
+    ],
+    [
+     35.86,
+     32.05
+    ],
+    [
+     35.82,
+     32.05
+    ]
+   ]
+  },
+  {
+   "id": "P07",
+   "kind": "polygon",
+   "label": "central Amman, irregular",
+   "ring": [
+    [
+     35.9,
+     31.945
+    ],
+    [
+     35.925,
+     31.94
+    ],
+    [
+     35.935,
+     31.956
+    ],
+    [
+     35.918,
+     31.968
+    ],
+    [
+     35.898,
+     31.96
+    ]
+   ]
+  },
+  {
+   "id": "P08",
+   "kind": "radius",
+   "label": "1.5 km around Marka centre",
+   "lon": 36.02,
+   "lat": 31.985,
+   "radius_m": 1500
+  },
+  {
+   "id": "P09",
+   "kind": "radius",
+   "label": "800 m around Umm Al-Hiran",
+   "lon": 35.9391537,
+   "lat": 31.9072724,
+   "radius_m": 800
+  },
+  {
+   "id": "P10",
+   "kind": "place",
+   "label": "Liwa Marka (verified boundary)",
+   "place_key": "liwa|لواء ماركا",
+   "note": "the fixture first used liwa|ماركا, which no gazetteer entry matches; cells_for_place returns an empty list for an unknown key rather than raising, so the run looked like \"no eligible area\". Fixture error, corrected."
+  },
+  {
+   "id": "P11",
+   "kind": "place",
+   "label": "Sweileh municipality (verified boundary)",
+   "place_key": "municipality|صويلح"
+  }
+ ]
+}
