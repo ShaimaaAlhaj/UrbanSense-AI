@@ -302,7 +302,7 @@ def transport_answer(tn):
     # A traffic complaint is still a complaint, and no complaints data exists in this
     # project, so the complaint branch wins outright.
     if _has(tn, _COMPLAINT):
-        return _res("COMPLAINTS_UNAVAILABLE", "NOT_SUPPORTED", TA.complaints_status())
+        return _res("COMPLAINTS_UNAVAILABLE", "OK", TA.complaints_status(text))
     tn_t = tn
     for ph in _TRAFFIC_IN_PLACE:          # strip place names that contain a traffic word
         tn_t = tn_t.replace(ph, " ")

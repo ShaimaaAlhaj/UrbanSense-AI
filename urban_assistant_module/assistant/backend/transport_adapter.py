@@ -236,20 +236,43 @@ def _num(v):
     except (TypeError, ValueError):
         return False
 
-
-def complaints_status():
-    """There is no complaints source. Said plainly, with what would be needed."""
-    return {
-        "available": False,
-        "reason_ar": ("ما في قاعدة بيانات شكاوى بلدية متاحة لهاد المشروع، "
-                      "فما بقدر أجاوب عن الشكاوى ولا أقدّم عيّنة وأسمّيها قاعدة."),
-        "required_to_enable": [
-            "a read endpoint for municipal complaints with category, location and date",
-            "a documented category vocabulary to map COMPLAINT_CATEGORY onto",
-            "a statement of which complaints are public and may be shown",
-        ],
-        "explicitly_not_done": [
-            "no news-derived or scraped list is presented as an official database",
-            "no complaint is ever submitted by the assistant (no write actions)",
-        ],
-    }
+def complaints_status(query: str = ""):
+    """Query the merged local public complaints dataset (amman_complaints_master.csv)."""
+    try:
+        from complaints_store import query_complaints
+        res = query_complaints(query=query)
+        if res.get("error") == "dataset_missing":
+            raise FileNotFoundError("amman_complaints_master.csv not found")
+        count = res["count"]
+        cat = res["category"]
+        loc = res["location"]
+        where = f"في منطقة {loc}" if loc else "في عمّان"
+        what = f"عن «{cat}»" if cat else "في قاعدة بيانات الشكاوى العامة"
+        lines = [f"تم العثور على **{count}** بلاغ/شكوى {what} {where}."]
+        if res["items"]:
+            lines.append("أحدث البلاغات المسجّلة:")
+            for it in res["items"][:3]:
+                title = it.get("title", "")
+                date = it.get("date", "")
+                street = it.get("street", "")
+                status = it.get("status", "غير محدد")
+                lines.append(f"- ({date}) {title} — {street} [الحالة: {status}]")
+        return {
+            "available": True,
+            "count": count,
+            "category": cat,
+            "location": loc,
+            "items": res["items"],
+            "reason_ar": "\n".join(lines),
+        }
+    except Exception:
+        return {
+            "available": False,
+            "reason_ar": ("ما في قاعدة بيانات شكاوى بلدية متاحة لهاد المشروع، "
+                          "فما بقدر أجاوب عن الشكاوى ولا أقدّم عيّنة وأسمّيها قاعدة."),
+            "required_to_enable": [
+                "a read endpoint for municipal complaints with category, location and date",
+                "a documented category vocabulary to map COMPLAINT_CATEGORY onto",
+                "a statement of which complaints are public and may be shown",
+            ],
+        }
