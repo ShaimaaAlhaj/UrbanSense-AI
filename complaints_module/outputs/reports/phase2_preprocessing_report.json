@@ -1,0 +1,61 @@
+{
+  "phase": "Phase 2 — Deep Arabic NLP Preprocessing & Spatial Geocoding",
+  "total_records": 146,
+  "null_core_fields": 0,
+  "hygiene_corrections": [
+    "AMM-COMP-0007: verified source name وكالة جراءة نيوز (garaanews.com)",
+    "AMM-COMP-0032: verified district بسمان (Al-Nasha interchange / Al-Jaish St)"
+  ],
+  "total_boilerplate_hits": 208,
+  "boilerplate_breakdown": {
+    "agency_prefix_removed": 105,
+    "pii_phone_redacted": 1,
+    "duplicated_paragraph_fixed": 1,
+    "kashida_fixed": 40,
+    "roya_editor_header": 14,
+    "repeated_title_removed": 33,
+    "ammon_timestamp": 1,
+    "copyright_footer": 2,
+    "khaberni_timestamp": 2,
+    "roya_listen_tag": 6,
+    "read_also_promo": 2,
+    "urls_removed": 1
+  },
+  "raw_mean_words": 175.8,
+  "raw_word_count_median": 143.0,
+  "transformer_mean_words": 168.9,
+  "classical_mean_words": 132.0,
+  "classical_word_count_median": 104.0,
+  "vocab_raw": 6858,
+  "vocab_transformer": 6679,
+  "vocab_classical": 6405,
+  "vocab_lemmas": 4999,
+  "vocab_reduction_pct": 27.1,
+  "districts_covered": 20,
+  "geocoding_coverage_pct": 100.0,
+  "geo_precision_breakdown": {
+    "landmark_exact": 124,
+    "district_centroid": 22
+  },
+  "landmark_exact_count": 124,
+  "landmark_exact_pct": 84.9,
+  "report_type_distribution": {
+    "حادث أو تقرير مروري": 91,
+    "شكوى ومناشدة مواطنين": 38,
+    "إجراء أو إعلان رسمي": 17
+  },
+  "complaints_in_heat_grid": 142,
+  "mean_heat_lst_c": 43.3,
+  "max_heat_lst_c": 49.8,
+  "high_critical_heat_count": 40,
+  "high_critical_heat_pct": 28.2,
+  "mod_high_crit_heat_count": 88,
+  "mod_high_crit_heat_pct": 62.0,
+  "heat_tier_distribution_at_complaints": {
+    "Moderate": 48,
+    "High": 34,
+    "Low": 31,
+    "Very_Low": 23,
+    "Critical": 6
+  }
+}
