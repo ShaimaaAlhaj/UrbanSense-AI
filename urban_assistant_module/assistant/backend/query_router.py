@@ -230,17 +230,16 @@ def handle(parsed: anlp.ParsedQuery) -> dict:
         # route through the real function so the refusal is data-grounded, not hand-written
         r = H.lst_by_area(parsed.area_surface or "")
         return _result(parsed, "NOT_SUPPORTED", data=r, machine=r)
-
     if I == "OUT_OF_SCOPE":
+        import transport_adapter as TA
+        from complaints_store import detect_category
+        raw_q = getattr(parsed, "raw", "") or getattr(parsed, "text", "") or ""
+        if detect_category(raw_q) or any(w in raw_q for w in("شكوى", "شكاوى", "بلاغ", "بلاغات", "حفر", "كسور")):
+            return _result(parsed, "COMPLAINTS_UNAVAILABLE", data=TA.complaints_status(raw_q))
         return _result(parsed, "OUT_OF_SCOPE",
                        data={"status": "OUT_OF_SCOPE", "reason": parsed.metric or "out of scope"})
 
-    # CLARIFICATION_REQUIRED and anything else
-    return _result(parsed, "CLARIFICATION_REQUIRED",
-                   data={"status": "CLARIFICATION_REQUIRED", "notes": parsed.notes})
-
-# Phase 11B: questions the cell-level engine cannot answer because they are about a PLACE.
-# Only these intents may be taken over, and never when the user named a cell id, so every
+    # Phase 11B: questions the cell-level engine cannot answer because they are about a PLACE.# Only these intents may be taken over, and never when the user named a cell id, so every
 # existing answer is reached exactly as before.
 _GEO_OPEN = ("UNSUPPORTED_NEIGHBORHOOD", "AREA_COMPARISON", "AREA_LST",
              "CLARIFICATION_REQUIRED", "OUT_OF_SCOPE", "TOP_HOT_CELLS", "TOP_HPI_CELLS",

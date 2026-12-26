@@ -1193,22 +1193,21 @@ def _format_geo(result):
         t.append("كل موقع معروض تحت بصورة جوية تفصيلية مع حدود الخلية، والصورة العلمية "
                  "بتبديلة وحدة. مواقعها معلّمة عالخريطة.")
         return ltr_nums("\n".join(t))
-
-    # ------------------------------------------- Phase 12 TASK 13: transport / complaints
+# ------------------------------------------- Phase 12 TASK 13: transport / complaints
     if I == "COMPLAINTS_UNAVAILABLE":
+        if isinstance(d, dict) and d.get("available"):
+            return d.get("reason_ar", "")
         t = [d.get("reason_ar") or ""]
         t.append("")
         t.append("عشان أقدر أجاوب، لازم يصير في:")
         for r in d.get("required_to_enable") or []:
             t.append("• %s" % r)
         return "\n".join(x for x in t if x)
-
     if I == "TRAFFIC_UNAVAILABLE" and d.get("reason_ar"):
         return d["reason_ar"]
     if I == "TRAFFIC_UNAVAILABLE":
         return ("ما في مصدر بيانات سير متاح هلأ (%s)."
                 % (d.get("reason") or "الملفات مش موجودة"))
-
     if I == "TRAFFIC_CORRIDOR" and S == "OK":
         t = ["**محاكاة السير — %s**" % (d.get("corridor_ar") or "")]
         t.append("• متوسط السرعة بالمحاكاة: **%s كم/س**" % _geo_num(d.get("avg_speed_kmh")))

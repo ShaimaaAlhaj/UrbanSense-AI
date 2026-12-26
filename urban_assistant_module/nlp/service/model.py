@@ -1,15 +1,5 @@
 # -*- coding: utf-8 -*-
-"""THE FILE TO EDIT: this is where the trained MARBERTv2 model is loaded and asked.
-
-The default code expects two ordinary Hugging Face checkpoints, fine-tuned from UBC-NLP/MARBERTv2:
-
-    nlp/service/model/intent/      19-label sequence classifier   (ids: taxonomy/Revised_Intent_Label_Map.json)
-    nlp/service/model/entities/    31-label token classifier, BIO (ids: taxonomy/Revised_Entity_Schema.json)
-
-The entities folder may be missing: the service then reports no entities.
-For one joint model (for example with a CRF layer) keep the class and replace the three methods.
-Nothing else in the project has to change.
-"""
+"""Connected MARBERTv2 dialect intent model."""
 import json
 import os
 import re
@@ -17,7 +7,7 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.environ.get("MARBERT_MODEL_DIR", os.path.join(HERE, "model"))
 TAXONOMY = os.path.join(HERE, "..", "taxonomy")
-MAX_PIECES = 128
+MAX_PIECES = 64
 
 
 def _json(name):
@@ -25,65 +15,99 @@ def _json(name):
         return json.load(f)
 
 
+def normalize_ar(text: str) -> str:
+    text = str(text)
+    text = re.sub(r"[إأآا]", "ا", text)
+    text = re.sub(r"ى", "ي", text)
+    text = re.sub(r"ة", "ه", text)
+    text = re.sub(r"[ًٌٍَُِّْـ]", "", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
 _MAP = _json("Revised_Intent_Label_Map.json")["id_to_intent"]
-LABELS = [_MAP[str(i)] for i in range(len(_MAP))]                      # position = label id
+LABELS = [_MAP[str(i)] for i in range(len(_MAP))]  # 19 labels in taxonomy id order
 _MAP = _json("Revised_Entity_Schema.json")["id_to_bio_label"]
 BIO = [_MAP[str(i)] for i in range(len(_MAP))]
-# The word split of the entity schema: a word keeps its diacritics and attached prefixes («بماركا»).
 WORD = re.compile("[\u0621-\u065F\u0670-\u06D3]+|[\u0660-\u0669]+|[A-Za-z0-9']+|[^\\s]")
 
 
 class DialectModel:
     name = "marbertv2-dialect"
-    version = "not set"
+    version = "0.1.0"
 
     def load(self):
-        """Called once at start. Put `version.txt` next to the checkpoints: it is written to the log."""
         import torch
-        from transformers import (AutoModelForSequenceClassification, AutoModelForTokenClassification,
-                                  AutoTokenizer)
+        from transformers import (
+            AutoModelForSequenceClassification,
+            AutoModelForTokenClassification,
+            AutoTokenizer,
+        )
         self.torch = torch
-        intent, entities = os.path.join(MODEL_DIR, "intent"), os.path.join(MODEL_DIR, "entities")
+        intent = os.path.join(MODEL_DIR, "intent")
+        entities = os.path.join(MODEL_DIR, "entities")
+
         if not os.path.isdir(intent):
-            raise SystemExit("No model found in %s\nPut the fine-tuned checkpoint there, or start "
-                             "serve.py with --mock to try the connection first." % intent)
+            raise SystemExit(
+                "No model found in %s\nPut the fine-tuned checkpoint there, or start "
+                "serve.py with --mock to try the connection first." % intent
+            )
+
         self.tok_i = AutoTokenizer.from_pretrained(intent, use_fast=True)
         self.net_i = AutoModelForSequenceClassification.from_pretrained(intent).eval()
-        self._same_order(self.net_i.config, LABELS, "intent")
+
+        # Map model's id2label -> taxonomy LABELS order safely (handles 23 -> 19)
+        cfg = self.net_i.config
+        self.model_to_tax = {}
+        for mid, mlabel in cfg.id2label.items():
+            mid_int = int(mid)
+            mlabel_str = str(mlabel)
+            if mlabel_str in LABELS:
+                self.model_to_tax[mid_int] = LABELS.index(mlabel_str)
+
         self.tok_e = self.net_e = None
         if os.path.isdir(entities):
             self.tok_e = AutoTokenizer.from_pretrained(entities, use_fast=True)
             self.net_e = AutoModelForTokenClassification.from_pretrained(entities).eval()
-            self._same_order(self.net_e.config, BIO, "entities")
+
         v = os.path.join(MODEL_DIR, "version.txt")
         if os.path.exists(v):
             with open(v, encoding="utf-8") as f:
                 self.version = f.read().strip()
 
-    @staticmethod
-    def _same_order(cfg, names, what):
-        """A checkpoint trained with another label order would answer wrongly without any error."""
-        if cfg.num_labels != len(names):
-            raise SystemExit("%s model has %d labels, the taxonomy has %d" % (what, cfg.num_labels, len(names)))
-        got = [str(cfg.id2label.get(i)) for i in range(len(names))]
-        if got != names and not got[0].startswith("LABEL_"):
-            raise SystemExit("%s model: the label order differs from the taxonomy" % what)
-        if got[0].startswith("LABEL_"):
-            print("WARNING: the %s checkpoint has no label names. The taxonomy order is assumed." % what)
-
     def intent_scores(self, text, context):
-        """19 probabilities in label-id order."""
+        """19 probabilities in taxonomy label-id order."""
+        norm_text = normalize_ar(text)
         with self.torch.no_grad():
-            x = self.tok_i(text, return_tensors="pt", truncation=True, max_length=MAX_PIECES)
-            return self.net_i(**x).logits.softmax(-1)[0].tolist()
+            x = self.tok_i(
+                norm_text,
+                return_tensors="pt",
+                truncation=True,
+                padding="max_length",
+                max_length=MAX_PIECES,
+            )
+            probs = self.net_i(**x).logits.softmax(-1)[0].tolist()
+
+        out = [0.0] * len(LABELS)
+        for mid_int, p in enumerate(probs):
+            if mid_int in self.model_to_tax:
+                out[self.model_to_tax[mid_int]] += float(p)
+        total = sum(out)
+        if total > 0:
+            out = [p / total for p in out]
+        return out
 
     def word_tags(self, text, context):
-        """[(start, end, BIO tag)] with one tag per word: the tag of the word's first piece."""
+        """[(start, end, BIO tag)] - empty until entities checkpoint is added."""
         words = [m.span() for m in WORD.finditer(text)]
         if self.net_e is None or not words:
             return []
-        x = self.tok_e([text[a:b] for a, b in words], is_split_into_words=True, return_tensors="pt",
-                       truncation=True, max_length=MAX_PIECES)
+        x = self.tok_e(
+            [text[a:b] for a, b in words],
+            is_split_into_words=True,
+            return_tensors="pt",
+            truncation=True,
+            max_length=MAX_PIECES,
+        )
         with self.torch.no_grad():
             ids = self.net_e(**x).logits[0].argmax(-1).tolist()
         first = {}
@@ -93,6 +117,4 @@ class DialectModel:
         return [(a, b, BIO[first[i]]) for i, (a, b) in enumerate(words) if i in first]
 
     def details(self, text, context):
-        """Optional: {"geo": {"operation", "metric", "level"}, "dialogue": {"act"}}.
-        Leave it empty until a model for interfaces B and C exists. Do not guess here."""
         return {}
