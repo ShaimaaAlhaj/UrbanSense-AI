@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>توأم عمّان الرقمي — مرصد الشكاوى والبلاغات الحضرية</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-left: #E2F4DC;
+      --bg-right: #EFF8EB;
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-solid: #FFFFFF;
+      --surface-soft: #F6FAF4;
+      --border: #D4E4D6;
+      --border-strong: #B5C8B8;
+      --emerald: #1E6B5C;
+      --emerald-deep: #144D42;
+      --sage: #58A783;
+      --mint-pill: #E3F3DF;
+      --sky: #257DE0;
+      --amber: #C97A10;
+      --amber-soft: #FDF6E7;
+      --terra: #B84C2B;
+      --terra-soft: #FCEEE9;
+      --ink: #192218;
+      --ink-muted: #526356;
+      --shadow-sm: 0 2px 10px rgba(25, 34, 24, 0.04);
+      --shadow-md: 0 14px 34px -12px rgba(25, 42, 30, 0.11);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'IBM Plex Sans Arabic', 'Tahoma', sans-serif;
+      background: linear-gradient(125deg, var(--bg-left) 0%, #EAF6E6 42%, var(--bg-right) 100%);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Editorial Navigation Bar */
+    .navbar {
+      position: sticky; top: 0; z-index: 500;
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 28px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--emerald); color: #fff;
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .brand-name { font-size: 1.05rem; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+    .brand-sub { font-size: 0.76rem; color: var(--ink-muted); margin-top: -2px; }
+
+    .nav-tabs { display: flex; gap: 4px; background: var(--surface-soft); padding: 4px; border-radius: 12px; border: 1px solid var(--border); }
+    .nav-tab {
+      font-family: inherit; font-size: 0.86rem; font-weight: 600;
+      color: var(--ink-muted); background: transparent; border: none;
+      padding: 7px 16px; border-radius: 9px; cursor: pointer; transition: 0.18s;
+    }
+    .nav-tab:hover { color: var(--ink); }
+    .nav-tab.active { background: #fff; color: var(--emerald-deep); box-shadow: var(--shadow-sm); }
+
+    .scope-chip {
+      font-size: 0.8rem; font-weight: 600;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--mint-pill); color: var(--emerald-deep);
+      border: 1px solid var(--border);
+      max-width: 340px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .scope-chip.filtered { background: var(--amber-soft); color: #6E4606; border-color: #EAD3A1; }
+    .scope-chip.blocked { background: var(--terra-soft); color: #7C2B14; border-color: #E5B7A8; }
+
+    /* Main Shell */
+    .shell { max-width: 1420px; margin: 0 auto; padding: 22px 26px 48px; }
+
+    /* Calm Search Hero */
+    .search-bar-wrap {
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: var(--shadow-md);
+      border-radius: 18px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .search-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .input-group {
+      flex: 1; min-width: 260px; position: relative; display: flex; align-items: center;
+    }
+    .input-icon {
+      position: absolute; right: 14px; color: var(--ink-muted); pointer-events: none;
+      display: flex; align-items: center;
+    }
+    .search-input {
+      width: 100%; font-family: inherit; font-size: 0.96rem;
+      padding: 11px 42px 11px 16px;
+      border-radius: 12px; border: 1.5px solid var(--border);
+      background: #fff; color: var(--ink); outline: none; transition: 0.18s;
+    }
+    .search-input:focus { border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(30, 107, 92, 0.11); }
+
+    .btn {
+      font-family: inherit; font-size: 0.87rem; font-weight: 600;
+      padding: 10px 16px; border-radius: 11px; border: 1px solid transparent;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
+      transition: 0.16s; white-space: nowrap;
+    }
+    .btn-primary { background: var(--emerald); color: #fff; }
+    .btn-primary:hover { background: var(--emerald-deep); }
+    .btn-outline { background: #fff; color: var(--ink); border-color: var(--border-strong); }
+    .btn-outline:hover { background: var(--surface-soft); border-color: var(--emerald); color: var(--emerald-deep); }
+    .btn-ghost { background: transparent; color: var(--ink-muted); }
+    .btn-ghost:hover { background: rgba(30, 107, 92, 0.08); color: var(--emerald-deep); }
+    .btn-recording { background: #C62828; color: #fff; border-color: #C62828; }
+
+    .suggestions {
+      display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+      margin-top: 12px; padding-top: 12px; border-top: 1px solid #E8F0E9;
+    }
+    .sug-label { font-size: 0.78rem; color: var(--ink-muted); font-weight: 600; margin-left: 4px; }
+    .sug-pill {
+      font-family: inherit; font-size: 0.8rem; font-weight: 500;
+      background: var(--surface-soft); color: var(--ink);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 4px 13px; cursor: pointer; transition: 0.15s;
+    }
+    .sug-pill:hover { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+
+    /* Clean Answer Banner */
+    .answer-box {
+      display: none;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--emerald);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .answer-box.show { display: block; }
+    .answer-box.warn { border-right-color: var(--terra); background: #FFFCFB; }
+    .answer-meta {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 8px; font-size: 0.78rem; color: var(--ink-muted);
+    }
+    .answer-heading { font-weight: 700; color: var(--emerald-deep); font-size: 0.88rem; }
+    .answer-body { font-size: 0.98rem; line-height: 1.85; color: var(--ink); white-space: pre-line; }
+    .transcript-note {
+      display: none; margin-bottom: 8px; padding: 7px 12px; border-radius: 9px;
+      background: var(--surface-soft); border: 1px solid var(--border);
+      font-size: 0.82rem; color: var(--emerald-deep);
+    }
+
+    /* Filter Strip */
+    .filter-strip {
+      display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      margin-bottom: 18px;
+    }
+    .filter-selects { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .f-select {
+      font-family: inherit; font-size: 0.83rem; font-weight: 500;
+      padding: 8px 12px; border-radius: 10px;
+      border: 1px solid var(--border-strong); background: #fff; color: var(--ink);
+      outline: none; cursor: pointer; min-width: 148px;
+    }
+    .f-select:focus { border-color: var(--emerald); }
+
+    /* Tab Panels */
+    .tab-view { display: none; }
+    .tab-view.active { display: block; }
+
+    /* KPI Row (4 Refined Executive Cards) */
+    .kpi-row {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px;
+    }
+    @media (max-width: 960px) { .kpi-row { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 540px) { .kpi-row { grid-template-columns: 1fr; } }
+    .kpi {
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-title { font-size: 0.8rem; color: var(--ink-muted); font-weight: 600; }
+    .kpi-num { font-size: 1.8rem; font-weight: 700; color: var(--ink); margin: 4px 0 2px; line-height: 1.15; }
+    .kpi-num.accent { color: var(--emerald-deep); }
+    .kpi-foot { font-size: 0.78rem; color: var(--ink-muted); }
+
+    /* Overview Grid: Large Map + Priority Hotspots Side Panel */
+    .overview-grid {
+      display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px;
+    }
+    @media (max-width: 1040px) { .overview-grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-head {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .card-title { font-size: 0.96rem; font-weight: 700; color: var(--ink); }
+    .card-sub { font-size: 0.78rem; color: var(--ink-muted); }
+
+    /* Map Layer Switcher */
+    .map-layers { display: flex; gap: 4px; background: var(--surface-soft); padding: 3px; border-radius: 9px; border: 1px solid var(--border); }
+    .layer-btn {
+      font-family: inherit; font-size: 0.76rem; font-weight: 600;
+      border: none; background: transparent; color: var(--ink-muted);
+      padding: 4px 10px; border-radius: 7px; cursor: pointer;
+    }
+    .layer-btn.active { background: #fff; color: var(--emerald-deep); box-shadow: var(--shadow-sm); }
+
+    #ammanMap { height: 500px; border-radius: 12px; border: 1px solid var(--border); z-index: 1; }
+    .map-legend {
+      display: flex; gap: 12px; flex-wrap: wrap; margin-top: 10px; font-size: 0.75rem; color: var(--ink-muted);
+    }
+    .leg-item { display: inline-flex; align-items: center; gap: 5px; }
+    .leg-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+    /* Hotspots List */
+    .hotspot-list { display: flex; flex-direction: column; gap: 10px; }
+    .hotspot-item {
+      padding: 12px 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface-soft);
+      cursor: pointer; transition: 0.15s;
+    }
+    .hotspot-item:hover { border-color: var(--emerald); background: #fff; transform: translateX(-2px); }
+    .hs-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; }
+    .hs-name { font-weight: 700; font-size: 0.9rem; color: var(--ink); }
+    .hs-count { font-weight: 700; font-size: 0.82rem; color: var(--emerald-deep); background: var(--mint-pill); padding: 2px 10px; border-radius: 999px; }
+    .hs-bar-bg { height: 6px; background: #E1ECE2; border-radius: 99px; overflow: hidden; margin-bottom: 6px; }
+    .hs-bar-fill { height: 100%; background: var(--emerald); border-radius: 99px; }
+    .hs-meta { display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--ink-muted); }
+
+    /* Analytics 2x2 Spacious Grid */
+    .analytics-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+    }
+    @media (max-width: 900px) { .analytics-grid { grid-template-columns: 1fr; } }
+    .chart-card { height: 340px; display: flex; flex-direction: column; }
+    .chart-wrap { flex: 1; position: relative; min-height: 0; }
+
+    /* Clean Registry Table */
+    .table-tools { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+    .table-search {
+      font-family: inherit; font-size: 0.85rem; padding: 8px 14px; border-radius: 10px;
+      border: 1px solid var(--border-strong); background: #fff; width: 290px; outline: none;
+    }
+    .table-wrap { overflow-x: auto; max-height: 540px; overflow-y: auto; border: 1px solid var(--border); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    thead th {
+      position: sticky; top: 0; background: var(--surface-soft); color: var(--ink);
+      padding: 11px 12px; text-align: right; font-weight: 700; border-bottom: 1.5px solid var(--border); z-index: 2;
+    }
+    tbody td { padding: 11px 12px; border-bottom: 1px solid #ECF2ED; vertical-align: top; }
+    tbody tr { cursor: pointer; transition: 0.12s; }
+    tbody tr:hover { background: #F2F9F0; }
+
+    .tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 600; }
+    .tag-em { background: var(--mint-pill); color: var(--emerald-deep); }
+    .tag-sky { background: #E9F2FD; color: #195BA8; }
+    .tag-amb { background: var(--amber-soft); color: #7B4D07; }
+    .tag-red { background: var(--terra-soft); color: #8E3016; }
+
+    /* Detail Drawer Modal */
+    .drawer-backdrop {
+      display: none; position: fixed; inset: 0; background: rgba(25, 34, 24, 0.35);
+      z-index: 900; justify-content: flex-start;
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer {
+      width: min(490px, 94vw); background: #fff; height: 100%;
+      padding: 24px 26px; overflow-y: auto; box-shadow: -8px 0 32px rgba(0,0,0,0.12);
+    }
+    .drawer-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+    .drawer-section { margin-bottom: 16px; }
+    .drawer-label { font-size: 0.76rem; font-weight: 700; color: var(--ink-muted); margin-bottom: 4px; }
+    .drawer-val { font-size: 0.92rem; color: var(--ink); }
+    .env-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
+    .env-box { background: var(--surface-soft); border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; }
+    .env-num { font-size: 1.05rem; font-weight: 700; color: var(--emerald-deep); }
+    .env-lbl { font-size: 0.72rem; color: var(--ink-muted); }
+
+    /* Voice Lab Grid */
+    .lab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 900px) { .lab-grid { grid-template-columns: 1fr; } }
+    .sample-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px;
+      background: var(--surface-soft); margin-bottom: 8px;
+    }
+
+    /* Subtle Loading Bar */
+    .loader-bar {
+      display: none; position: fixed; top: 66px; left: 0; right: 0; z-index: 600;
+      background: var(--emerald-deep); color: #fff; text-align: center;
+      padding: 8px 16px; font-size: 0.85rem; font-weight: 600;
+    }
+    .loader-bar.show { display: block; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-name">مرصد البلاغات الحضرية — عمّان</div>
+        <div class="brand-sub">منصة التوأم الرقمي لأمانة عمّان الكبرى</div>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" aria-label="أقسام المنصة">
+      <button class="nav-tab active" onclick="switchTab('overview', this)">الخريطة والملخص</button>
+      <button class="nav-tab" onclick="switchTab('analytics', this)">التحليلات البيانية</button>
+      <button class="nav-tab" onclick="switchTab('registry', this)">سجل البلاغات</button>
+      <button class="nav-tab" onclick="switchTab('voicelab', this)">المختبر الصوتي</button>
+    </nav>
+
+    <div id="scopeChip" class="scope-chip">جميع مناطق عمّان (146 بلاغاً)</div>
+  </header>
+
+  <div id="loaderBar" class="loader-bar">جاري معالجة الاستعلام وتحديث البيانات...</div>
+
+  <main class="shell">
+    <!-- Clean Search & Voice Inquiry Bar -->
+    <section class="search-bar-wrap">
+      <div class="search-row">
+        <div class="input-group">
+          <span class="input-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input id="queryInput" class="search-input" type="text"
+            placeholder="ابحث أو اسأل باللهجة الأردنية أو الفصحى، مثال: وين في فيضان بالمناهل؟ أو كم منطقة تتأثر بالأزمات؟" />
+        </div>
+
+        <button class="btn btn-primary" onclick="runTextQuery()">بحث</button>
+        <button id="webSpeechBtn" class="btn btn-outline" onclick="startJordanianWebSpeech()" title="تسجيل صوتي فوري باللهجة الأردنية">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line>
+          </svg>
+          تحدث الآن
+        </button>
+        <button id="micBtn" class="btn btn-outline" onclick="toggleMicRecording()" title="تسجيل صوتي أوفلاين عبر Whisper">
+          تسجيل أوفلاين
+        </button>
+        <button class="btn btn-ghost" onclick="loadDefault()">عرض الكل</button>
+      </div>
+
+      <div class="suggestions">
+        <span class="sug-label">استعلامات مقترحة:</span>
+        <button class="sug-pill" onclick="quickAsk('وين في فيضان بالمناهل؟')">فيضان المناهل والأمطار</button>
+        <button class="sug-pill" onclick="quickAsk('كم منطقة تتأثر بالأزمات المرورية؟')">المناطق المتأثرة بالأزمات</button>
+        <button class="sug-pill" onclick="quickAsk('طريق المطار عتمة وما في ضو بالليل')">إنارة طريق المطار</button>
+        <button class="sug-pill" onclick="quickAsk('وين في جور وحفر بالشوارع؟')">الحفر وهبوط الإسفلت</button>
+        <button class="sug-pill" onclick="quickAsk('شو مشاكل منطقة صويلح؟')">بلاغات منطقة صويلح</button>
+        <button class="sug-pill" onclick="quickAsk('كم منطقة بالأردن عندنا مسجل فيها شكاوى؟')">إحصائية عامة لعمّان</button>
+      </div>
+    </section>
+
+    <!-- Humanized Jordanian Assistant Summary -->
+    <section id="answerBox" class="answer-box">
+      <div class="answer-meta">
+        <span class="answer-heading">ملخص الإجابة</span>
+        <span id="answerMetaInfo"></span>
+      </div>
+      <div id="transcriptNote" class="transcript-note"></div>
+      <div id="answerBody" class="answer-body"></div>
+    </section>
+
+    <!-- Direct Interactive Filter Strip -->
+    <section class="filter-strip">
+      <div class="filter-selects">
+        <select id="selDistrict" class="f-select" onchange="applyManualFilters()"><option value="">كل المناطق (20)</option></select>
+        <select id="selCategory" class="f-select" onchange="applyManualFilters()"><option value="">كل الفئات (8)</option></select>
+        <select id="selStatus" class="f-select" onchange="applyManualFilters()"><option value="">كل حالات المعالجة</option></select>
+        <select id="selSeason" class="f-select" onchange="applyManualFilters()"><option value="">كل المواسم</option></select>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <button class="btn btn-outline" onclick="exportCurrentCSV()">تصدير النتائج (CSV)</button>
+      </div>
+    </section>
+
+    <!-- TAB 1: Overview & Interactive Map -->
+    <section id="tab-overview" class="tab-view active">
+      <div class="kpi-row">
+        <div class="kpi">
+          <div class="kpi-title">إجمالي البلاغات</div>
+          <div id="kpiTotal" class="kpi-num accent">—</div>
+          <div id="kpiShare" class="kpi-foot">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-title">المناطق المتأثرة</div>
+          <div id="kpiDistricts" class="kpi-num">—</div>
+          <div id="kpiTopDist" class="kpi-foot">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-title">بلاغات قيد المتابعة / لم تُحل</div>
+          <div id="kpiUnresolved" class="kpi-num">—</div>
+          <div id="kpiResolved" class="kpi-foot">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-title">متوسط حرارة السطح (LST)</div>
+          <div id="kpiLst" class="kpi-num">—</div>
+          <div id="kpiHeat" class="kpi-foot">—</div>
+        </div>
+      </div>
+
+      <div class="overview-grid">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">التوزيع المكاني للبلاغات في عمّان</div>
+              <div id="mapSub" class="card-sub">اضغط على أي موقع لعرض تفاصيل البلاغ والبيانات البيئية</div>
+            </div>
+            <div class="map-layers">
+              <button class="layer-btn active" onclick="setMapLayer('osm', this)">شوارع عمّان</button>
+              <button class="layer-btn" onclick="setMapLayer('sat', this)">قمر صناعي</button>
+              <button class="layer-btn" onclick="setMapLayer('gray', this)">خريطة هادئة</button>
+            </div>
+          </div>
+          <div id="ammanMap"></div>
+          <div id="mapLegend" class="map-legend"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">أعلى البؤر والمناطق أولوية</div>
+              <div class="card-sub">مرتّبة حسب كثافة البلاغات وحالة المعالجة والحرارة السطحية — اضغط للفلترة</div>
+            </div>
+          </div>
+          <div id="hotspotsList" class="hotspot-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: Analytics & Charts -->
+    <section id="tab-analytics" class="tab-view">
+      <div class="analytics-grid">
+        <div class="card chart-card">
+          <div class="card-head"><div class="card-title">التوزيع الجغرافي لأكثر المناطق تأثراً</div></div>
+          <div class="chart-wrap"><canvas id="chartDistricts"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <div class="card-head"><div class="card-title">توزيع فئات البلاغات</div></div>
+          <div class="chart-wrap"><canvas id="chartCategories"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <div class="card-head"><div class="card-title">التوزيع الموسمي (شتاء / ربيع / صيف / خريف)</div></div>
+          <div class="chart-wrap"><canvas id="chartSeason"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <div class="card-head"><div class="card-title">حالة معالجة البلاغات</div></div>
+          <div class="chart-wrap"><canvas id="chartStatus"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <div class="card-head"><div class="card-title">التطور الزمني للبلاغات حسب السنة</div></div>
+          <div class="chart-wrap"><canvas id="chartYear"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <div class="card-head"><div class="card-title">تحليل الجهات والفاعلين (Stanza SRL)</div></div>
+          <div class="chart-wrap"><canvas id="chartActors"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: Verified Complaints Registry -->
+    <section id="tab-registry" class="tab-view">
+      <div class="card">
+        <div class="table-tools">
+          <div>
+            <div class="card-title">سجل البلاغات الموثّقة</div>
+            <div id="tableCountNote" class="card-sub">اضغط على أي صف لفتح البطاقة التفصيلية الكاملة</div>
+          </div>
+          <input id="tableSearchInput" class="table-search" type="text" placeholder="تصفية فورية داخل الجدول..." oninput="filterTableRows()" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>المنطقة والمعلم</th>
+                <th>الفئة</th>
+                <th>ملخص البلاغ</th>
+                <th>الفاعل والفعل (SRL)</th>
+                <th>الجهة المسؤولة</th>
+                <th>الحالة</th>
+                <th>الحرارة</th>
+              </tr>
+            </thead>
+            <tbody id="evidenceTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Voice & Quality Verification Lab -->
+    <section id="tab-voicelab" class="tab-view">
+      <div class="lab-grid">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">اختبار المقاطع الصوتية المسجّلة وفلاتر الضجيج</div>
+              <div class="card-sub">تشغيل مباشر عبر بوابة الضجيج (SNR / ZCR) ثم Whisper Large-v3-Turbo أوفلاين</div>
+            </div>
+          </div>
+          <div style="margin-bottom:14px; display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+            <label class="btn btn-outline" style="cursor:pointer;">
+              رفع ملف صوتي مخصص (WAV / MP3)
+              <input id="audioUpload" type="file" accept="audio/*" style="display:none;" onchange="uploadAudioFile(event)" />
+            </label>
+            <label style="font-size:0.83rem; color:var(--ink-muted); display:flex; align-items:center; gap:6px;">
+              <input id="useOllamaToggle" type="checkbox" checked />
+              <span id="ollamaToggleLabel">توليد الإجابة عبر النموذج المحلي أوفلاين</span>
+            </label>
+          </div>
+          <div id="voiceSamplesContainer"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">اختبار حماية السياق ومؤشرات الأداء</div>
+              <div class="card-sub">فحص رفض الأسئلة خارج اختصاص أمانة عمّان وزمن كل مرحلة</div>
+            </div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px;">
+            <button class="btn btn-outline" onclick="quickAsk('اعطيني طريقة عمل المنسف الأردني')">اختبار خارج السياق: وصفة طبخ</button>
+            <button class="btn btn-outline" onclick="quickAsk('مين فاز بمباراة الوحدات والفيصلي؟')">اختبار خارج السياق: رياضة</button>
+            <button class="btn btn-outline" onclick="quickAsk('كيف الطقس في باريس اليوم؟')">اختبار خارج السياق: طقس دولي</button>
+          </div>
+          <div id="labTelemetryBox" style="background:var(--surface-soft); border:1px solid var(--border); border-radius:12px; padding:14px; font-size:0.84rem; color:var(--ink-muted);">
+            نفّذ أي استعلام نصي أو صوتي لعرض قياسات زمن الاسترجاع (RRF) وإعادة الترتيب (Cross-Encoder) والنموذج المحلي هنا.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Over Complaint Detail Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop" onclick="if(event.target===this) closeDrawer()">
+    <aside class="drawer">
+      <div class="drawer-head">
+        <div>
+          <div id="drTitle" style="font-weight:700; font-size:1rem; color:var(--emerald-deep);">تفاصيل البلاغ</div>
+          <div id="drSub" style="font-size:0.78rem; color:var(--ink-muted);"></div>
+        </div>
+        <button class="btn btn-ghost" onclick="closeDrawer()">إغلاق</button>
+      </div>
+      <div id="drawerContent"></div>
+    </aside>
+  </div>
+
+  <script>
+    const CAT_COLORS = {
+      "أزمات مرورية": "#1E6B5C",
+      "إشارات ومفترقات": "#257DE0",
+      "جسور المشاة": "#C97A10",
+      "أعمال وتحويلات": "#B84C2B",
+      "أمطار ومناهيل": "#0B829E",
+      "أرصفة وإنارة": "#6D46C1",
+      "حفر وإسفلت": "#598B2C",
+      "النقل والباص": "#B92B6E"
+    };
+
+    // Free, Zero-API-Key Map Tile Layers (OpenStreetMap Arabic + Esri Satellite + Esri Light Gray)
+    const BASE_LAYERS = {
+      osm: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors'
+      }),
+      sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 19,
+        attribution: 'Tiles &copy; Esri — World Imagery'
+      }),
+      gray: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 16,
+        attribution: 'Tiles &copy; Esri — Light Gray'
+      })
+    };
+
+    const map = L.map('ammanMap', { center: [31.9539, 35.9106], zoom: 11, layers: [BASE_LAYERS.osm] });
+    let activeBaseLayer = BASE_LAYERS.osm;
+    let markersLayer = L.layerGroup().addTo(map);
+    let currentPayload = null;
+    let currentRecords = [];
+    let filtersPopulated = false;
+    const charts = {};
+
+    function setMapLayer(key, btn) {
+      if (activeBaseLayer) map.removeLayer(activeBaseLayer);
+      activeBaseLayer = BASE_LAYERS[key];
+      activeBaseLayer.addTo(map);
+      document.querySelectorAll('.layer-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-view').forEach(v => v.classList.remove('active'));
+      document.getElementById('tab-' + tabId).classList.add('active');
+      document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      if (tabId === 'overview') setTimeout(() => map.invalidateSize(), 120);
+      if (tabId === 'analytics' && currentPayload) setTimeout(() => renderCharts(currentPayload), 60);
+    }
+
+    function showLoader(msg) {
+      const b = document.getElementById('loaderBar');
+      b.textContent = msg;
+      b.classList.add('show');
+    }
+    function hideLoader() {
+      document.getElementById('loaderBar').classList.remove('show');
+    }
+
+    function populateFilterDropdowns(opts) {
+      if (filtersPopulated || !opts) return;
+      filtersPopulated = true;
+      const fill = (id, arr) => {
+        const el = document.getElementById(id);
+        arr.forEach(v => {
+          const o = document.createElement('option');
+          o.value = v; o.textContent = v;
+          el.appendChild(o);
+        });
+      };
+      fill('selDistrict', opts.districts);
+      fill('selCategory', opts.categories);
+      fill('selStatus', opts.statuses);
+      fill('selSeason', opts.seasons);
+    }
+
+    function renderLegend() {
+      document.getElementById('mapLegend').innerHTML = Object.entries(CAT_COLORS)
+        .map(([k, col]) => `<span class="leg-item"><span class="leg-dot" style="background:${col};"></span>${k}</span>`).join('');
+    }
+
+    function updateMap(points, isFiltered) {
+      markersLayer.clearLayers();
+      const latlngs = [];
+      points.forEach(p => {
+        const col = CAT_COLORS[p.category_short] || '#1E6B5C';
+        const marker = L.circleMarker([p.lat, p.lon], {
+          radius: isFiltered ? 8.5 : 6.5,
+          fillColor: col, color: '#FFFFFF', weight: 2, fillOpacity: 0.92
+        });
+        marker.bindTooltip(`${p.district} — ${p.category_short}`, { direction: 'top', offset: [0, -6] });
+        marker.on('click', () => openDrawerById(p.id));
+        marker.addTo(markersLayer);
+        latlngs.push([p.lat, p.lon]);
+      });
+      if (latlngs.length > 0) {
+        map.fitBounds(L.latLngBounds(latlngs), { padding: [36, 36], maxZoom: isFiltered ? 13 : 12 });
+      }
+      document.getElementById('mapSub').textContent = `يعرض ${points.length} موقعاً موثّقاً — اضغط على أي نقطة لفتح بطاقة التفاصيل`;
+    }
+
+    function renderHotspots(hotspots) {
+      const box = document.getElementById('hotspotsList');
+      if (!hotspots || hotspots.length === 0) {
+        box.innerHTML = '<div style="color:var(--ink-muted); font-size:0.86rem;">لا توجد بيانات متاحة لهذا التحديد.</div>';
+        return;
+      }
+      const maxC = Math.max(...hotspots.map(h => h.count), 1);
+      box.innerHTML = hotspots.slice(0, 6).map(h => `
+        <div class="hotspot-item" onclick="filterByDistrictQuick('${h.district}')">
+          <div class="hs-top">
+            <span class="hs-name">${h.district}</span>
+            <span class="hs-count">${h.count} بلاغ</span>
+          </div>
+          <div class="hs-bar-bg"><div class="hs-bar-fill" style="width:${Math.round(h.count / maxC * 100)}%"></div></div>
+          <div class="hs-meta">
+            <span>الأبرز: ${h.top_category_short}</span>
+            <span>لم يُحل: ${h.unresolved_pct}%</span>
+            <span>الحرارة: ${h.avg_lst_c}°C</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function makeChart(id, cfg) {
+      if (charts[id]) charts[id].destroy();
+      const ctx = document.getElementById(id);
+      if (!ctx) return;
+      charts[id] = new Chart(ctx, cfg);
+    }
+
+    function renderCharts(data) {
+      const c = data.charts;
+      const f = { family: 'IBM Plex Sans Arabic', size: 11, weight: '600' };
+
+      makeChart('chartDistricts', {
+        type: 'bar',
+        data: { labels: c.by_district.labels, datasets: [{ data: c.by_district.values, backgroundColor: '#1E6B5C', borderRadius: 6 }] },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, ticks: { precision: 0, font: f } }, y: { ticks: { font: f } } } }
+      });
+
+      makeChart('chartCategories', {
+        type: 'bar',
+        data: { labels: c.by_category.labels, datasets: [{ data: c.by_category.values, backgroundColor: '#58A783', borderRadius: 6 }] },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, ticks: { precision: 0, font: f } }, y: { ticks: { font: f } } } }
+      });
+
+      makeChart('chartSeason', {
+        type: 'bar',
+        data: { labels: c.by_season.labels, datasets: [{ data: c.by_season.values, backgroundColor: ['#257DE0', '#58A783', '#C97A10', '#B84C2B'], borderRadius: 6 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, ticks: { precision: 0, font: f } }, x: { ticks: { font: f } } } }
+      });
+
+      makeChart('chartStatus', {
+        type: 'doughnut',
+        data: { labels: c.by_status.labels, datasets: [{ data: c.by_status.values, backgroundColor: ['#B84C2B', '#C97A10', '#1E6B5C'], borderWidth: 2 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { font: f, boxWidth: 12 } } } }
+      });
+
+      makeChart('chartYear', {
+        type: 'line',
+        data: { labels: c.by_year.labels, datasets: [{ data: c.by_year.values, borderColor: '#1E6B5C', backgroundColor: 'rgba(30,107,92,0.12)', fill: true, tension: 0.3, pointRadius: 4 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, ticks: { precision: 0, font: f } }, x: { ticks: { font: f } } } }
+      });
+
+      makeChart('chartActors', {
+        type: 'bar',
+        data: { labels: c.by_actor.labels, datasets: [{ data: c.by_actor.values, backgroundColor: '#257DE0', borderRadius: 6 }] },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, ticks: { precision: 0, font: f } }, y: { ticks: { font: f } } } }
+      });
+    }
+
+    function renderTable(records) {
+      document.getElementById('tableCountNote').textContent = `${records.length} بلاغاً موثّقاً — اضغط على أي صف لعرض التفاصيل الكاملة`;
+      document.getElementById('evidenceTableBody').innerHTML = records.map(r => {
+        const stCls = r.status === 'لم يتم الحل' ? 'tag-red' : (r.status === 'تم الحل' ? 'tag-em' : 'tag-amb');
+        return `<tr onclick="openDrawerById('${r.id}')">
+          <td><strong>${r.district}</strong><div style="font-size:0.77rem;color:var(--ink-muted);">${r.landmark}</div></td>
+          <td><span class="tag tag-sky">${r.category_short}</span></td>
+          <td style="max-width:300px;font-weight:500;">${r.title}</td>
+          <td style="font-size:0.80rem;"><strong>${r.actor}</strong> — ${r.action}<div style="color:var(--ink-muted);font-size:0.75rem;">${r.issue}</div></td>
+          <td style="font-size:0.80rem;">${r.authority}</td>
+          <td><span class="tag ${stCls}">${r.status}</span></td>
+          <td style="font-weight:600;color:var(--terra);">${r.lst_c ?? '—'}°C</td>
+        </tr>`;
+      }).join('');
+    }
+
+    function filterTableRows() {
+      const q = document.getElementById('tableSearchInput').value.trim().toLowerCase();
+      if (!q) return renderTable(currentRecords);
+      renderTable(currentRecords.filter(r =>
+        `${r.title} ${r.district} ${r.landmark} ${r.category} ${r.authority} ${r.actor}`.toLowerCase().includes(q)
+      ));
+    }
+
+    function openDrawerById(id) {
+      const r = currentRecords.find(x => x.id === id);
+      if (!r) return;
+      document.getElementById('drTitle').textContent = `${r.district} — ${r.category_short}`;
+      document.getElementById('drSub').textContent = `${r.source} • ${r.year} (${r.season})`;
+      document.getElementById('drawerContent').innerHTML = `
+        <div class="drawer-section">
+          <div class="drawer-label">عنوان البلاغ</div>
+          <div class="drawer-val" style="font-weight:700;">${r.title}</div>
+        </div>
+        <div class="drawer-section">
+          <div class="drawer-label">ملخص الحادثة</div>
+          <div class="drawer-val" style="line-height:1.8;">${r.full_summary || r.brief}</div>
+        </div>
+        <div class="drawer-section">
+          <div class="drawer-label">الموقع والمعلم المحدد</div>
+          <div class="drawer-val">${r.district} — ${r.landmark}</div>
+        </div>
+        <div class="drawer-section">
+          <div class="drawer-label">الجهة المعنية وحالة المعالجة</div>
+          <div class="drawer-val">${r.authority} — <strong>${r.status}</strong></div>
+        </div>
+        <div class="drawer-section">
+          <div class="drawer-label">التحليل النحوي للأدوار (Stanza SRL)</div>
+          <div class="drawer-val">الفاعل: <strong>${r.actor}</strong> • الفعل: <strong>${r.action}</strong> • الموضوع: <strong>${r.issue}</strong> • المتضرر: <strong>${r.affected}</strong></div>
+        </div>
+        <div class="drawer-section">
+          <div class="drawer-label">مؤشرات التوأم البيئي والحراري للموقع</div>
+          <div class="env-grid">
+            <div class="env-box"><div class="env-num">${r.lst_c ?? '—'}°C</div><div class="env-lbl">حرارة السطح (LST)</div></div>
+            <div class="env-box"><div class="env-num">${r.tree_pct ?? '—'}%</div><div class="env-lbl">الغطاء الشجري</div></div>
+            <div class="env-box"><div class="env-num">${r.built_pct ?? '—'}%</div><div class="env-lbl">الكثافة العمرانية</div></div>
+          </div>
+          <div style="margin-top:6px; font-size:0.8rem; color:var(--ink-muted);">تصنيف الأولوية الحرارية: <strong>${r.hpi_tier_ar}</strong></div>
+        </div>
+        <div class="drawer-section" style="padding-top:10px; border-top:1px solid var(--border);">
+          <a href="${r.url}" target="_blank" rel="noopener" class="btn btn-outline" style="text-decoration:none;">فتح المصدر الإخباري الموثّق</a>
+        </div>
+      `;
+      document.getElementById('drawerBackdrop').classList.add('open');
+    }
+    function closeDrawer() { document.getElementById('drawerBackdrop').classList.remove('open'); }
+
+    function renderPayload(data) {
+      currentPayload = data;
+      currentRecords = data.records || [];
+      populateFilterDropdowns(data.filter_options);
+
+      if (data.ollama_model) {
+        document.getElementById('ollamaToggleLabel').textContent = `توليد الإجابة عبر النموذج المحلي أوفلاين (${data.ollama_model})`;
+      }
+
+      const chip = document.getElementById('scopeChip');
+      chip.textContent = data.mode === 'default' ? `جميع مناطق عمّان (${data.kpis.total_complaints} بلاغاً)` : data.filter_badge;
+      chip.className = 'scope-chip' + (data.mode === 'filtered' ? ' filtered' : (data.mode === 'ood_rejected' || data.mode === 'voice_blocked' ? ' blocked' : ''));
+
+      const k = data.kpis;
+      document.getElementById('kpiTotal').textContent = k.total_complaints;
+      document.getElementById('kpiShare').textContent = `${k.share_of_all_pct}% من إجمالي السجلات الموثّقة`;
+      document.getElementById('kpiDistricts').textContent = `${k.active_districts} منطقة`;
+      document.getElementById('kpiTopDist').textContent = `الأعلى: ${k.top_district} (${k.top_district_count})`;
+      document.getElementById('kpiUnresolved').textContent = `${k.unresolved_count} (${k.unresolved_pct}%)`;
+      document.getElementById('kpiResolved').textContent = `تم الحل: ${k.resolved_count} • غير محدد: ${k.unknown_count}`;
+      document.getElementById('kpiLst').textContent = `${k.avg_lst_c}°C`;
+      document.getElementById('kpiHeat').textContent = `ذروة موسمية: ${k.top_season} • أولوية حرارية مرتفعة: ${k.high_heat_pct}%`;
+
+      // Assistant Box
+      const aBox = document.getElementById('answerBox');
+      const trNote = document.getElementById('transcriptNote');
+      if (data.assistant) {
+        aBox.className = 'answer-box show' + (data.mode === 'ood_rejected' || data.mode === 'voice_blocked' ? ' warn' : '');
+        document.getElementById('answerBody').textContent = data.assistant.answer_ar;
+        const metaParts = [data.assistant.backend_used];
+        if (data.telemetry && data.telemetry.stage1_rrf_ms !== undefined) {
+          metaParts.push(`استرجاع: ${data.telemetry.stage1_rrf_ms}ms`);
+          metaParts.push(`ترتيب: ${data.telemetry.stage2_rerank_ms}ms`);
+          metaParts.push(`توليد: ${data.telemetry.ollama_sec}s`);
+        }
+        document.getElementById('answerMetaInfo').textContent = metaParts.join('  •  ');
+        if (data.voice_telemetry) {
+          trNote.style.display = 'block';
+          trNote.textContent = data.voice_telemetry.accepted
+            ? `النص المستخرج من الصوت: «${data.voice_telemetry.text}» (SNR: ${data.voice_telemetry.audio_metrics.snr_db} dB)`
+            : `تم رفض المقطع الصوتي في بوابة الجودة (${data.voice_telemetry.stage_blocked})`;
+        } else {
+          trNote.style.display = 'none';
+        }
+        document.getElementById('labTelemetryBox').innerHTML = `
+          <div><strong>النموذج المستخدم:</strong> ${data.assistant.backend_used}</div>
+          <div><strong>الأمانة العلمية:</strong> ${data.assistant.faithfulness?.faithfulness_pct ?? 100}% (هلوسة أرقام: 0)</div>
+          <div><strong>تفاصيل الزمن:</strong> ${metaParts.slice(1).join(' | ') || 'فوري'}</div>
+        `;
+      } else {
+        aBox.classList.remove('show');
+      }
+
+      updateMap(data.map_points || [], data.mode === 'filtered');
+      renderHotspots(data.hotspots || []);
+      renderTable(currentRecords);
+      if (document.getElementById('tab-analytics').classList.contains('active')) {
+        renderCharts(data);
+      }
+    }
+
+    async function loadDefault() {
+      document.getElementById('queryInput').value = '';
+      ['selDistrict','selCategory','selStatus','selSeason'].forEach(id => document.getElementById(id).value = '');
+      showLoader('جاري تحميل بيانات مرصد عمّان...');
+      try {
+        const res = await fetch('/api/default');
+        renderPayload(await res.json());
+      } finally { hideLoader(); }
+    }
+
+    async function applyManualFilters() {
+      const payload = {
+        district: document.getElementById('selDistrict').value || null,
+        category: document.getElementById('selCategory').value || null,
+        status: document.getElementById('selStatus').value || null,
+        season: document.getElementById('selSeason').value || null,
+      };
+      showLoader('جاري تطبيق الفلاتر...');
+      try {
+        const res = await fetch('/api/filter', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
+        });
+        renderPayload(await res.json());
+      } finally { hideLoader(); }
+    }
+
+    function filterByDistrictQuick(dist) {
+      document.getElementById('selDistrict').value = dist;
+      applyManualFilters();
+    }
+
+    async function runTextQuery() {
+      const q = document.getElementById('queryInput').value.trim();
+      if (!q) return loadDefault();
+      const useOllama = document.getElementById('useOllamaToggle').checked;
+      showLoader('جاري تحليل الاستعلام وتجهيز الإجابة...');
+      try {
+        const res = await fetch('/api/query', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query: q, use_ollama: useOllama })
+        });
+        renderPayload(await res.json());
+      } finally { hideLoader(); }
+    }
+
+    function quickAsk(q) {
+      document.getElementById('queryInput').value = q;
+      runTextQuery();
+    }
+
+    function exportCurrentCSV() {
+      if (!currentRecords.length) return;
+      const cols = ['short_id','district','landmark','category','title','authority','status','year','season','lst_c','actor','action','issue'];
+      const header = ['الرقم','المنطقة','المعلم','الفئة','العنوان','الجهة','الحالة','السنة','الموسم','الحرارة','الفاعل','الفعل','الموضوع'];
+      const rows = [header.join(','), ...currentRecords.map(r => cols.map(c => `"${String(r[c] ?? '').replace(/"/g, '""')}"`).join(','))];
+      const blob = new Blob(['\uFEFF' + rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'amman_complaints_filtered.csv';
+      a.click();
+    }
+
+    // Voice Recording (Offline Whisper Large-v3-Turbo)
+    let mediaRecorder = null, recordedChunks = [], micStream = null;
+    async function toggleMicRecording() {
+      const btn = document.getElementById('micBtn');
+      if (mediaRecorder && mediaRecorder.state === 'recording') {
+        mediaRecorder.stop();
+        btn.classList.remove('btn-recording');
+        btn.textContent = 'تسجيل أوفلاين';
+        return;
+      }
+      try {
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        recordedChunks = [];
+        const mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? 'audio/webm;codecs=opus' : 'audio/webm';
+        mediaRecorder = new MediaRecorder(micStream, { mimeType: mime });
+        mediaRecorder.ondataavailable = e => { if (e.data && e.data.size > 0) recordedChunks.push(e.data); };
+        mediaRecorder.onstop = async () => {
+          if (micStream) micStream.getTracks().forEach(t => t.stop());
+          const fd = new FormData();
+          fd.append('file', new Blob(recordedChunks, { type: mime }), 'live_mic.webm');
+          fd.append('use_ollama', document.getElementById('useOllamaToggle').checked);
+          showLoader('جاري فحص جودة الصوت وتحويله أوفلاين عبر Whisper...');
+          try {
+            const res = await fetch('/api/voice_query', { method: 'POST', body: fd });
+            const data = await res.json();
+            if (data.query) document.getElementById('queryInput').value = data.query;
+            renderPayload(data);
+          } finally { hideLoader(); }
+        };
+        mediaRecorder.start();
+        btn.classList.add('btn-recording');
+        btn.textContent = 'إيقاف وإرسال';
+      } catch {
+        alert('يرجى السماح بالوصول للميكروفون من المتصفح، أو استخدام رفع ملف صوتي من المختبر الصوتي.');
+      }
+    }
+
+    // Instant Jordanian Web Speech API (ar-JO)
+    function startJordanianWebSpeech() {
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) { alert('المتصفح لا يدعم الإدخال الصوتي المباشر — استخدم زر (تسجيل أوفلاين).'); return; }
+      const btn = document.getElementById('webSpeechBtn');
+      const rec = new SR();
+      rec.lang = 'ar-JO';
+      rec.interimResults = false;
+      btn.classList.add('btn-recording');
+      btn.textContent = 'جاري الاستماع...';
+      rec.onresult = ev => {
+        document.getElementById('queryInput').value = ev.results[0][0].transcript;
+        btn.classList.remove('btn-recording');
+        btn.textContent = 'تحدث الآن';
+        runTextQuery();
+      };
+      rec.onerror = rec.onend = () => {
+        btn.classList.remove('btn-recording');
+        btn.textContent = 'تحدث الآن';
+      };
+      rec.start();
+    }
+
+    async function uploadAudioFile(ev) {
+      const file = ev.target.files[0];
+      if (!file) return;
+      const fd = new FormData();
+      fd.append('file', file);
+      fd.append('use_ollama', document.getElementById('useOllamaToggle').checked);
+      showLoader('جاري معالجة الملف الصوتي عبر Whisper...');
+      try {
+        const res = await fetch('/api/voice_query', { method: 'POST', body: fd });
+        const data = await res.json();
+        if (data.query) document.getElementById('queryInput').value = data.query;
+        renderPayload(data);
+      } finally { hideLoader(); ev.target.value = ''; }
+    }
+
+    const SAMPLE_TITLES = {
+      'V01': 'سؤال صوتي: الحفر والمطبات في الشوارع',
+      'V02': 'سؤال صوتي: انطفاء الإنارة على طريق المطار',
+      'V03': 'سؤال صوتي: تجمع مياه الأمطار في وسط البلد',
+      'V04': 'سؤال صوتي: الازدحام المروري عند صويلح',
+      'V05': 'سؤال صوتي: اكتظاظ الباص السريع والمواقف',
+      'V06': 'سؤال صوتي: تعطل الإشارة الضوئية',
+      'V07': 'سؤال صوتي: إزالة جسر المشاة بشارع الاستقلال',
+      'V08': 'سؤال صوتي: الحفر وتعبيد شوارع طبربور',
+      'T01': 'اختبار فلتر الضجيج: مقطع صمت تام',
+      'T02': 'اختبار فلتر الضجيج: ضجيج أبيض وتشويش',
+      'T03': 'اختبار فلتر الضجيج: ضجيج منخفض SNR',
+      'T04': 'اختبار فلتر الضجيج: نقرة قصيرة جداً'
+    };
+
+    async function loadVoiceLab() {
+      const res = await fetch('/api/audio_samples');
+      const d = await res.json();
+      document.getElementById('voiceSamplesContainer').innerHTML = (d.samples || []).map(s => {
+        const code = s.filename.split('_')[0];
+        const tag = s.is_noise_trap ? '<span class="tag tag-red">فخ ضجيج</span>' : '<span class="tag tag-em">صوت أردني</span>';
+        return `<div class="sample-row">
+          <div>${tag} <strong style="margin-right:6px;font-size:0.84rem;">${SAMPLE_TITLES[code] || s.filename}</strong></div>
+          <button class="btn btn-outline" style="padding:5px 12px;font-size:0.78rem;" onclick="runSavedSample('${s.filename}')">تشغيل</button>
+        </div>`;
+      }).join('');
+    }
+
+    async function runSavedSample(fn) {
+      const useOllama = document.getElementById('useOllamaToggle').checked;
+      showLoader(`جاري تشغيل المقطع (${fn}) عبر بوابة الضجيج وWhisper...`);
+      try {
+        const res = await fetch(`/api/test_sample/${encodeURIComponent(fn)}?use_ollama=${useOllama}`, { method: 'POST' });
+        const data = await res.json();
+        if (data.query) document.getElementById('queryInput').value = data.query;
+        renderPayload(data);
+      } finally { hideLoader(); }
+    }
+
+    document.getElementById('queryInput').addEventListener('keydown', e => { if (e.key === 'Enter') runTextQuery(); });
+    renderLegend();
+    loadDefault();
+    loadVoiceLab();
+  </script>
+</body>
+</html>

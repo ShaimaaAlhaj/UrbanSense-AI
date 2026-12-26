@@ -1,0 +1,196 @@
+{
+  "default_kpis": {
+    "total_complaints": 146,
+    "share_of_all_pct": 100.0,
+    "active_districts": 20,
+    "unresolved_count": 69,
+    "unresolved_pct": 47.3,
+    "resolved_count": 14,
+    "resolved_pct": 9.6,
+    "unknown_count": 63,
+    "avg_lst_c": 43.3,
+    "max_lst_c": 49.8,
+    "high_heat_count": 40,
+    "high_heat_pct": 27.4,
+    "top_category": "أزمات وازدحامات مرورية",
+    "top_category_short": "أزمات مرورية",
+    "top_district": "مرج الحمام",
+    "top_district_count": 17,
+    "top_authority": "أمانة عمّان الكبرى",
+    "top_authority_full": "أمانة عمّان الكبرى / إدارة السير المركزية",
+    "top_season": "الخريف",
+    "top_season_count": 60,
+    "winter_autumn_pct": 62.3
+  },
+  "flood_query": "وين في فيضان بالمناهل؟",
+  "flood_filter_badge": "فلترة ديناميكية حسب الفئة: (تصريف مياه الأمطار وفيضان المناهيل) في عمّان — 12 شكوى",
+  "flood_kpis": {
+    "total_complaints": 12,
+    "share_of_all_pct": 8.2,
+    "active_districts": 4,
+    "unresolved_count": 8,
+    "unresolved_pct": 66.7,
+    "resolved_count": 1,
+    "resolved_pct": 8.3,
+    "unknown_count": 3,
+    "avg_lst_c": 44.0,
+    "max_lst_c": 46.9,
+    "high_heat_count": 8,
+    "high_heat_pct": 66.7,
+    "top_category": "تصريف مياه الأمطار وفيضان المناهيل",
+    "top_category_short": "أمطار ومناهيل",
+    "top_district": "المدينة",
+    "top_district_count": 4,
+    "top_authority": "أمانة عمّان الكبرى",
+    "top_authority_full": "أمانة عمّان الكبرى / دائرة تصريف مياه الأمطار",
+    "top_season": "الشتاء",
+    "top_season_count": 7,
+    "winter_autumn_pct": 91.7
+  },
+  "flood_charts": {
+    "by_district": {
+      "labels": [
+        "المدينة",
+        "خريبة السوق",
+        "مرج الحمام",
+        "الجبيهة"
+      ],
+      "values": [
+        4,
+        3,
+        3,
+        2
+      ]
+    },
+    "by_category": {
+      "labels": [
+        "أمطار ومناهيل"
+      ],
+      "full_labels": [
+        "تصريف مياه الأمطار وفيضان المناهيل"
+      ],
+      "values": [
+        12
+      ]
+    },
+    "by_status": {
+      "labels": [
+        "لم يتم الحل",
+        "غير معروف",
+        "تم الحل"
+      ],
+      "values": [
+        8,
+        3,
+        1
+      ]
+    },
+    "by_season": {
+      "labels": [
+        "الشتاء",
+        "الربيع",
+        "الصيف",
+        "الخريف"
+      ],
+      "values": [
+        7,
+        1,
+        0,
+        4
+      ]
+    },
+    "by_year": {
+      "labels": [
+        "2015",
+        "2019",
+        "2020",
+        "2025",
+        "2026"
+      ],
+      "values": [
+        1,
+        3,
+        1,
+        2,
+        5
+      ]
+    },
+    "by_authority": {
+      "labels": [
+        "الأمانة / دائرة تصريف مياه الأمطار"
+      ],
+      "values": [
+        12
+      ]
+    },
+    "by_actor": {
+      "labels": [
+        "أمانة عمّان الكبرى",
+        "حوادث وأعطال ميدانية",
+        "المواطنون والسكان",
+        "إدارة السير والأمن العام"
+      ],
+      "values": [
+        4,
+        4,
+        3,
+        1
+      ]
+    },
+    "by_action": {
+      "labels": [
+        "غرق ومداهمة مياه",
+        "تسبّب بأزمة أو حادث",
+        "شكوى ومطالبة بمعالجة",
+        "رصد كثافة وتباطؤ مروري",
+        "بلاغ ومتابعة ميدانية"
+      ],
+      "values": [
+        6,
+        3,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "flood_assistant": {
+    "backend_used": "Ollama Offline (qwen2.5:3b)",
+    "answer_ar": "يا هلا فيك! حسب البيانات الرسمية عنا، في 12 شكوى موثقة بموضوع تصريف الأمطار وأبرزها في منطقة المدينة. من أهم البلاغات المسجلة شكوى #0025 عن غرق وسط البلد، والجهة المسؤولة عن المعالجة هي أمانة عمّان الكبرى، وبالمناسبة متوسط حرارة سطح الأرض بهالمنطقة 44.0 درجة.",
+    "latency_sec": 3.11,
+    "eval_tokens": 102,
+    "faithfulness": {
+      "faithfulness_pct": 100.0,
+      "cited_valid_ids": [
+        "#0025"
+      ],
+      "hallucinated_ids": [],
+      "district_grounded": true,
+      "authority_grounded": true
+    }
+  },
+  "sweileh_query_kpis": {
+    "total_complaints": 11,
+    "share_of_all_pct": 7.5,
+    "active_districts": 1,
+    "unresolved_count": 4,
+    "unresolved_pct": 36.4,
+    "resolved_count": 1,
+    "resolved_pct": 9.1,
+    "unknown_count": 6,
+    "avg_lst_c": 42.6,
+    "max_lst_c": 46.9,
+    "high_heat_count": 3,
+    "high_heat_pct": 27.3,
+    "top_category": "أزمات وازدحامات مرورية",
+    "top_category_short": "أزمات مرورية",
+    "top_district": "صويلح",
+    "top_district_count": 11,
+    "top_authority": "أمانة عمّان الكبرى",
+    "top_authority_full": "أمانة عمّان الكبرى / إدارة السير المركزية",
+    "top_season": "الصيف",
+    "top_season_count": 4,
+    "winter_autumn_pct": 36.4
+  },
+  "ood_rejected_mode": "ood_rejected"
+}
