@@ -1,0 +1,4875 @@
+[
+  {
+    "id": "AMM-COMP-0001",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9884
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طارق",
+        "score": 0.9556
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.8444
+      },
+      {
+        "entity_group": "ORG",
+        "word": "طارق",
+        "score": 0.3358
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمر",
+        "score": 0.4226
+      },
+      {
+        "entity_group": "MISC",
+        "word": "المنش",
+        "score": 0.4138
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ار",
+        "score": 0.258
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طارق",
+        "score": 0.9635
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.8533
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9908
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عمر المعاني",
+        "score": 0.9827
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0002",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.4206
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الري",
+        "score": 0.4384
+      },
+      {
+        "entity_group": "MISC",
+        "word": "جن",
+        "score": 0.5209
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سي",
+        "score": 0.4937
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.4029
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.979
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الري",
+        "score": 0.4759
+      },
+      {
+        "entity_group": "MISC",
+        "word": "جن",
+        "score": 0.5341
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سي",
+        "score": 0.5422
+      },
+      {
+        "entity_group": "MISC",
+        "word": "جمال عبد الناصر",
+        "score": 0.4194
+      },
+      {
+        "entity_group": "PERS",
+        "word": "احمد اسماعيل",
+        "score": 0.9798
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.7722
+      },
+      {
+        "entity_group": "PERS",
+        "word": "احمد محمد",
+        "score": 0.9759
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0003",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9913
+      },
+      {
+        "entity_group": "ORG",
+        "word": "جبهة العمل الإسلامي",
+        "score": 0.9563
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الحمار",
+        "score": 0.6494
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0004",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "المدينة نيوز",
+        "score": 0.5778
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0005",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "مرج الحمام",
+        "score": 0.8663
+      },
+      {
+        "entity_group": "LOC",
+        "word": "مرج الحمام",
+        "score": 0.8916
+      },
+      {
+        "entity_group": "PERS",
+        "word": "بكر المصري",
+        "score": 0.8022
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الام",
+        "score": 0.5915
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0006",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ابي بن ثابت",
+        "score": 0.6706
+      },
+      {
+        "entity_group": "LOC",
+        "word": "نيفين",
+        "score": 0.8543
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9633
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الجامعة",
+        "score": 0.3912
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طلوع",
+        "score": 0.726
+      },
+      {
+        "entity_group": "LOC",
+        "word": "نيفين",
+        "score": 0.747
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ابي بن ثابت",
+        "score": 0.7088
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9602
+      },
+      {
+        "entity_group": "PERS",
+        "word": "يوسف مطاوع",
+        "score": 0.9509
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0007",
+    "entities": [
+      {
+        "entity_group": "PERS",
+        "word": "جمال البدور",
+        "score": 0.9708
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9949
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0008",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.791
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.5091
+      },
+      {
+        "entity_group": "MISC",
+        "word": "طلوع الثالث",
+        "score": 0.6762
+      },
+      {
+        "entity_group": "LOC",
+        "word": "سرايا",
+        "score": 0.6035
+      },
+      {
+        "entity_group": "PERS",
+        "word": "خليل حماد",
+        "score": 0.9574
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سرايا",
+        "score": 0.9719
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0009",
+    "entities": [
+      {
+        "entity_group": "PERS",
+        "word": "حلا ابوتايه",
+        "score": 0.9751
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9868
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد فلاح",
+        "score": 0.9887
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0010",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9968
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.987
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0011",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ابو علندا",
+        "score": 0.9754
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ابو علندا",
+        "score": 0.9717
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9955
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0012",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.656
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الحداد",
+        "score": 0.3709
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.592
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8323
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الحدادة",
+        "score": 0.343
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9876
+      },
+      {
+        "entity_group": "PERS",
+        "word": "رشا",
+        "score": 0.9927
+      },
+      {
+        "entity_group": "PERS",
+        "word": "د شاهين",
+        "score": 0.7489
+      },
+      {
+        "entity_group": "PERS",
+        "word": "شاهين",
+        "score": 0.9717
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0013",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "دير غب",
+        "score": 0.6677
+      },
+      {
+        "entity_group": "PERS",
+        "word": "العين",
+        "score": 0.648
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ميشيل نزال",
+        "score": 0.9457
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الفيس",
+        "score": 0.4882
+      },
+      {
+        "entity_group": "MISC",
+        "word": "دير غب",
+        "score": 0.7131
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9942
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0014",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9978
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.997
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الغد",
+        "score": 0.9511
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9725
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد الفاعوري",
+        "score": 0.9708
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الغد",
+        "score": 0.9605
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0015",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.8294
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9977
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الشيخ",
+        "score": 0.8666
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9897
+      },
+      {
+        "entity_group": "MISC",
+        "word": "انين",
+        "score": 0.662
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة المنورة",
+        "score": 0.926
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.997
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9972
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9969
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0016",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9974
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عبدالله الربيحات",
+        "score": 0.9628
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9935
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9978
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0017",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "القصور",
+        "score": 0.4846
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صور",
+        "score": 0.9801
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جبل القصور",
+        "score": 0.6197
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9973
+      },
+      {
+        "entity_group": "ORG",
+        "word": "خبرني",
+        "score": 0.8103
+      },
+      {
+        "entity_group": "PERS",
+        "word": "حمزة",
+        "score": 0.4251
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9964
+      },
+      {
+        "entity_group": "PERS",
+        "word": "بالوك",
+        "score": 0.7573
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0018",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "المدينة المنورة",
+        "score": 0.9368
+      },
+      {
+        "entity_group": "ORG",
+        "word": "المدينة",
+        "score": 0.5976
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة المنورة",
+        "score": 0.9238
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.9408
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الله",
+        "score": 0.9742
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0019",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9976
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0020",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9971
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الأمير حمزة",
+        "score": 0.4637
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0021",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.9084
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6597
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8297
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عبدالله الثاني",
+        "score": 0.6816
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.7037
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.4599
+      },
+      {
+        "entity_group": "PERS",
+        "word": "يوسف الشواربة",
+        "score": 0.9839
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0022",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.6505
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7902
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0023",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.7548
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.8722
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9951
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.7586
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0024",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.8666
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الجاردنز",
+        "score": 0.7853
+      },
+      {
+        "entity_group": "ORG",
+        "word": "امان",
+        "score": 0.6715
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7473
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وصف",
+        "score": 0.9155
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ي التل",
+        "score": 0.5297
+      },
+      {
+        "entity_group": "PERS",
+        "word": "باسم الطراونة",
+        "score": 0.9469
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.963
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0025",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5116
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8436
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9957
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5005
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9097
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9918
+      },
+      {
+        "entity_group": "PERS",
+        "word": "حازم نعيمات",
+        "score": 0.9904
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0026",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الرشيد",
+        "score": 0.886
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9939
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الرشيد",
+        "score": 0.5121
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الرشيد",
+        "score": 0.8784
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9966
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9787
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0027",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      },
+      {
+        "entity_group": "PERS",
+        "word": "مؤيد أبو صبيح",
+        "score": 0.9885
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9922
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9617
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9958
+      },
+      {
+        "entity_group": "PERS",
+        "word": "يوسف شواربة",
+        "score": 0.9924
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0028",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.5373
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الرياضية",
+        "score": 0.6487
+      },
+      {
+        "entity_group": "MISC",
+        "word": "جمال عبدالناصر",
+        "score": 0.6789
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.99
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ايمن عبدالحفيظ",
+        "score": 0.9893
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.884
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.4072
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الرياضية",
+        "score": 0.5174
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.437
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الرياضية",
+        "score": 0.6374
+      },
+      {
+        "entity_group": "MISC",
+        "word": "جمال عبدالناصر",
+        "score": 0.6426
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الملكة علياء",
+        "score": 0.4107
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5313
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8022
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد الفاعوري",
+        "score": 0.9794
+      },
+      {
+        "entity_group": "MISC",
+        "word": "جمال عبدالناصر",
+        "score": 0.6866
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0029",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "دير غبار",
+        "score": 0.8665
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دير غبار",
+        "score": 0.852
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9951
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9922
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ديار غبار",
+        "score": 0.8393
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0030",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9464
+      },
+      {
+        "entity_group": "ORG",
+        "word": "خبرني",
+        "score": 0.7149
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0031",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.997
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الشميساني",
+        "score": 0.7911
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الجامعة الادرنية",
+        "score": 0.6692
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0032",
+    "entities": [
+      {
+        "entity_group": "PERS",
+        "word": "الخ",
+        "score": 0.9542
+      },
+      {
+        "entity_group": "PERS",
+        "word": "رابشة",
+        "score": 0.6027
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الباص",
+        "score": 0.5519
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9379
+      },
+      {
+        "entity_group": "PERS",
+        "word": "رياض الخرابشة",
+        "score": 0.9587
+      },
+      {
+        "entity_group": "LOC",
+        "word": "النش",
+        "score": 0.5478
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الخ",
+        "score": 0.9745
+      },
+      {
+        "entity_group": "PERS",
+        "word": "رابشة",
+        "score": 0.6495
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0033",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9963
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.997
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الوكيل",
+        "score": 0.85
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0034",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "بعم",
+        "score": 0.9936
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ان",
+        "score": 0.9241
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جسر ناعور",
+        "score": 0.6878
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جسر",
+        "score": 0.6912
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.6305
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.997
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9398
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جسر ناعور",
+        "score": 0.6844
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0035",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "السابع",
+        "score": 0.4638
+      },
+      {
+        "entity_group": "LOC",
+        "word": "بعم",
+        "score": 0.9928
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ان",
+        "score": 0.9324
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0036",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.885
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد الفاعوري",
+        "score": 0.973
+      },
+      {
+        "entity_group": "ORG",
+        "word": "امان",
+        "score": 0.5473
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8041
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0037",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.984
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9946
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9826
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.8236
+      },
+      {
+        "entity_group": "PERS",
+        "word": "رانيا العبدالله",
+        "score": 0.7824
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الأردنية",
+        "score": 0.4509
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وطب",
+        "score": 0.9692
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ربور",
+        "score": 0.7435
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ناصر بن جميل",
+        "score": 0.9953
+      },
+      {
+        "entity_group": "LOC",
+        "word": "مرج الحمام",
+        "score": 0.6308
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الحرية",
+        "score": 0.5421
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0038",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9922
+      },
+      {
+        "entity_group": "PERS",
+        "word": "يوسف الشواربة",
+        "score": 0.9886
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9782
+      },
+      {
+        "entity_group": "ORG",
+        "word": "عمون",
+        "score": 0.5641
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0039",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "السابع",
+        "score": 0.3585
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9672
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9474
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9957
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0040",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9969
+      },
+      {
+        "entity_group": "PERS",
+        "word": "فادي محمد علي",
+        "score": 0.984
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سرايا",
+        "score": 0.9696
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.996
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0041",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الصحابة",
+        "score": 0.5896
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الملتقى",
+        "score": 0.6083
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الملتقى",
+        "score": 0.471
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الصحابة",
+        "score": 0.5016
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الملتقى",
+        "score": 0.4916
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9969
+      },
+      {
+        "entity_group": "ORG",
+        "word": "فيسبوك",
+        "score": 0.9507
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0042",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9966
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9968
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0043",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9976
+      },
+      {
+        "entity_group": "ORG",
+        "word": "عمون",
+        "score": 0.6605
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9967
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0044",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "بعم",
+        "score": 0.9899
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ان",
+        "score": 0.9204
+      },
+      {
+        "entity_group": "LOC",
+        "word": "القوي",
+        "score": 0.4406
+      },
+      {
+        "entity_group": "MISC",
+        "word": "سمة",
+        "score": 0.4785
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0045",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9972
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9978
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.8687
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9973
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0046",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.996
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9954
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0047",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "خلدا",
+        "score": 0.7613
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خل",
+        "score": 0.9751
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دا",
+        "score": 0.4924
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0048",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "النهضة",
+        "score": 0.4488
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9918
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الاردن",
+        "score": 0.9568
+      },
+      {
+        "entity_group": "PERS",
+        "word": "علياء",
+        "score": 0.8075
+      },
+      {
+        "entity_group": "LOC",
+        "word": "النهضة",
+        "score": 0.4143
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الدوار",
+        "score": 0.4193
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الثامن",
+        "score": 0.481
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0049",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8837
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6137
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.749
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6164
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.815
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد جدوع",
+        "score": 0.9682
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0050",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9977
+      },
+      {
+        "entity_group": "ORG",
+        "word": "المملكة",
+        "score": 0.9215
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0051",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.6121
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صافوط",
+        "score": 0.6709
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9946
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.6775
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صاف",
+        "score": 0.8494
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الدستور",
+        "score": 0.924
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صافوط",
+        "score": 0.8302
+      },
+      {
+        "entity_group": "LOC",
+        "word": "بالف",
+        "score": 0.5581
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0052",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.7358
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6106
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7746
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.7274
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.8175
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.7888
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.7664
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6002
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7737
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0053",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "مأ",
+        "score": 0.9797
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دب",
+        "score": 0.8709
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ماهر أبو السمن",
+        "score": 0.9909
+      },
+      {
+        "entity_group": "LOC",
+        "word": "مأ",
+        "score": 0.9784
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دب",
+        "score": 0.8098
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9963
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أبو السمن",
+        "score": 0.9826
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أحمد هميسات",
+        "score": 0.9928
+      },
+      {
+        "entity_group": "ORG",
+        "word": "القويسمة",
+        "score": 0.8213
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أسامة الهاشم",
+        "score": 0.9931
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0054",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9903
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9904
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.989
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0055",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الجامعة الأردنية",
+        "score": 0.8436
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9973
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الجامعة الأردنية",
+        "score": 0.8674
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0056",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "عمون",
+        "score": 0.6977
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الدوار",
+        "score": 0.4694
+      },
+      {
+        "entity_group": "MISC",
+        "word": "السابع",
+        "score": 0.3208
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0057",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9967
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0058",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "المية",
+        "score": 0.6373
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المية",
+        "score": 0.623
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9771
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0059",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.8064
+      },
+      {
+        "entity_group": "PERS",
+        "word": "كفا",
+        "score": 0.9718
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ح الهزايمة",
+        "score": 0.9275
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الصويلح",
+        "score": 0.7728
+      },
+      {
+        "entity_group": "MISC",
+        "word": "ألب",
+        "score": 0.9335
+      },
+      {
+        "entity_group": "MISC",
+        "word": "ا هاوس",
+        "score": 0.8218
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الهز",
+        "score": 0.9559
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ايم",
+        "score": 0.585
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الديوان",
+        "score": 0.8366
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0060",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.996
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0061",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "صاف",
+        "score": 0.4101
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.6478
+      },
+      {
+        "entity_group": "LOC",
+        "word": "نزول",
+        "score": 0.5457
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صافوط",
+        "score": 0.8182
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0062",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.7626
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الآ",
+        "score": 0.7166
+      },
+      {
+        "entity_group": "MISC",
+        "word": "لبا هاوس",
+        "score": 0.8113
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.7238
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0063",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "بعم",
+        "score": 0.9925
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ان",
+        "score": 0.8256
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9968
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دير غبار",
+        "score": 0.4712
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الله",
+        "score": 0.9482
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0064",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9662
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الملكة علياء",
+        "score": 0.5468
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9067
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9839
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الملكة علياء",
+        "score": 0.568
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0065",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "مرج الحمام",
+        "score": 0.8041
+      },
+      {
+        "entity_group": "LOC",
+        "word": "مرج الحمام",
+        "score": 0.7903
+      },
+      {
+        "entity_group": "LOC",
+        "word": "مرج الحمام",
+        "score": 0.8595
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.853
+      },
+      {
+        "entity_group": "PERS",
+        "word": "قيس شعبان",
+        "score": 0.9727
+      },
+      {
+        "entity_group": "LOC",
+        "word": "مرج الحمام",
+        "score": 0.885
+      },
+      {
+        "entity_group": "LOC",
+        "word": "العبدلي",
+        "score": 0.9873
+      },
+      {
+        "entity_group": "PERS",
+        "word": "شعبان",
+        "score": 0.9553
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خولة بنت يسار",
+        "score": 0.6032
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0066",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.6093
+      },
+      {
+        "entity_group": "PERS",
+        "word": "دعاء الهباهبة",
+        "score": 0.9187
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.766
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.7056
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9839
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0067",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.7827
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.7833
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صافوط",
+        "score": 0.7042
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.7693
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صاف",
+        "score": 0.8215
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0068",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9898
+      },
+      {
+        "entity_group": "PERS",
+        "word": "كفا",
+        "score": 0.9702
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ح الهزايمة",
+        "score": 0.958
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.986
+      },
+      {
+        "entity_group": "LOC",
+        "word": "أبو نصير",
+        "score": 0.9304
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ياجوز",
+        "score": 0.6519
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أيمن الحراحشة",
+        "score": 0.9531
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0069",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "الأمير حسين",
+        "score": 0.6864
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9501
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0070",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "خل",
+        "score": 0.9816
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دا",
+        "score": 0.504
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وعبدون",
+        "score": 0.8151
+      },
+      {
+        "entity_group": "PERS",
+        "word": "مصعب المرايات",
+        "score": 0.9532
+      },
+      {
+        "entity_group": "ORG",
+        "word": "البنك العربي",
+        "score": 0.9384
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خلدا",
+        "score": 0.7304
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عبدون",
+        "score": 0.8674
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0071",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "تلا",
+        "score": 0.7154
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ع العلي",
+        "score": 0.9137
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وأم السماق",
+        "score": 0.9342
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وخلدا",
+        "score": 0.6684
+      },
+      {
+        "entity_group": "LOC",
+        "word": "السخنة",
+        "score": 0.8477
+      },
+      {
+        "entity_group": "LOC",
+        "word": "السخنة",
+        "score": 0.8672
+      },
+      {
+        "entity_group": "LOC",
+        "word": "تلا",
+        "score": 0.7519
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ع العلي",
+        "score": 0.934
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وأم السماق وخلدا",
+        "score": 0.8455
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سرايا",
+        "score": 0.9577
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ورو",
+        "score": 0.5979
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ضة",
+        "score": 0.405
+      },
+      {
+        "entity_group": "ORG",
+        "word": "لايزن",
+        "score": 0.7533
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0072",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.5335
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الرياضية",
+        "score": 0.4943
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.6111
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الرياضية",
+        "score": 0.47
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9969
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0073",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9959
+      },
+      {
+        "entity_group": "LOC",
+        "word": "بعم",
+        "score": 0.9916
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ان",
+        "score": 0.9054
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9972
+      },
+      {
+        "entity_group": "LOC",
+        "word": "رغ",
+        "score": 0.6079
+      },
+      {
+        "entity_group": "MISC",
+        "word": "دان",
+        "score": 0.3326
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0074",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9956
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.997
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0075",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "أبو علندا",
+        "score": 0.9772
+      },
+      {
+        "entity_group": "LOC",
+        "word": "أبو علندا",
+        "score": 0.976
+      },
+      {
+        "entity_group": "LOC",
+        "word": "أبو علندا",
+        "score": 0.9765
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الحكمة",
+        "score": 0.3235
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9932
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0076",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.7393
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صور",
+        "score": 0.9483
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5632
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8216
+      },
+      {
+        "entity_group": "PERS",
+        "word": "هاني المراشدة",
+        "score": 0.9175
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الوكيل الاخبار",
+        "score": 0.7172
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0077",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "جمال عبد الناصر",
+        "score": 0.4533
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0078",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "بعم",
+        "score": 0.9934
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ان",
+        "score": 0.8132
+      },
+      {
+        "entity_group": "PERS",
+        "word": "كفا",
+        "score": 0.968
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ح الهزايمة",
+        "score": 0.9491
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طارق",
+        "score": 0.7526
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أنس الخالدي",
+        "score": 0.9801
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0079",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "أبو السوس",
+        "score": 0.749
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الخ",
+        "score": 0.444
+      },
+      {
+        "entity_group": "ORG",
+        "word": "واجا",
+        "score": 0.5534
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9731
+      },
+      {
+        "entity_group": "LOC",
+        "word": "البيادر",
+        "score": 0.9118
+      },
+      {
+        "entity_group": "LOC",
+        "word": "أبو السوس",
+        "score": 0.9419
+      },
+      {
+        "entity_group": "PERS",
+        "word": "حسين",
+        "score": 0.3828
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الخ",
+        "score": 0.5455
+      },
+      {
+        "entity_group": "PERS",
+        "word": "واج",
+        "score": 0.5256
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سرايا",
+        "score": 0.95
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9297
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وادي السير",
+        "score": 0.8453
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0080",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8959
+      },
+      {
+        "entity_group": "LOC",
+        "word": "القص",
+        "score": 0.5994
+      },
+      {
+        "entity_group": "LOC",
+        "word": "القص",
+        "score": 0.7468
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وادي السير",
+        "score": 0.6478
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8507
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0081",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9962
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0082",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "النهضة",
+        "score": 0.5417
+      },
+      {
+        "entity_group": "LOC",
+        "word": "النهضة",
+        "score": 0.5134
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9953
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0083",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9965
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9974
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9976
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9978
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9981
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0084",
+    "entities": [
+      {
+        "entity_group": "PERS",
+        "word": "دعاء الهباهبة",
+        "score": 0.7952
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9962
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عين الباشا",
+        "score": 0.9265
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.8331
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0085",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9803
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خريبة السوق",
+        "score": 0.6499
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9962
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9973
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9701
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خريبة السوق",
+        "score": 0.6831
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9969
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0086",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الجامعة الأردنية",
+        "score": 0.6942
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة",
+        "score": 0.6597
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الجامعة الأردنية",
+        "score": 0.6118
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0087",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الاردن",
+        "score": 0.9949
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9952
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ياجوز",
+        "score": 0.4989
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9977
+      },
+      {
+        "entity_group": "LOC",
+        "word": "أبو نصير",
+        "score": 0.8667
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0088",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "كوري",
+        "score": 0.378
+      },
+      {
+        "entity_group": "MISC",
+        "word": "دور عبدون",
+        "score": 0.5233
+      },
+      {
+        "entity_group": "LOC",
+        "word": "كوري",
+        "score": 0.6488
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دور عبد",
+        "score": 0.3497
+      },
+      {
+        "entity_group": "ORG",
+        "word": "ون",
+        "score": 0.3442
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.4938
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8218
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9952
+      },
+      {
+        "entity_group": "MISC",
+        "word": "زيد بن",
+        "score": 0.3475
+      },
+      {
+        "entity_group": "PERS",
+        "word": "خالد",
+        "score": 0.4712
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جاو",
+        "score": 0.8051
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0089",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "خري",
+        "score": 0.5801
+      },
+      {
+        "entity_group": "LOC",
+        "word": "بة",
+        "score": 0.4484
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خريبة السوق",
+        "score": 0.5956
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.8953
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خريبة السوق",
+        "score": 0.6623
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9962
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0090",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9703
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9476
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الحسين",
+        "score": 0.9876
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9673
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8374
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الحسين",
+        "score": 0.9907
+      },
+      {
+        "entity_group": "MISC",
+        "word": "من هنا نبدأ",
+        "score": 0.8016
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.969
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0091",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9865
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأقصى",
+        "score": 0.9448
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9849
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9857
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ية",
+        "score": 0.6162
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأقصى",
+        "score": 0.8647
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9965
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا أخبار",
+        "score": 0.7996
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0092",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9937
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8717
+      },
+      {
+        "entity_group": "LOC",
+        "word": "زهران",
+        "score": 0.9042
+      },
+      {
+        "entity_group": "LOC",
+        "word": "هيب",
+        "score": 0.5563
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المدينة المنورة",
+        "score": 0.9497
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الوكالات",
+        "score": 0.5932
+      },
+      {
+        "entity_group": "LOC",
+        "word": "هيب",
+        "score": 0.5316
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0093",
+    "entities": [
+      {
+        "entity_group": "PERS",
+        "word": "دعاء الهباهبة",
+        "score": 0.8311
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.8623
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأقصى",
+        "score": 0.9064
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الظاهر",
+        "score": 0.4956
+      },
+      {
+        "entity_group": "MISC",
+        "word": "بيب",
+        "score": 0.4204
+      },
+      {
+        "entity_group": "LOC",
+        "word": "رس",
+        "score": 0.4269
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0094",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ست",
+        "score": 0.8406
+      },
+      {
+        "entity_group": "LOC",
+        "word": "اد",
+        "score": 0.4144
+      },
+      {
+        "entity_group": "MISC",
+        "word": "التطبيقية",
+        "score": 0.5425
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمّان",
+        "score": 0.7858
+      },
+      {
+        "entity_group": "ORG",
+        "word": "جامعة العلوم التطبيقية",
+        "score": 0.9519
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9957
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0095",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الحسين",
+        "score": 0.9487
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9925
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الدستور",
+        "score": 0.8953
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0096",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9913
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9901
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0097",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.8113
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خلدا",
+        "score": 0.8259
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.7575
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.7228
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.633
+      },
+      {
+        "entity_group": "PERS",
+        "word": "هاني المراشدة",
+        "score": 0.9268
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الص",
+        "score": 0.9739
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويفية",
+        "score": 0.6673
+      },
+      {
+        "entity_group": "PERS",
+        "word": "المرا",
+        "score": 0.8299
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الوكيل",
+        "score": 0.5385
+      },
+      {
+        "entity_group": "ORG",
+        "word": "راديو هلا",
+        "score": 0.6782
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0098",
+    "entities": [
+      {
+        "entity_group": "PERS",
+        "word": "أبو حمزة",
+        "score": 0.9934
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9964
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0099",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.8095
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دوار التطبيقية",
+        "score": 0.5638
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.641
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.745
+      },
+      {
+        "entity_group": "PERS",
+        "word": "سليمان الشمري",
+        "score": 0.9361
+      },
+      {
+        "entity_group": "LOC",
+        "word": "التطبيقية",
+        "score": 0.3437
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الشمري",
+        "score": 0.9408
+      },
+      {
+        "entity_group": "MISC",
+        "word": "دينار",
+        "score": 0.9352
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6152
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7827
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0100",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9978
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0101",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الدوار",
+        "score": 0.6044
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9957
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الوكيل",
+        "score": 0.8548
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0102",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9979
+      },
+      {
+        "entity_group": "ORG",
+        "word": "النش",
+        "score": 0.5392
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9977
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9971
+      },
+      {
+        "entity_group": "ORG",
+        "word": "النش",
+        "score": 0.7123
+      },
+      {
+        "entity_group": "LOC",
+        "word": "النمسا",
+        "score": 0.9962
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0103",
+    "entities": []
+  },
+  {
+    "id": "AMM-COMP-0104",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9951
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0105",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "الياسمين",
+        "score": 0.8569
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9975
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9977
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الياسمين",
+        "score": 0.8085
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9974
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الياسمين",
+        "score": 0.7164
+      },
+      {
+        "entity_group": "LOC",
+        "word": "كاري",
+        "score": 0.8758
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دور عبدون",
+        "score": 0.6316
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0106",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8883
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جمال قطيوقة",
+        "score": 0.7766
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6617
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.6135
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد الجدوع",
+        "score": 0.8985
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جمال قطيوقة",
+        "score": 0.7355
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وادي السير",
+        "score": 0.7985
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الجد",
+        "score": 0.9265
+      },
+      {
+        "entity_group": "ORG",
+        "word": "المملكة",
+        "score": 0.9068
+      },
+      {
+        "entity_group": "LOC",
+        "word": "جمال قطيوقة",
+        "score": 0.7776
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0107",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.5655
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9958
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناع",
+        "score": 0.5985
+      },
+      {
+        "entity_group": "LOC",
+        "word": "البحر الميت",
+        "score": 0.9583
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0108",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.998
+      },
+      {
+        "entity_group": "LOC",
+        "word": "نالتشيك",
+        "score": 0.7841
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عبدالله الثاني",
+        "score": 0.8967
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الظ",
+        "score": 0.8745
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الثورة العربية الكبرى",
+        "score": 0.6679
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عبدالله الثاني",
+        "score": 0.8609
+      },
+      {
+        "entity_group": "LOC",
+        "word": "نال",
+        "score": 0.9743
+      },
+      {
+        "entity_group": "LOC",
+        "word": "تشيك",
+        "score": 0.6449
+      },
+      {
+        "entity_group": "LOC",
+        "word": "نال",
+        "score": 0.9799
+      },
+      {
+        "entity_group": "LOC",
+        "word": "تشيك",
+        "score": 0.6319
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الظ",
+        "score": 0.9176
+      },
+      {
+        "entity_group": "LOC",
+        "word": "هير",
+        "score": 0.4615
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0109",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5022
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9216
+      },
+      {
+        "entity_group": "MISC",
+        "word": "خالد بن الوليد",
+        "score": 0.5723
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5785
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8129
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.7284
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7836
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.8613
+      },
+      {
+        "entity_group": "MISC",
+        "word": "نبد",
+        "score": 0.5273
+      },
+      {
+        "entity_group": "PERS",
+        "word": "معز",
+        "score": 0.9225
+      },
+      {
+        "entity_group": "PERS",
+        "word": "وز البلاونة",
+        "score": 0.8684
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.519
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8771
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9889
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الزرقاء",
+        "score": 0.9546
+      },
+      {
+        "entity_group": "MISC",
+        "word": "خالد بن الوليد",
+        "score": 0.5994
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ماركا",
+        "score": 0.9834
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0110",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "الملك",
+        "score": 0.4744
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عبدالله الثاني",
+        "score": 0.5794
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سرايا",
+        "score": 0.9322
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0111",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9955
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0112",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "رؤية عمان الحديثة",
+        "score": 0.8745
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد الليمون",
+        "score": 0.9587
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9959
+      },
+      {
+        "entity_group": "LOC",
+        "word": "والز",
+        "score": 0.8967
+      },
+      {
+        "entity_group": "LOC",
+        "word": "رقاء",
+        "score": 0.849
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الزرقاء",
+        "score": 0.9913
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وعم",
+        "score": 0.9342
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ان",
+        "score": 0.7655
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الليمون",
+        "score": 0.9212
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الوكيل",
+        "score": 0.6147
+      },
+      {
+        "entity_group": "ORG",
+        "word": "هلا",
+        "score": 0.8614
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0113",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9955
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صهيب",
+        "score": 0.6567
+      },
+      {
+        "entity_group": "LOC",
+        "word": "هيب",
+        "score": 0.4957
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0114",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "سحاب",
+        "score": 0.7683
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمّان",
+        "score": 0.8555
+      },
+      {
+        "entity_group": "LOC",
+        "word": "سحاب",
+        "score": 0.8616
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9973
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0115",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "النصر",
+        "score": 0.4054
+      },
+      {
+        "entity_group": "PERS",
+        "word": "والمر",
+        "score": 0.6861
+      },
+      {
+        "entity_group": "LOC",
+        "word": "النصر",
+        "score": 0.5724
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.931
+      },
+      {
+        "entity_group": "LOC",
+        "word": "النصر",
+        "score": 0.6389
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9713
+      },
+      {
+        "entity_group": "MISC",
+        "word": "من هنا نبدأ",
+        "score": 0.6649
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9526
+      },
+      {
+        "entity_group": "PERS",
+        "word": "هاني المراشدة",
+        "score": 0.9207
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9189
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0116",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "الكرامة",
+        "score": 0.9085
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دير غبار",
+        "score": 0.9362
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الكرامة",
+        "score": 0.8957
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دير غبار",
+        "score": 0.9332
+      },
+      {
+        "entity_group": "ORG",
+        "word": "السير",
+        "score": 0.3973
+      },
+      {
+        "entity_group": "LOC",
+        "word": "دير غبار",
+        "score": 0.8386
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0117",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "رغدان",
+        "score": 0.4118
+      },
+      {
+        "entity_group": "LOC",
+        "word": "رغ",
+        "score": 0.4979
+      },
+      {
+        "entity_group": "MISC",
+        "word": "دان",
+        "score": 0.2194
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9686
+      },
+      {
+        "entity_group": "MISC",
+        "word": "نبد",
+        "score": 0.525
+      },
+      {
+        "entity_group": "LOC",
+        "word": "رغدان",
+        "score": 0.5131
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9954
+      },
+      {
+        "entity_group": "PERS",
+        "word": "مراد الكلالدة",
+        "score": 0.9666
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0118",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.944
+      },
+      {
+        "entity_group": "MISC",
+        "word": "هنا نبد",
+        "score": 0.4774
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أبو حليمة",
+        "score": 0.9753
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5044
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9136
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الرشيد",
+        "score": 0.8727
+      },
+      {
+        "entity_group": "MISC",
+        "word": "من",
+        "score": 0.4424
+      },
+      {
+        "entity_group": "MISC",
+        "word": "هنا نبدأ",
+        "score": 0.6233
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9699
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ينال سالم",
+        "score": 0.9725
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0119",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.8651
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.8435
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9971
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0120",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "العد",
+        "score": 0.9094
+      },
+      {
+        "entity_group": "LOC",
+        "word": "سية",
+        "score": 0.6273
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.7016
+      },
+      {
+        "entity_group": "LOC",
+        "word": "العد",
+        "score": 0.8922
+      },
+      {
+        "entity_group": "LOC",
+        "word": "سية",
+        "score": 0.5879
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.7038
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.6421
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9968
+      },
+      {
+        "entity_group": "MISC",
+        "word": "ديا",
+        "score": 0.8308
+      },
+      {
+        "entity_group": "MISC",
+        "word": "نا",
+        "score": 0.4929
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0121",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.6479
+      },
+      {
+        "entity_group": "PERS",
+        "word": "مصعب المرايات",
+        "score": 0.926
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صافوط",
+        "score": 0.7562
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.6915
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خلدا",
+        "score": 0.7623
+      },
+      {
+        "entity_group": "LOC",
+        "word": "المنا",
+        "score": 0.8926
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صير",
+        "score": 0.386
+      },
+      {
+        "entity_group": "ORG",
+        "word": "المملكة",
+        "score": 0.865
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0122",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8985
+      },
+      {
+        "entity_group": "MISC",
+        "word": "هنا نبد",
+        "score": 0.5425
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عمر الجبور",
+        "score": 0.9609
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5646
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7115
+      },
+      {
+        "entity_group": "PERS",
+        "word": "عمر الجبور",
+        "score": 0.9659
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وادي السير",
+        "score": 0.4323
+      },
+      {
+        "entity_group": "MISC",
+        "word": "هنا نبد",
+        "score": 0.6155
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0123",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.998
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الأمانة",
+        "score": 0.6677
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.997
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9259
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0124",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.7278
+      },
+      {
+        "entity_group": "ORG",
+        "word": "ناعور",
+        "score": 0.5989
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ماهر توفيق العدوان",
+        "score": 0.9824
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.7622
+      },
+      {
+        "entity_group": "PERS",
+        "word": "العدوان",
+        "score": 0.8874
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الوكيل",
+        "score": 0.4534
+      },
+      {
+        "entity_group": "ORG",
+        "word": "راديو هلا",
+        "score": 0.713
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.7899
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0125",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "كساب الجازي",
+        "score": 0.8215
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وادي الطي",
+        "score": 0.9138
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.708
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7207
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وادي الطي",
+        "score": 0.739
+      },
+      {
+        "entity_group": "LOC",
+        "word": "كساب الجازي",
+        "score": 0.8149
+      },
+      {
+        "entity_group": "LOC",
+        "word": "وادي الطي",
+        "score": 0.9274
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0126",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9971
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9978
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9967
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0127",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "رؤية",
+        "score": 0.6247
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7421
+      },
+      {
+        "entity_group": "MISC",
+        "word": "من هنا نبد",
+        "score": 0.7062
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9642
+      },
+      {
+        "entity_group": "MISC",
+        "word": "باص",
+        "score": 0.7784
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7599
+      },
+      {
+        "entity_group": "MISC",
+        "word": "دن",
+        "score": 0.5538
+      },
+      {
+        "entity_group": "MISC",
+        "word": "اني",
+        "score": 0.5272
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صويلح",
+        "score": 0.7421
+      },
+      {
+        "entity_group": "PERS",
+        "word": "سمير",
+        "score": 0.9045
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0128",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9976
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9973
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9965
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9523
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أسامة بليبلة",
+        "score": 0.9462
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9956
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الزرقاء والر",
+        "score": 0.7461
+      },
+      {
+        "entity_group": "LOC",
+        "word": "صيفة",
+        "score": 0.5847
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0129",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "الوكيل",
+        "score": 0.8074
+      },
+      {
+        "entity_group": "ORG",
+        "word": "راديو هلا",
+        "score": 0.7309
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8879
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0130",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الوكيل",
+        "score": 0.5526
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0131",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "الشهيد",
+        "score": 0.4463
+      },
+      {
+        "entity_group": "ORG",
+        "word": "خبر",
+        "score": 0.9792
+      },
+      {
+        "entity_group": "ORG",
+        "word": "ني",
+        "score": 0.8596
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9891
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0132",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9953
+      },
+      {
+        "entity_group": "ORG",
+        "word": "جامعة البلقاء",
+        "score": 0.8133
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9781
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9502
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9844
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9372
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.986
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9413
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.983
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9428
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9707
+      },
+      {
+        "entity_group": "ORG",
+        "word": "رؤيا",
+        "score": 0.9452
+      },
+      {
+        "entity_group": "LOC",
+        "word": "السلط",
+        "score": 0.9085
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0133",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "انة",
+        "score": 0.5676
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.834
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0134",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "بالق",
+        "score": 0.9859
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويسمة",
+        "score": 0.8802
+      },
+      {
+        "entity_group": "LOC",
+        "word": "أم نوارة",
+        "score": 0.9619
+      },
+      {
+        "entity_group": "LOC",
+        "word": "القويسمة",
+        "score": 0.9492
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9925
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد الفرحان",
+        "score": 0.7531
+      },
+      {
+        "entity_group": "LOC",
+        "word": "العبيدات",
+        "score": 0.2824
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0135",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9931
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الثامن",
+        "score": 0.4381
+      },
+      {
+        "entity_group": "PERS",
+        "word": "كفا",
+        "score": 0.9134
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ح الهزايمة",
+        "score": 0.7002
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الهز",
+        "score": 0.9265
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ايم",
+        "score": 0.476
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ويلح",
+        "score": 0.4747
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0136",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "خلدا",
+        "score": 0.8991
+      },
+      {
+        "entity_group": "LOC",
+        "word": "خلدا",
+        "score": 0.8656
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9952
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الوكيل الإخ",
+        "score": 0.7431
+      },
+      {
+        "entity_group": "ORG",
+        "word": "زين",
+        "score": 0.9126
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0137",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9979
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9974
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الأردن",
+        "score": 0.9749
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0138",
+    "entities": []
+  },
+  {
+    "id": "AMM-COMP-0139",
+    "entities": [
+      {
+        "entity_group": "MISC",
+        "word": "الوكيل",
+        "score": 0.4942
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6753
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمّان",
+        "score": 0.3639
+      },
+      {
+        "entity_group": "PERS",
+        "word": "حسين",
+        "score": 0.7661
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5769
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8033
+      },
+      {
+        "entity_group": "PERS",
+        "word": "محمد الوكيل",
+        "score": 0.9869
+      },
+      {
+        "entity_group": "ORG",
+        "word": "هلا",
+        "score": 0.6204
+      },
+      {
+        "entity_group": "PERS",
+        "word": "حسين",
+        "score": 0.749
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9951
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أحمد الكوز",
+        "score": 0.9842
+      },
+      {
+        "entity_group": "LOC",
+        "word": "بأم",
+        "score": 0.3997
+      },
+      {
+        "entity_group": "ORG",
+        "word": "انة",
+        "score": 0.6192
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8404
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0140",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8182
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8661
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0141",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "العال",
+        "score": 0.8936
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.6885
+      },
+      {
+        "entity_group": "LOC",
+        "word": "ناعور",
+        "score": 0.8181
+      },
+      {
+        "entity_group": "LOC",
+        "word": "العال",
+        "score": 0.7585
+      },
+      {
+        "entity_group": "PERS",
+        "word": "أحمد عقاب الجهران",
+        "score": 0.9879
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ومحمد سليمان المطلق",
+        "score": 0.9893
+      },
+      {
+        "entity_group": "PERS",
+        "word": "وغ",
+        "score": 0.9933
+      },
+      {
+        "entity_group": "PERS",
+        "word": "سان محمود محمد",
+        "score": 0.9886
+      },
+      {
+        "entity_group": "PERS",
+        "word": "حلي",
+        "score": 0.9861
+      },
+      {
+        "entity_group": "PERS",
+        "word": "مة عبدالحافظ السهو",
+        "score": 0.9395
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0142",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6564
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.8683
+      },
+      {
+        "entity_group": "LOC",
+        "word": "سعد بن حيان",
+        "score": 0.585
+      },
+      {
+        "entity_group": "LOC",
+        "word": "السوق",
+        "score": 0.503
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9913
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.7915
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.6691
+      },
+      {
+        "entity_group": "LOC",
+        "word": "سعد بن حيان",
+        "score": 0.6653
+      },
+      {
+        "entity_group": "ORG",
+        "word": "سرايا",
+        "score": 0.9266
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0143",
+    "entities": [
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.996
+      },
+      {
+        "entity_group": "PERS",
+        "word": "كفا",
+        "score": 0.9268
+      },
+      {
+        "entity_group": "PERS",
+        "word": "ح الهزايمة",
+        "score": 0.8643
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0144",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "المدينة",
+        "score": 0.4805
+      },
+      {
+        "entity_group": "LOC",
+        "word": "الحما",
+        "score": 0.4276
+      },
+      {
+        "entity_group": "ORG",
+        "word": "يدة",
+        "score": 0.477
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0145",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "الوفاء",
+        "score": 0.6232
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طارق",
+        "score": 0.9298
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طبربور",
+        "score": 0.8364
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الوفاء",
+        "score": 0.9707
+      },
+      {
+        "entity_group": "ORG",
+        "word": "الوفاء",
+        "score": 0.6541
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.9836
+      },
+      {
+        "entity_group": "LOC",
+        "word": "طارق",
+        "score": 0.948
+      }
+    ]
+  },
+  {
+    "id": "AMM-COMP-0146",
+    "entities": [
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.6736
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.7223
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الحسنية للبنات",
+        "score": 0.785
+      },
+      {
+        "entity_group": "ORG",
+        "word": "أمانة",
+        "score": 0.5857
+      },
+      {
+        "entity_group": "LOC",
+        "word": "عمان",
+        "score": 0.6723
+      },
+      {
+        "entity_group": "PERS",
+        "word": "شا",
+        "score": 0.984
+      },
+      {
+        "entity_group": "PERS",
+        "word": "دي الروابدة",
+        "score": 0.9612
+      },
+      {
+        "entity_group": "PERS",
+        "word": "الروابدة",
+        "score": 0.7155
+      },
+      {
+        "entity_group": "MISC",
+        "word": "الحسنية للبنات",
+        "score": 0.4147
+      }
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "phase": "Phase 5B — SOTA Retrieval & Reranking Upgrade (BM25+, BGE-M3, RRF, Cross-Encoder & Groq Architecture)",
+  "num_queries": 20,
+  "architectures_benchmark": {
+    "Keyword (str.contains)": {
+      "hit1_pct": 45.0,
+      "hit3_pct": 65.0,
+      "hit5_pct": 80.0,
+      "mrr": 0.5792,
+      "ndcg5": 0.4059,
+      "cat_dist_hit5_pct": 70.0
+    },
+    "TF-IDF Cosine": {
+      "hit1_pct": 60.0,
+      "hit3_pct": 95.0,
+      "hit5_pct": 100.0,
+      "mrr": 0.7625,
+      "ndcg5": 0.5449,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "Okapi BM25+": {
+      "hit1_pct": 40.0,
+      "hit3_pct": 55.0,
+      "hit5_pct": 70.0,
+      "mrr": 0.5413,
+      "ndcg5": 0.3381,
+      "cat_dist_hit5_pct": 70.0
+    },
+    "Multilingual-E5 Cosine": {
+      "hit1_pct": 80.0,
+      "hit3_pct": 90.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.8681,
+      "ndcg5": 0.6854,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "BGE-M3 Dense (1024d)": {
+      "hit1_pct": 90.0,
+      "hit3_pct": 95.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.9167,
+      "ndcg5": 0.6983,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "RRF Hybrid (BM25+ + BGE-M3 + E5)": {
+      "hit1_pct": 90.0,
+      "hit3_pct": 95.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.9333,
+      "ndcg5": 0.769,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "Cross-Encoder Reranker (Pure)": {
+      "hit1_pct": 80.0,
+      "hit3_pct": 85.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.8558,
+      "ndcg5": 0.6738,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "2-Stage SOTA (RRF + Cross-Encoder)": {
+      "hit1_pct": 90.0,
+      "hit3_pct": 95.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.9333,
+      "ndcg5": 0.7649,
+      "cat_dist_hit5_pct": 100.0
+    }
+  },
+  "similarity_metrics_comparison": {
+    "Cosine Similarity": {
+      "hit1_pct": 90.0,
+      "hit3_pct": 95.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.9167,
+      "ndcg5": 0.6983,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "Euclidean Distance (L2)": {
+      "hit1_pct": 90.0,
+      "hit3_pct": 95.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.9167,
+      "ndcg5": 0.6983,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "Manhattan Distance (L1)": {
+      "hit1_pct": 85.0,
+      "hit3_pct": 95.0,
+      "hit5_pct": 100.0,
+      "mrr": 0.91,
+      "ndcg5": 0.6786,
+      "cat_dist_hit5_pct": 100.0
+    },
+    "Okapi BM25+ (Probabilistic)": {
+      "hit1_pct": 40.0,
+      "hit3_pct": 55.0,
+      "hit5_pct": 70.0,
+      "mrr": 0.5413,
+      "ndcg5": 0.3381,
+      "cat_dist_hit5_pct": 70.0
+    },
+    "Neural Cross-Encoder (Attention)": {
+      "hit1_pct": 80.0,
+      "hit3_pct": 85.0,
+      "hit5_pct": 95.0,
+      "mrr": 0.8558,
+      "ndcg5": 0.6738,
+      "cat_dist_hit5_pct": 100.0
+    }
+  },
+  "figures_generated": 3
+}
