@@ -10,20 +10,23 @@ Open in browser:
     http://127.0.0.1:8720
 
 Capabilities:
-  - GET  /                   : Interactive RTL Amman Urban Twin AI Dashboard UI
-  - GET  /api/default        : Full 146-complaint default state (KPIs + 5 Charts + Map + SRL Table)
-  - POST /api/query          : Dynamic question-driven filtering via BGE-M3 + E5 + BM25+ RRF +
+- GET  /                   : Interactive RTL Amman Urban Twin AI Dashboard UI
+- GET  /api/default        : Full 146-complaint default state (KPIs + 5 Charts + Map + SRL Table)
+- POST /api/query          : Dynamic question-driven filtering via BGE-M3 + E5 + BM25+ RRF +
                                Cross-Encoder + OOD Guard + Offline Ollama (qwen2.5:3b) Jordanian Answer
-  - POST /api/voice_query    : Audio upload/recording -> Layer-1 Noise Gate -> Faster-Whisper -> Dynamic Dashboard
-  - GET  /api/audio_samples  : Lists the 8 saved real Jordanian audio samples + 4 noise traps
-  - POST /api/test_sample/{id}: One-click live voice demo on saved audio files
+                               + MARBERTv2 Dialect Intent (http://127.0.0.1:8790/predict)
+- POST /api/voice_query    : Audio upload/recording -> Layer-1 Noise Gate -> Faster-Whisper -> Dynamic Dashboard
+- GET  /api/audio_samples  : Lists the 8 saved real Jordanian audio samples + 4 noise traps
+- POST /api/test_sample/{id}: One-click live voice demo on saved audio files
 """
 
+import json
 import os
 import re
 import sys
 import tempfile
 import time
+import urllib.request
 import warnings
 from collections import Counter
 from typing import Optional
@@ -582,7 +585,20 @@ def api_filter(req: FilterReq):
 
 @app.post("/api/query")
 def api_query(req: QueryReq):
-    return JSONResponse(engine.run_dynamic_query(req.query, use_ollama=req.use_ollama))
+    result = engine.run_dynamic_query(req.query, use_ollama=req.use_ollama)
+    try:
+        payload = json.dumps({"text": req.query}).encode("utf-8")
+        dialect_req = urllib.request.Request(
+            "http://127.0.0.1:8790/predict",
+            data=payload,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(dialect_req, timeout=3) as resp:
+            result["marbert_dialect"] = json.loads(resp.read().decode("utf-8"))
+    except Exception as e:
+        result["marbert_dialect"] = {"error": str(e)}
+    return JSONResponse(result)
 
 
 @app.get("/api/audio_samples")
